@@ -50,16 +50,16 @@ const M: Record<CoreLandingSlug, LandingMeta> = {
   },
   'vpn-for-ipad': {
     en: {
-      title: 'VPN for iPad — FollowNet | Same iOS App, Full Screen UI',
+      title: 'VPN for iPad — FollowNet | Free, Protects Every App',
       ogTitle: 'VPN for iPad — FollowNet',
       description:
-        'FollowNet runs on iPad with the same iOS VPN app: WireGuard, IKEv2, Smart Connect, Auto-connect, and global servers from the App Store.',
+        'A VPN built for iPad: protect every app on Wi‑Fi and cellular, not just Safari. WireGuard and Smart Connect, free weekly data, no card. On the App Store.',
     },
     ru: {
-      title: 'VPN для iPad — FollowNet | то же приложение iOS, весь экран',
+      title: 'VPN для iPad — FollowNet | Бесплатный, защищает все приложения',
       ogTitle: 'VPN для iPad — FollowNet',
       description:
-        'FollowNet на iPad — то же iOS-приложение: WireGuard, IKEv2, Smart Connect, автоподключение и доступные в приложении серверы.',
+        'VPN для iPad: защищает все приложения на Wi‑Fi и сотовой связи, а не только Safari. WireGuard и Smart Connect, бесплатный тариф без карты. В App Store.',
     },
   },
   'ikev2-vpn-ios': {
@@ -120,16 +120,16 @@ const M: Record<CoreLandingSlug, LandingMeta> = {
   },
   'amneziawg-vpn-ios': {
     en: {
-      title: 'AmneziaWG VPN for iOS — FollowNet | Enhanced WireGuard',
+      title: 'AmneziaWG VPN for iOS — FollowNet | WireGuard, Unblocked',
       ogTitle: 'AmneziaWG for iOS — FollowNet',
       description:
-        'When WireGuard is unstable on your network, FollowNet can use AmneziaWG on iOS. Smart Connect switches automatically or choose it manually in Settings.',
+        'AmneziaWG on iPhone and iPad: obfuscated WireGuard that gets through networks blocking standard VPNs. Smart Connect switches to it automatically. Free to try.',
     },
     ru: {
-      title: 'AmneziaWG VPN для iOS — FollowNet',
+      title: 'AmneziaWG VPN для iOS — FollowNet | WireGuard против блокировок',
       ogTitle: 'AmneziaWG для iOS — FollowNet',
       description:
-        'Если WireGuard в вашей сети нестабилен, FollowNet использует AmneziaWG на iOS. Smart Connect или ручной выбор в настройках.',
+        'AmneziaWG на iPhone и iPad: маскированный WireGuard, который проходит сети с блокировкой VPN. Smart Connect включает его автоматически. Можно бесплатно.',
     },
   },
   'no-logs-vpn': {

@@ -68,25 +68,49 @@ const EN: Record<CoreLandingSlug, LandingContent> = {
       {
         title: 'Why use a VPN on iPhone?',
         body:
-          'Public Wi‑Fi, travel hotspots, and some mobile carriers expose your traffic to snooping or throttling. A VPN encrypts your connection and helps keep browsing, messaging, and streaming private on iOS.',
+          'Public Wi‑Fi in cafés, hotels, and airports lets the network owner see which sites and apps you reach, and some mobile carriers throttle or log traffic. A VPN encrypts everything between your iPhone and the FollowNet server, so browsing, messaging, and downloads stay private on both Wi‑Fi and cellular.',
+        image: 'connect',
+        imageCaption: 'One tap to connect',
       },
       {
         title: 'Built for iOS, not a generic clone',
         body:
-          'FollowNet uses native iOS VPN APIs (Network Extension) and brings Shortcuts, Auto-connect, custom DNS, and the server locations currently listed in the app into an iPhone-focused interface.',
+          'FollowNet uses the native iOS Network Extension VPN layer, so every app is covered — Safari, Mail, messengers, games, and the App Store, not just one browser. It adds what iPhone users expect: Shortcuts and automations, a Home Screen widget, Auto‑connect, and custom DNS.',
+      },
+      {
+        title: 'Fast WireGuard, plus protocols that get through blocks',
+        body:
+          'WireGuard gives you modern, fast encryption. When a network blocks standard VPNs, Smart Connect automatically switches to AmneziaWG, Hysteria2, or VLESS Reality to keep you connected, and IKEv2 stays stable as you move between Wi‑Fi and cellular.',
+      },
+      {
+        title: 'Protection without thinking about it',
+        body:
+          'Turn on Auto‑connect and the VPN starts whenever your iPhone joins an untrusted Wi‑Fi network. The kill switch stops traffic from leaking if the tunnel drops, so you are never exposed between reconnects.',
+        image: 'autoconnect',
+        imageCaption: 'Auto‑connect on untrusted Wi‑Fi',
+      },
+      {
+        title: 'Free to start, Premium for unlimited',
+        body:
+          'Start free with a weekly traffic allowance and no credit card, so you can test real speed on your own networks first. Premium removes the limit for unlimited data, and the same account signs in across iPhone, iPad, and Mac.',
       },
     ],
     bullets: [
-      'Free plan with weekly traffic — try before you subscribe',
-      'WireGuard, IKEv2, AmneziaWG, Hysteria2, and VLESS Reality (Smart Connect picks when needed)',
-      'Data handling is explained in our Privacy Policy',
-      'Premium: unlimited data and the locations included in the current plan',
+      'One tap to connect — built natively for iOS',
+      'Protects every app, not just the browser',
+      'WireGuard, AmneziaWG, Hysteria2, VLESS Reality, IKEv2',
+      'Smart Connect gets through networks that block VPNs',
+      'Auto‑connect, kill switch, Shortcuts, and custom DNS',
+      'Free weekly tier, no card — Premium for unlimited data',
     ],
     cta: CTA,
     faq: [
-      { q: 'Is FollowNet a free VPN for iPhone?', a: 'Yes. FollowNet offers a free tier with weekly traffic. Premium removes the traffic cap and provides the locations shown for that plan in the app.' },
-      { q: 'Does FollowNet work on iPad?', a: 'Yes. The same iOS app runs on iPhone and iPad.' },
-      { q: 'Which VPN protocol should I use on iOS?', a: 'WireGuard is fast and modern. IKEv2 is stable on mobile networks. Smart Connect automatically chooses the best protocol for your network.' },
+      { q: 'Is FollowNet a free VPN for iPhone?', a: 'Yes. There is a free plan with a weekly traffic allowance and no credit card. Premium removes the limit for unlimited data.' },
+      { q: 'Which VPN protocol should I use on iOS?', a: 'WireGuard is fast and modern. IKEv2 is stable on cellular. Smart Connect picks the best one automatically, including AmneziaWG or VLESS Reality when a network blocks VPNs.' },
+      { q: 'Does it protect every app or only Safari?', a: 'Every app. FollowNet is a system VPN (Network Extension), not a browser extension, so all your apps go through the tunnel.' },
+      { q: 'Will a VPN drain my iPhone battery?', a: 'Modern protocols like WireGuard are efficient. Auto‑connect only runs the tunnel on untrusted networks, which keeps the impact small.' },
+      { q: 'Does FollowNet work on iPad and Mac?', a: 'Yes. The same account works on iPhone, iPad, and Mac.' },
+      { q: 'How do I set it up?', a: 'Download from the App Store, tap connect, and approve the one‑time iOS VPN permission. No account is required to start on the free plan.' },
     ],
   },
   'wireguard-vpn-ios': {
@@ -182,19 +206,53 @@ const EN: Record<CoreLandingSlug, LandingContent> = {
     ],
   },
   'vpn-for-ipad': {
-    h1: 'VPN for iPad — same FollowNet app, optimized for iOS',
+    h1: 'VPN for iPad — fast, private, one tap on Wi‑Fi and cellular',
     lead:
-      'FollowNet is available for iPhone and iPad as an iOS app, with the protocols and account features shown in the current App Store build.',
+      'FollowNet is a VPN for iPad that protects every app, not just the browser. It is one universal App Store app for iPhone and iPad, with WireGuard, Smart Connect for networks that block VPNs, a free tier to start, and Premium for unlimited data.',
     sections: [
-      { title: 'Why use VPN on iPad?', body: 'iPad is often used on the same public Wi‑Fi as your phone — travel, coworking, and home guest networks. A VPN helps protect Safari, apps, and downloads on cellular and Wi‑Fi.' },
-      { title: 'Using FollowNet on iPad', body: 'Set up the VPN through the same iOS permission flow, then choose the protocol, Auto-connect, and DNS options available in the current build.' },
+      {
+        title: 'Why use a VPN on iPad?',
+        body: 'An iPad lives on public Wi‑Fi far more than a desktop — cafés, hotels, airports, campus, and coworking spaces. On each of those the network owner can see which sites and apps you reach and can throttle or tamper with unencrypted traffic. A VPN encrypts everything between your iPad and the FollowNet server, so the hotspot only sees an encrypted connection. At home it also stops your internet provider from building a profile of your browsing.',
+        image: 'connect',
+        imageCaption: 'One tap to connect on iPad',
+      },
+      {
+        title: 'Protects every iPad app, not just Safari',
+        body: 'A browser extension only covers one browser. FollowNet uses Apple Network Extension — the same system VPN layer iPadOS uses for corporate VPNs — so every app is protected: Safari and Chrome, Mail, Telegram, Zoom, the App Store, games, and downloads. It keeps working across Split View, Slide Over, and Stage Manager, because the tunnel runs at the system level and does not interfere with multitasking.',
+      },
+      {
+        title: 'Wi‑Fi and cellular iPad, same protection',
+        body: 'FollowNet works on Wi‑Fi‑only iPads on any network you join, and on cellular iPad models (Pro, Air, mini) over mobile data too. Turn on Auto‑connect and the VPN starts by itself whenever your iPad joins an untrusted Wi‑Fi network, so you are protected before you open the first app.',
+        image: 'autoconnect',
+        imageCaption: 'Auto‑connect on untrusted Wi‑Fi',
+      },
+      {
+        title: 'When a network blocks VPNs',
+        body: 'Some school, office, hotel, and travel networks block standard VPN traffic. Smart Connect detects this and automatically picks a path that gets through — WireGuard, AmneziaWG, Hysteria2, or VLESS Reality — without you choosing a protocol by hand. It is the same engine the iPhone app uses, running natively on iPad.',
+        image: 'servers',
+        imageCaption: 'Smart Connect picks the best path',
+      },
+      {
+        title: 'Free to start, Premium for unlimited',
+        body: 'Start on the free plan with a weekly traffic allowance and no credit card, so you can test real speed on your own networks first. Premium removes the limit for unlimited data. The same account signs in across iPhone, iPad, and Mac — one subscription covers all your Apple devices.',
+      },
     ],
-    bullets: ['Universal iOS app — iPhone and iPad', 'Native Network Extension VPN', 'Smart Connect for restrictive networks', 'Free tier and Premium via App Store'],
+    bullets: [
+      'One universal iOS app — iPhone and iPad, no separate download',
+      'Protects every app, not just the browser (Network Extension)',
+      'WireGuard, AmneziaWG, Hysteria2, VLESS Reality',
+      'Smart Connect gets through networks that block VPNs',
+      'Auto‑connect on untrusted Wi‑Fi; works with Stage Manager',
+      'Free weekly tier, no card — Premium for unlimited data',
+    ],
     cta: CTA,
     faq: [
-      { q: 'Do I need a separate iPad app?', a: 'No. Download FollowNet once from the App Store; it runs on both iPhone and iPad.' },
-      { q: 'Does VPN work with iPad keyboard and Stage Manager?', a: 'Yes. VPN runs at the system level and does not conflict with multitasking.' },
-      { q: 'Can I use different servers on iPad and iPhone?', a: 'Your account works on any device signed in; pick servers per device as needed.' },
+      { q: 'Do I need a separate iPad app?', a: 'No. Download FollowNet once from the App Store and the same universal app runs on both iPhone and iPad.' },
+      { q: 'Does it work on a Wi‑Fi‑only iPad?', a: 'Yes. It protects any Wi‑Fi network you join. On cellular iPad models it also works over mobile data.' },
+      { q: 'Will it protect every app or only Safari?', a: 'Every app. FollowNet is a system VPN (Network Extension), not a browser extension, so Mail, messengers, games, and downloads are all covered.' },
+      { q: 'Does the VPN work with Stage Manager and Split View?', a: 'Yes. The tunnel runs at the system level and does not conflict with iPad multitasking.' },
+      { q: 'Can I use it free on iPad?', a: 'Yes. The free plan includes a weekly traffic allowance with no card. Premium removes the limit for unlimited data.' },
+      { q: 'Is one account enough for iPad and iPhone?', a: 'Yes. One FollowNet account signs in across iPhone, iPad, and Mac.' },
     ],
   },
   'ikev2-vpn-ios': {
@@ -357,19 +415,46 @@ const EN: Record<CoreLandingSlug, LandingContent> = {
     ],
   },
   'amneziawg-vpn-ios': {
-    h1: 'AmneziaWG VPN for iOS — enhanced WireGuard for unstable networks',
+    h1: 'AmneziaWG VPN for iOS — WireGuard that gets through blocks',
     lead:
-      'AmneziaWG is an enhanced WireGuard-based protocol for unstable or congested networks. FollowNet includes AmneziaWG on iOS and can activate it automatically via Smart Connect.',
+      'AmneziaWG is an enhanced, obfuscated version of WireGuard for networks that detect and block standard VPN traffic. FollowNet includes AmneziaWG natively on iPhone and iPad, and can switch to it automatically with Smart Connect.',
     sections: [
-      { title: 'Why an extra protocol helps', body: 'Some mobile carriers, hotel and public Wi‑Fi networks handle standard VPN traffic poorly — connections drop or slow down. AmneziaWG keeps the WireGuard core and adds connection tuning that can stay more stable on such networks.' },
-      { title: 'Using AmneziaWG in FollowNet', body: 'Enable Smart Connect for automatic fallback, or select AmneziaWG manually in Settings → Protocol. Performance may differ from plain WireGuard; Speed Test helps compare.' },
+      {
+        title: 'What AmneziaWG is',
+        body: 'AmneziaWG keeps the fast, modern WireGuard core and adds obfuscation that disguises the VPN handshake, so deep packet inspection (DPI) cannot easily recognize and block it. You get WireGuard speed with far better resistance to filtering.',
+      },
+      {
+        title: 'When plain WireGuard gets blocked or throttled',
+        body: 'Some carriers, campus, hotel and public Wi‑Fi networks, and national filters detect standard WireGuard and drop or slow it. Because AmneziaWG looks less like a VPN on the wire, it often keeps connecting where plain WireGuard stalls or disconnects.',
+        image: 'servers',
+        imageCaption: 'Smart Connect falls back automatically',
+      },
+      {
+        title: 'How FollowNet uses AmneziaWG',
+        body: 'Turn on Smart Connect and FollowNet detects a blocked network and switches to AmneziaWG for you, with no manual steps. You can also select it by hand in Settings → Protocol. Speed Test helps you compare it against plain WireGuard on your own network.',
+        image: 'speedtest',
+        imageCaption: 'Compare protocols with Speed Test',
+      },
+      {
+        title: 'AmneziaWG, WireGuard, and the other protocols',
+        body: 'WireGuard is the fastest baseline. AmneziaWG adds obfuscation for filtered networks. When even that is blocked, FollowNet also offers Hysteria2 and VLESS Reality, with IKEv2 for stable mobile reconnects — Smart Connect chooses between them automatically.',
+      },
     ],
-    bullets: ['WireGuard-based protocol for unstable networks', 'Available via Smart Connect or manual selection', 'Server availability is shown in the app', 'Native iOS Network Extension'],
+    bullets: [
+      'Obfuscated WireGuard — resists DPI and VPN blocking',
+      'Same WireGuard speed, better reach on filtered networks',
+      'Automatic via Smart Connect, or pick it manually',
+      'Native iOS and iPadOS (Network Extension)',
+      'Also included: Hysteria2, VLESS Reality, IKEv2',
+      'Free tier to try — availability shown in the app',
+    ],
     cta: CTA,
     faq: [
-      { q: 'Is AmneziaWG the same as WireGuard?', a: 'It is WireGuard-based with extra connection tuning for networks where standard WireGuard is unstable.' },
-      { q: 'When should I use AmneziaWG?', a: 'When WireGuard is unstable or slow on your network — for example on some travel SIMs or busy public Wi‑Fi.' },
-      { q: 'Is AmneziaWG on the free plan?', a: 'Protocol availability follows your subscription tier; check the app for current Free vs Premium limits.' },
+      { q: 'Is AmneziaWG the same as WireGuard?', a: 'It uses the WireGuard core but adds obfuscation that hides the VPN handshake, so networks that block standard WireGuard often still allow it.' },
+      { q: 'When should I use AmneziaWG?', a: 'When plain WireGuard is blocked, throttled, or keeps dropping — for example on some travel SIMs, campus, or restrictive public Wi‑Fi.' },
+      { q: 'Does AmneziaWG hide that I am using a VPN?', a: 'It disguises the WireGuard handshake from deep packet inspection, which makes VPN use much harder to detect and block, though no protocol can guarantee it on every network.' },
+      { q: 'Do I have to choose it manually?', a: 'No. Smart Connect can switch to AmneziaWG automatically when it detects a blocked network. Manual selection is available in Settings.' },
+      { q: 'Is AmneziaWG on the free plan?', a: 'Protocol and server availability follow your plan; the app shows current Free versus Premium limits.' },
     ],
   },
   'no-logs-vpn': {
