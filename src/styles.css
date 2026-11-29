@@ -1,28 +1,30 @@
+/* Self-hosted fonts (same-origin woff2, no render-blocking Google Fonts request):
+ * Literata Variable (display, opsz axis, has Cyrillic for ru/uk) + Onest Variable (body). */
+@import '@fontsource-variable/literata/opsz.css';
+@import '@fontsource-variable/onest/index.css';
+
 /*
- * Size-adjusted local fallbacks: Google Fonts load async (display=swap), and without matching
- * metrics the swap reflows text and shifts the layout (CLS). Values from the font files' metrics
- * relative to Arial / Arial Bold. Sora has no Cyrillic, so its fallback is Latin-only — Cyrillic
- * headings keep rendering in the system font as before.
+ * Size-adjusted local fallbacks so the webfont swap doesn't reflow (CLS). Overrides computed with
+ * fontkit from the real font metrics (Fontaine method): size-adjust matches the fallback's x-height
+ * to the webfont's, then ascent/descent are overridden to the webfont's own line box.
+ *   Literata: ascent 117.7% / descent 30.8%, x-height 50.7% vs Georgia 48.1% → size-adjust 105.3%.
+ *   Onest:    ascent 97.0%  / descent 30.5%, x-height 52.7% vs Arial 51.9%  → size-adjust 101.6%.
  */
 @font-face {
-  font-family: "Manrope Fallback";
-  src: local("Arial"), local("ArialMT"), local("Roboto"), local("Helvetica");
-  size-adjust: 102.5%;
-  ascent-override: 104%;
-  descent-override: 29.3%;
+  font-family: "Literata Fallback";
+  src: local("Georgia"), local("Times New Roman");
+  size-adjust: 105.3%;
+  ascent-override: 111.8%;
+  descent-override: 29.2%;
   line-gap-override: 0%;
 }
-
 @font-face {
-  font-family: "Sora Fallback";
-  src: local("Arial Bold"), local("Arial-BoldMT"), local("Arial"), local("Roboto");
-  font-weight: 600 800;
-  size-adjust: 109.2%;
-  ascent-override: 88.8%;
-  descent-override: 26.6%;
+  font-family: "Onest Fallback";
+  src: local("Arial"), local("ArialMT"), local("Roboto"), local("Helvetica");
+  size-adjust: 101.6%;
+  ascent-override: 95.5%;
+  descent-override: 30%;
   line-gap-override: 0%;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F,
-    U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 /* FollowNet marketing — light premium (Express-fold direction) */
@@ -49,8 +51,8 @@
   --star: #e8a317;
   --red: #e5484d;
 
-  --font-display: "Source Serif 4", Georgia, "Times New Roman", serif;
-  --font-body: "Onest", "Manrope Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Literata Variable", "Literata Fallback", Georgia, "Times New Roman", serif;
+  --font-body: "Onest Variable", "Onest Fallback", ui-sans-serif, system-ui, sans-serif;
 
   --r-card: 20px;
   --r-control: 12px;

@@ -24,7 +24,7 @@
         </a>
       </div>
       <p class="fine">{{ i18n.t('HV_FINE') }}</p>
-      <a class="offer" href="#pricing">{{ heroOfferLine() }} →</a>
+      <a class="offer" href="#pricing">{{ heroOfferLine() }}</a>
       <div class="rating">
         <a class="rating__item" [href]="appStoreHref('home-rating')" target="_blank" rel="noopener noreferrer">
           <b>5,0</b><span class="stars" aria-hidden="true">★★★★★</span><small>{{ i18n.t('HV_RATE_AS') }}</small>
@@ -37,10 +37,12 @@
       <div class="stage">
         <div class="map" aria-hidden="true"></div>
         <svg class="route-svg" viewBox="0 0 980 560" fill="none" aria-hidden="true">
-          <path id="hv-r1" d="M104 372C190 170 340 120 490 210" />
-          <path id="hv-r2" d="M490 210C640 120 800 190 876 396" />
-          <circle r="6" class="pk"><animateMotion dur="3.6s" repeatCount="indefinite"><mpath href="#hv-r1" /></animateMotion></circle>
-          <circle r="6" class="pk pk--b"><animateMotion dur="3.6s" begin="1.8s" repeatCount="indefinite"><mpath href="#hv-r2" /></animateMotion></circle>
+          <!-- One smooth symmetric arc: your device (left pin) up over the top node and down to the
+               chosen server (right pin). Two mirrored cubics join horizontally at the apex. -->
+          <path id="hv-arc" d="M104 372 C150 150 365 100 490 100 C615 100 830 150 876 396" />
+          <circle cx="490" cy="100" r="6" class="pin pin--top" />
+          <circle r="6" class="pk"><animateMotion dur="4.4s" repeatCount="indefinite"><mpath href="#hv-arc" /></animateMotion></circle>
+          <circle r="6" class="pk pk--b"><animateMotion dur="4.4s" begin="2.2s" repeatCount="indefinite"><mpath href="#hv-arc" /></animateMotion></circle>
           <circle cx="104" cy="372" r="8" class="pin" />
           <circle cx="876" cy="396" r="8" class="pin pin--b" />
         </svg>

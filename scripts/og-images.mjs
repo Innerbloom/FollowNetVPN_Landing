@@ -21,11 +21,13 @@ await initWasm(readFileSync(require.resolve('@resvg/resvg-wasm/index_bg.wasm')))
 const font = (pkg, file) => readFileSync(join(dirname(require.resolve(`${pkg}/package.json`)), 'files', file));
 // Satori falls back between differently named families only, so the Cyrillic subset gets its own name.
 const fonts = [
-  { name: 'Sora', data: font('@fontsource/sora', 'sora-latin-800-normal.woff'), weight: 800 },
-  { name: 'Manrope', data: font('@fontsource/manrope', 'manrope-latin-800-normal.woff'), weight: 800 },
-  { name: 'ManropeCyr', data: font('@fontsource/manrope', 'manrope-cyrillic-800-normal.woff'), weight: 800 },
-  { name: 'Manrope', data: font('@fontsource/manrope', 'manrope-latin-700-normal.woff'), weight: 700 },
-  { name: 'ManropeCyr', data: font('@fontsource/manrope', 'manrope-cyrillic-700-normal.woff'), weight: 700 },
+  // Brand match: Literata (serif) for the title like the site headings, Onest for the UI text.
+  { name: 'Literata', data: font('@fontsource/literata', 'literata-latin-700-normal.woff'), weight: 700 },
+  { name: 'LiterataCyr', data: font('@fontsource/literata', 'literata-cyrillic-700-normal.woff'), weight: 700 },
+  { name: 'Onest', data: font('@fontsource/onest', 'onest-latin-800-normal.woff'), weight: 800 },
+  { name: 'OnestCyr', data: font('@fontsource/onest', 'onest-cyrillic-800-normal.woff'), weight: 800 },
+  { name: 'Onest', data: font('@fontsource/onest', 'onest-latin-700-normal.woff'), weight: 700 },
+  { name: 'OnestCyr', data: font('@fontsource/onest', 'onest-cyrillic-700-normal.woff'), weight: 700 },
 ];
 const logo = `data:image/png;base64,${readFileSync(join(root, 'src/assets/new_logo.png')).toString('base64')}`;
 const pulseLogo = `data:image/png;base64,${readFileSync(join(root, 'src/assets/pulse/icon-512.png')).toString('base64')}`;
@@ -84,7 +86,7 @@ function card(title, kicker, app) {
       padding: '64px 72px',
       background: 'linear-gradient(135deg, #0b0d08 0%, #12180a 55%, #1f2c0c 100%)',
       color: '#f4f7ee',
-      fontFamily: 'Sora, Manrope, ManropeCyr',
+      fontFamily: 'Onest, OnestCyr',
     },
     [
       h('div', { display: 'flex', alignItems: 'center', gap: 20 }, [
@@ -100,12 +102,12 @@ function card(title, kicker, app) {
       h('div', { display: 'flex', flexDirection: 'column', gap: 22 }, [
         h(
           'div',
-          { display: 'flex', fontFamily: 'Manrope, ManropeCyr', fontSize: 24, fontWeight: 700, color: '#9cc23b', letterSpacing: 2.5, textTransform: 'uppercase' },
+          { display: 'flex', fontFamily: 'Onest, OnestCyr', fontSize: 24, fontWeight: 700, color: '#9cc23b', letterSpacing: 2.5, textTransform: 'uppercase' },
           kicker,
         ),
-        h('div', { display: 'flex', fontSize: size, fontWeight: 800, lineHeight: 1.12, letterSpacing: -1.5, maxWidth: 1000 }, title),
+        h('div', { display: 'flex', fontFamily: 'Literata, LiterataCyr', fontSize: size, fontWeight: 700, lineHeight: 1.12, letterSpacing: -0.5, maxWidth: 1000 }, title),
       ]),
-      h('div', { display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontFamily: 'Manrope, ManropeCyr', fontSize: 24, fontWeight: 700, color: '#a6ad9a' }, [
+      h('div', { display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontFamily: 'Onest, OnestCyr', fontSize: 24, fontWeight: 700, color: '#a6ad9a' }, [
         'follow-net.com',
         h('div', { display: 'flex', width: 120, height: 8, borderRadius: 8, background: '#9cc23b' }, []),
       ]),

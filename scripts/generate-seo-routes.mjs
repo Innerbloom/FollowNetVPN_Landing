@@ -6,6 +6,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execSync } from 'node:child_process';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -77,7 +78,29 @@ const shellPublic = !/SHELL_APP_STORE_URL\s*=\s*''/.test(shellTs);
 
 const LANGS = ['en', 'ru', 'de', 'es', 'fr', 'pt', 'uk'];
 const SITE = 'https://follow-net.com';
-const LASTMOD = new Date().toISOString().slice(0, 10);
+const TODAY = new Date().toISOString().slice(0, 10);
+
+/**
+ * <lastmod> should reflect real content changes, not every build. Derive it from the last git
+ * commit that touched the page's content source (titles/descriptions in seo-copy.ts for static
+ * pages, seo-landing.content.ts for landings), so sitemap dates stay stable until content moves.
+ * Falls back to today if git isn't available (keeps the old behaviour as a safety net).
+ */
+function gitDate(file) {
+  try {
+    const d = execSync(`git log -1 --format=%cs -- "${file}"`, {
+      cwd: root,
+      stdio: ['ignore', 'pipe', 'ignore'],
+    })
+      .toString()
+      .trim();
+    return /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : null;
+  } catch {
+    return null;
+  }
+}
+const COPY_LASTMOD = gitDate('src/app/core/seo-copy.ts') || TODAY;
+const LANDING_LASTMOD = gitDate('src/app/core/seo-landing.content.ts') || COPY_LASTMOD;
 
 const staticPaths = [
   '/',
@@ -103,6 +126,7 @@ const staticPaths = [
   '/shell/terms',
 ];
 const landingPaths = slugs.map((s) => `/${s}`);
+const landingSet = new Set(landingPaths);
 const blogPaths = blogSlugs.map((s) => `/blog/${s}`);
 const allContentPaths = [...staticPaths, ...landingPaths, ...blogPaths];
 
@@ -134,7 +158,11 @@ function hreflangBlock(path) {
 
 /** One <url> per language version, each listing all alternates (Google's sitemap hreflang format). */
 function urlEntries(path, priority, changefreq = 'monthly') {
-  const lastmod = path.startsWith('/blog/') ? blogDates.get(path.slice('/blog/'.length)) ?? LASTMOD : LASTMOD;
+  const lastmod = path.startsWith('/blog/')
+    ? blogDates.get(path.slice('/blog/'.length)) ?? COPY_LASTMOD
+    : landingSet.has(path)
+      ? LANDING_LASTMOD
+      : COPY_LASTMOD;
   return LANGS.map(
     (lang) => `  <url>
     <loc>${SITE}${localized(path, lang)}</loc>

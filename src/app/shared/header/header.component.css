@@ -519,7 +519,7 @@
   padding: 0;
   background: #fff;
   border-bottom: 1px solid var(--hv-line);
-  font-family: Onest, var(--font-body);
+  font-family: 'Onest Variable', var(--font-body);
 }
 .container { padding: 0 28px; }
 .nav-pill {
@@ -533,7 +533,7 @@
   backdrop-filter: none;
 }
 .logo-img { width: 30px; height: 30px; }
-.brand, .brand-suffix { font-family: Onest, var(--font-body); font-weight: 700; font-size: 19px; letter-spacing: -0.01em; }
+.brand, .brand-suffix { font-family: 'Onest Variable', var(--font-body); font-weight: 700; font-size: 19px; letter-spacing: -0.01em; }
 .brand { color: var(--hv-ink); }
 .nav { flex: 1; gap: 28px; }
 .nav a,
@@ -543,7 +543,7 @@
   border-radius: 0;
   background: none;
   color: var(--hv-ink);
-  font-family: Onest, var(--font-body);
+  font-family: 'Onest Variable', var(--font-body);
   font-weight: 500;
   font-size: 16px;
 }
@@ -556,7 +556,7 @@
   border: 0;
   border-radius: 99px;
   color: var(--hv-ink);
-  font-family: Onest, var(--font-body);
+  font-family: 'Onest Variable', var(--font-body);
   font-weight: 600;
 }
 .lang:hover,
@@ -565,7 +565,7 @@
   padding: 12px 22px;
   border-radius: 99px;
   background: var(--green-2);
-  font-family: Onest, var(--font-body);
+  font-family: 'Onest Variable', var(--font-body);
   font-weight: 600;
   font-size: 15px;
 }

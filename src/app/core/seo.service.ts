@@ -7,6 +7,7 @@ import { APP_STORE, getSeoCopy, OG_LOCALE } from './seo-copy';
 import { absoluteUrlForLang, SEO_DEFAULT_LANG, splitLangPrefix } from './locale-url';
 import { environment } from '../../environments/environment';
 import { PULSE_APP_STORE_URL, PULSE_PRICE } from './pulse.content';
+import { PREMIUM_PLANS } from './premium-plans';
 
 export interface PageSeoOverride {
   title?: string;
@@ -240,10 +241,23 @@ export class SeoService {
           name: 'FollowNet VPN',
           operatingSystem: 'iOS, iPadOS, macOS, Android',
           applicationCategory: 'SecurityApplication',
+          // Free + Premium plans so the price range can surface in rich results, matching the
+          // visible pricing section. Amounts come from PREMIUM_PLANS (single source of truth).
           offers: {
-            '@type': 'Offer',
-            price: '0',
+            '@type': 'AggregateOffer',
             priceCurrency: 'USD',
+            lowPrice: '0',
+            highPrice: Math.max(...PREMIUM_PLANS.map((p) => p.amountUsd)).toFixed(2),
+            offerCount: PREMIUM_PLANS.length + 1,
+            offers: [
+              { '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'USD' },
+              ...PREMIUM_PLANS.map((p) => ({
+                '@type': 'Offer',
+                name: p.id === 'y1' ? 'Premium yearly' : 'Premium monthly',
+                price: p.amountUsd.toFixed(2),
+                priceCurrency: 'USD',
+              })),
+            ],
           },
           downloadUrl: APP_STORE,
           installUrl: APP_STORE,
