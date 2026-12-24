@@ -436,78 +436,80 @@ export const DEEP: DeepGuides = {
   },
 
   'what-is-dns-leak': {
-    h1: 'What is a DNS leak, and how to choose DNS with a VPN on iPhone',
+    h1: 'DNS leak test: what a DNS leak is and how to fix it',
     lead:
-      'Every time you open a site, your device first asks a DNS server for its address. If those lookups bypass the VPN, the network can still see which sites you visit — that is a DNS leak. Here is what it means in practice and how FollowNet’s DNS presets fit in.',
+      'A DNS leak happens when your device looks up websites outside the VPN, so your internet provider still sees every site you open. Here is how to test and fix it.',
     sections: [
-      {
-        title: 'DNS in one paragraph',
-        body:
-          'DNS is the internet’s phone book. Your iPhone asks a resolver “what is the address of example.com?” before connecting. The resolver therefore learns every domain you look up. Without a VPN, that resolver is usually your internet provider’s or the Wi‑Fi network’s — and the lookups often travel unencrypted.',
-      },
       {
         title: 'What a DNS leak is',
         body:
-          'A leak happens when the tunnel protects your traffic but name lookups still go to the local network’s resolver outside the tunnel. The content stays encrypted, yet the network sees the list of domains you visit. Leaks are usually caused by misconfigured apps, manually installed configuration profiles or OS edge cases.',
+          'Before your phone opens a site, it asks a DNS server for the site’s address. With a VPN on, those lookups should travel inside the tunnel to the resolver the VPN uses. A leak is when they go to your internet provider, mobile carrier or the Wi‑Fi network instead. The pages stay encrypted, but the list of domains you visit does not.',
+      },
+      {
+        title: 'What a leak reveals, and what it doesn’t',
+        body:
+          'Whoever receives the leaked lookups sees each domain and your real IP address, so they can link your browsing to you. They don’t see the pages, messages or passwords: HTTPS still protects those. A leak is a privacy problem, not a sign that someone broke into your device.',
+      },
+      {
+        title: 'Why DNS leaks happen',
+        body:
+          'Most leaks come from a setting that overrides the VPN: a DNS server typed into Wi‑Fi or router settings, Private DNS on Android, secure DNS in the browser, or an old VPN configuration profile. Others happen when the VPN drops and lookups fall back to the local network for a few seconds, or when the network uses IPv6 and the VPN covers only IPv4. Sites you send outside the VPN with split tunneling are expected to show up outside it.',
+      },
+      {
+        title: 'How to fix a DNS leak on iPhone, Android and Mac',
+        body:
+          'iPhone and iPad: set Settings → Wi‑Fi → ⓘ → Configure DNS to Automatic, and remove VPN profiles you don’t recognise in Settings → General → VPN & Device Management. Android: set Private DNS to Off or Automatic while the VPN is on, and turn on Always-on VPN and Block connections without VPN in the VPN settings. Mac: remove manual servers in System Settings → Wi‑Fi → Details → DNS. In Chrome or Firefox, turn off secure DNS or point it at the resolver you chose in the VPN. Then reconnect and test again.',
       },
       {
         title: 'How FollowNet handles DNS',
         body:
-          'While FollowNet is connected, you choose the resolver in Settings → DNS. Default uses the recommended resolver for compatibility. Cloudflare is fast and privacy-oriented, Google is widely available, Quad9 blocks known malicious domains, AdGuard blocks ads, trackers and phishing domains, and AdGuard Family adds adult-content filtering.',
+          'While FollowNet is connected, you choose who answers lookups in Settings → DNS: Default, Cloudflare, Google, Quad9, AdGuard or AdGuard Family. Settings → Kill switch keeps the internet blocked if the VPN drops unexpectedly, so lookups don’t slip out to the local network while it reconnects. FollowNet works on iPhone, iPad, Mac and Android with one account. The Free plan has a weekly traffic limit that resets every Monday.',
         image: 'dns',
         imageCaption: 'DNS presets in FollowNet: Default, Cloudflare, Google, AdGuard, AdGuard Family and Quad9.',
       },
       {
-        title: 'Choosing a resolver',
+        title: 'What a test can’t prove',
         body:
-          'For most people Default or Cloudflare is the right start. Pick Quad9 if you want extra protection from malicious sites, AdGuard if you want fewer ads in apps and browsers, AdGuard Family for children’s devices. If a bank site or company intranet stops working after a change, switch back to Default — filtering resolvers occasionally block legitimate domains.',
-      },
-      {
-        title: 'DNS is not encryption',
-        body:
-          'Changing DNS changes who answers lookups; it does not encrypt your traffic. The VPN tunnel does that. Combining the two gives you both: encrypted traffic and a resolver you chose. Network Profiles set both at once — Public Wi‑Fi uses Quad9, Travel uses Cloudflare.',
-      },
-      {
-        title: 'Testing for leaks',
-        body:
-          'Connect FollowNet, open a DNS leak test site in Safari and run the extended test. The resolvers it reports should belong to your chosen preset or the VPN provider, not your home internet provider or the hotel. Repeat after changing networks. Keep iOS updated and avoid installing random VPN configuration profiles from the web.',
+          'A clean result holds for this network, at this moment. Test again after you change networks, DNS presets or browser settings. No VPN can promise zero leaks in every operating system edge case, so keep iOS, Android and macOS updated. For WebRTC and IPv6 leaks, use the IP check page on this site: it runs in your browser and stores nothing.',
       },
     ],
     steps: {
-      title: 'Set DNS in FollowNet',
+      title: 'How to run a DNS leak test in two minutes',
       items: [
-        'Connect FollowNet.',
-        'Open Settings → DNS.',
-        'Choose a preset — for example Cloudflare or Quad9.',
-        'Reload a few sites and run a DNS leak test in Safari.',
-        'If something breaks, return to Default.',
+        'Turn the VPN off and note your internet provider’s name on an IP check page.',
+        'Connect FollowNet, or the VPN you want to test.',
+        'Open a DNS leak test site such as dnsleaktest.com and run the extended test.',
+        'Read the server list: you should see your VPN’s or chosen DNS provider’s servers, never your internet provider.',
+        'Repeat on mobile data and on another Wi‑Fi network.',
       ],
     },
     table: {
-      title: 'Which DNS preset for which goal',
-      head: ['Preset', 'Best for', 'Note'],
+      title: 'What your DNS leak test result means',
+      head: ['Result', 'What it means', 'What to do'],
       rows: [
-        ['Default', 'Maximum compatibility', 'Recommended starting point'],
-        ['Cloudflare', 'Speed and privacy', 'Used by the Travel profile'],
-        ['Google', 'Reliability', 'Widely available'],
-        ['Quad9', 'Blocking malicious domains', 'Used by Public Wi‑Fi and Restricted profiles'],
-        ['AdGuard', 'Fewer ads and trackers', 'May block some legitimate domains'],
-        ['AdGuard Family', 'Children’s devices', 'Adds adult-content filtering'],
+        ['Only your VPN’s or chosen DNS servers', 'No DNS leak', 'Nothing'],
+        ['Your internet provider or mobile carrier', 'DNS leak', 'Remove manual DNS, reconnect, test again'],
+        ['Your browser’s DNS provider', 'Browser secure DNS overrides the VPN', 'Turn it off or match the VPN’s resolver'],
+        ['Hotel, office or school servers', 'Lookups leave through the local network', 'Finish the login page, reconnect, test again'],
+        ['An unfamiliar company in the VPN server’s country', 'Usually the VPN’s hosting or DNS partner', 'Fine if it isn’t your own provider'],
+        ['A leak only after a network change', 'Lookups escaped during the reconnect', 'Turn on the kill switch'],
       ],
     },
     bullets: [
-      'A DNS leak reveals visited domains even when traffic is encrypted',
-      'FollowNet lets you pick the resolver while connected',
-      'Quad9 and AdGuard add security or ad filtering',
-      'DNS choice does not replace the VPN’s encryption',
-      'Test with a DNS leak site after changing settings',
+      'A DNS leak shows your provider which sites you visit, even with the VPN on',
+      'Run the extended test, not just the standard one',
+      'Your provider’s name in the results means a leak',
+      'Manual DNS, Private DNS and browser secure DNS cause most leaks',
+      'A kill switch stops leaks when the VPN drops',
     ],
     cta: CTA,
     faq: [
-      { q: 'Which DNS is the most private?', a: 'Privacy depends on the provider’s policy. Cloudflare and Quad9 publish privacy commitments; read them and choose what you trust.' },
-      { q: 'Can AdGuard DNS replace an ad blocker?', a: 'It blocks many ad and tracker domains across all apps, but cannot remove ads served from the same domain as the content.' },
-      { q: 'Why did a site stop working after changing DNS?', a: 'Filtering resolvers sometimes block a domain the site needs. Switch back to Default and the site should load.' },
-      { q: 'Do I need to change DNS at all?', a: 'No. Default works well. DNS presets are an optional extra for filtering or preference.' },
+      { q: 'Is a DNS leak dangerous?', a: 'It exposes the domains you visit and your real IP to whoever runs the resolver, usually your provider or the Wi‑Fi owner. Page contents and passwords stay protected by HTTPS.' },
+      { q: 'Does a DNS leak reveal my IP address?', a: 'To the resolver, yes: it sees the address each lookup came from. The websites you open still see the VPN server’s address.' },
+      { q: 'Is a DNS leak test safe?', a: 'Yes. The test site makes your device look up a few random names and shows which servers asked. You install nothing and share no more than with any other site.' },
+      { q: 'Can my iPhone leak DNS with a VPN on?', a: 'It can, usually because of an old configuration profile, a DNS server set by hand for one Wi‑Fi network, or a dropped connection. Test again after any change.' },
+      { q: 'What is DNS leak protection?', a: 'It means the VPN app handles your DNS lookups itself and blocks traffic when the tunnel drops. In FollowNet you pick the resolver in Settings → DNS and turn on Settings → Kill switch.' },
+      { q: 'Does incognito mode stop DNS leaks?', a: 'No. Incognito only keeps history off your device. Lookups go out the same way as in a normal window.' },
     ],
   },
 

@@ -436,78 +436,80 @@ export const DEEP: DeepGuides = {
   },
 
   'what-is-dns-leak': {
-    h1: '¿Qué es una fuga de DNS y cómo elegir DNS con VPN en el iPhone?',
+    h1: 'Prueba de fuga de DNS: qué es una fuga y cómo corregirla',
     lead:
-      'Cada vez que abres una web, tu dispositivo pregunta primero a un servidor DNS su dirección. Si esas consultas se saltan la VPN, la red sigue viendo qué webs visitas: eso es una fuga de DNS. Aquí ves qué significa en la práctica y cómo encajan los ajustes de DNS de FollowNet.',
+      'Hay fuga de DNS cuando tu teléfono consulta los sitios fuera de la VPN y tu proveedor sigue viendo cada sitio que abres. Así la detectas y la corriges.',
     sections: [
-      {
-        title: 'El DNS en un párrafo',
-        body:
-          'El DNS es la guía telefónica de internet. Tu iPhone pregunta a un resolvedor «¿cuál es la dirección de example.com?» antes de conectarse. Por tanto, el resolvedor conoce cada dominio que buscas. Sin VPN suele ser el de tu proveedor o el de la red Wi‑Fi, y las consultas viajan a menudo sin cifrar.',
-      },
       {
         title: 'Qué es una fuga de DNS',
         body:
-          'Hay fuga cuando el túnel protege tu tráfico pero las consultas de nombres siguen yendo al resolvedor de la red local fuera del túnel. El contenido sigue cifrado, pero la red ve la lista de dominios que visitas. Suele deberse a apps mal configuradas, perfiles de configuración instalados a mano o casos límite del sistema.',
+          'Antes de abrir un sitio, tu teléfono le pregunta a un servidor DNS cuál es su dirección. Con la VPN activa, esas consultas deberían viajar por el túnel hasta el resolvedor de la VPN. Hay fuga cuando van a tu proveedor de internet, a tu operador móvil o a la red Wi‑Fi. Las páginas siguen cifradas, pero la lista de dominios que visitas, no.',
+      },
+      {
+        title: 'Qué revela una fuga y qué no',
+        body:
+          'Quien recibe las consultas filtradas ve cada dominio y tu IP real, así que puede asociar tu navegación contigo. No ve el contenido de las páginas, los mensajes ni las contraseñas: HTTPS los sigue protegiendo. Una fuga es un problema de privacidad, no una señal de que alguien entró en tu dispositivo.',
+      },
+      {
+        title: 'Por qué se filtra el DNS',
+        body:
+          'Casi siempre un ajuste se impone a la VPN: un servidor DNS escrito a mano en el Wi‑Fi o el router, el DNS privado de Android, el DNS seguro del navegador o un perfil de configuración VPN antiguo. Otras fugas ocurren cuando la VPN se cae y las consultas vuelven a la red local unos segundos, o cuando la red usa IPv6 y la VPN solo cubre IPv4. Los sitios que dejas fuera de la VPN con el túnel dividido aparecen fuera de ella, y es lo esperado.',
+      },
+      {
+        title: 'Cómo corregir una fuga de DNS en iPhone, Android y Mac',
+        body:
+          'iPhone y iPad: en Ajustes → Wi‑Fi → ⓘ → Configurar DNS elige Automático y borra los perfiles que no reconozcas en Ajustes → General → VPN y gestión de dispositivos. Android: deja el DNS privado en Desactivado o Automático con la VPN activa y enciende VPN siempre activada y Bloquear conexiones sin VPN en los ajustes de VPN. Mac: borra los servidores manuales en Ajustes del Sistema → Wi‑Fi → Detalles → DNS. En Chrome o Firefox, desactiva el DNS seguro o usa el mismo resolvedor que en la VPN. Después, reconecta y repite la prueba.',
       },
       {
         title: 'Cómo gestiona FollowNet el DNS',
         body:
-          'Mientras FollowNet está conectado, eliges el resolvedor en Ajustes → DNS. «Predeterminado» usa el resolvedor recomendado para máxima compatibilidad. Cloudflare es rápido y orientado a la privacidad, Google está muy extendido, Quad9 bloquea dominios maliciosos conocidos, AdGuard bloquea anuncios, rastreadores y phishing, y AdGuard Family añade filtrado de contenido para adultos.',
+          'Con FollowNet conectado, eliges quién responde a las consultas en Ajustes → DNS: Default, Cloudflare, Google, Quad9, AdGuard o AdGuard Family. Ajustes → Kill switch bloquea internet si la VPN se cae de forma inesperada, para que ninguna consulta se escape a la red local mientras se reconecta. FollowNet funciona en iPhone, iPad, Mac y Android con una sola cuenta. El plan Free tiene un límite semanal de tráfico que se reinicia cada lunes.',
         image: 'dns',
-        imageCaption: 'Ajustes de DNS en FollowNet: Predeterminado, Cloudflare, Google, AdGuard, AdGuard Family y Quad9.',
+        imageCaption: 'Opciones de DNS en FollowNet: Default, Cloudflare, Google, AdGuard, AdGuard Family y Quad9.',
       },
       {
-        title: 'Cómo elegir el resolvedor',
+        title: 'Lo que una prueba no demuestra',
         body:
-          'Para la mayoría, Predeterminado o Cloudflare es el punto de partida correcto. Elige Quad9 si quieres protección extra frente a webs maliciosas, AdGuard si quieres menos anuncios en apps y navegador, AdGuard Family para dispositivos infantiles. Si tras el cambio deja de funcionar la web del banco o la intranet de la empresa, vuelve a Predeterminado: los resolvedores con filtro a veces bloquean dominios legítimos.',
-      },
-      {
-        title: 'El DNS no es cifrado',
-        body:
-          'Cambiar el DNS cambia quién responde las consultas; no cifra tu tráfico. Eso lo hace el túnel VPN. Combinados te dan ambas cosas: tráfico cifrado y un resolvedor elegido por ti. Los perfiles de red ajustan los dos a la vez: Public Wi‑Fi usa Quad9 y Travel usa Cloudflare.',
-      },
-      {
-        title: 'Cómo comprobar si hay fugas',
-        body:
-          'Conecta FollowNet, abre en Safari una web de test de fugas de DNS y ejecuta la prueba ampliada. Los resolvedores que aparezcan deberían pertenecer al ajuste elegido o al proveedor VPN, no a tu proveedor de casa ni al hotel. Repite al cambiar de red. Mantén iOS actualizado y no instales perfiles VPN cualesquiera descargados de internet.',
+          'Un resultado limpio vale para esta red y este momento. Repite la prueba al cambiar de red, de DNS o de ajustes del navegador. Ninguna VPN puede prometer cero fugas en todos los casos límite del sistema, así que mantén iOS, Android y macOS al día. Para fugas de WebRTC e IPv6, usa la página de comprobación de IP de este sitio: funciona en el navegador y no guarda nada.',
       },
     ],
     steps: {
-      title: 'Configurar el DNS en FollowNet',
+      title: 'Cómo hacer una prueba de fuga de DNS en dos minutos',
       items: [
-        'Conecta FollowNet.',
-        'Abre Ajustes → DNS.',
-        'Elige un ajuste, por ejemplo Cloudflare o Quad9.',
-        'Recarga algunas webs y ejecuta un test de fugas de DNS en Safari.',
-        'Si algo falla, vuelve a Predeterminado.',
+        'Apaga la VPN y anota el nombre de tu proveedor en una página de comprobación de IP.',
+        'Conecta FollowNet o la VPN que quieras probar.',
+        'Abre un sitio de test de fugas DNS como dnsleaktest.com y ejecuta la prueba extendida.',
+        'Revisa la lista: deben aparecer servidores de la VPN o del DNS elegido, nunca de tu proveedor.',
+        'Repite con datos móviles y en otra red Wi‑Fi.',
       ],
     },
     table: {
-      title: 'Qué ajuste de DNS para cada objetivo',
-      head: ['Ajuste', 'Ideal para', 'Nota'],
+      title: 'Qué significa el resultado de la prueba',
+      head: ['Resultado', 'Qué significa', 'Qué hacer'],
       rows: [
-        ['Predeterminado', 'Máxima compatibilidad', 'Punto de partida recomendado'],
-        ['Cloudflare', 'Velocidad y privacidad', 'Usado por el perfil Travel'],
-        ['Google', 'Fiabilidad', 'Muy extendido'],
-        ['Quad9', 'Bloquear dominios maliciosos', 'Usado por Public Wi‑Fi y Restricted'],
-        ['AdGuard', 'Menos anuncios y rastreadores', 'Puede bloquear dominios legítimos'],
-        ['AdGuard Family', 'Dispositivos infantiles', 'Añade filtro de contenido adulto'],
+        ['Solo servidores de la VPN o del DNS elegido', 'No hay fuga de DNS', 'Nada'],
+        ['Tu proveedor de internet u operador móvil', 'Fuga de DNS', 'Quita el DNS manual, reconecta y repite la prueba'],
+        ['El proveedor de DNS de tu navegador', 'El DNS seguro del navegador se impone a la VPN', 'Desactívalo o usa el resolvedor de la VPN'],
+        ['Servidores del hotel, la oficina o la escuela', 'Las consultas salen por la red local', 'Completa el acceso a la red, reconecta y repite'],
+        ['Empresa desconocida en el país del servidor VPN', 'Suele ser un socio de hosting o DNS de la VPN', 'Todo bien si no es tu proveedor'],
+        ['Fuga solo tras cambiar de red', 'Se escaparon consultas al reconectar', 'Activa el kill switch'],
       ],
     },
     bullets: [
-      'Una fuga de DNS revela los dominios visitados aunque el tráfico vaya cifrado',
-      'FollowNet te deja elegir el resolvedor con la VPN conectada',
-      'Quad9 y AdGuard añaden seguridad o filtro de anuncios',
-      'Elegir DNS no sustituye el cifrado de la VPN',
-      'Comprueba con un test de fugas de DNS tras cambiar ajustes',
+      'Con una fuga de DNS, tu proveedor ve los sitios que visitas aunque uses VPN',
+      'Ejecuta la prueba extendida, no solo la estándar',
+      'Si tu proveedor aparece en el resultado, hay fuga',
+      'El DNS manual, el DNS privado y el DNS seguro del navegador causan la mayoría de las fugas',
+      'El kill switch evita fugas cuando la VPN se cae',
     ],
     cta: CTA,
     faq: [
-      { q: '¿Qué DNS es el más privado?', a: 'Depende de la política del proveedor. Cloudflare y Quad9 publican sus compromisos de privacidad; léelos y elige en quién confías.' },
-      { q: '¿AdGuard DNS sustituye a un bloqueador de anuncios?', a: 'Bloquea muchos dominios de anuncios y rastreo en todas las apps, pero no puede quitar anuncios servidos desde el mismo dominio que el contenido.' },
-      { q: '¿Por qué una web dejó de funcionar tras cambiar el DNS?', a: 'Los resolvedores con filtro a veces bloquean un dominio que la web necesita. Vuelve a Predeterminado y debería cargar.' },
-      { q: '¿Tengo que cambiar el DNS?', a: 'No. Predeterminado funciona bien. Los ajustes de DNS son un extra opcional para filtrar o por preferencia.' },
+      { q: '¿Es peligrosa una fuga de DNS?', a: 'Expone los dominios que visitas y tu IP real a quien opera el resolvedor, normalmente tu proveedor o el dueño del Wi‑Fi. El contenido de las páginas y las contraseñas siguen protegidos por HTTPS.' },
+      { q: '¿Una fuga de DNS revela mi IP?', a: 'Al resolvedor, sí: ve desde qué dirección llega cada consulta. Los sitios que abres siguen viendo la dirección del servidor VPN.' },
+      { q: '¿Es segura una prueba de fuga de DNS?', a: 'Sí. El sitio hace que tu dispositivo consulte algunos nombres aleatorios y muestra qué servidores preguntaron. No instalas nada ni revelas más que a cualquier otro sitio.' },
+      { q: '¿Puede mi iPhone tener fugas de DNS con la VPN activa?', a: 'Sí, casi siempre por un perfil de configuración antiguo, un DNS escrito a mano para una red Wi‑Fi o una caída de la conexión. Repite la prueba después de cada cambio.' },
+      { q: '¿Qué es la protección contra fugas de DNS?', a: 'Es cuando la app de VPN gestiona tus consultas DNS y bloquea el tráfico si el túnel se cae. En FollowNet eliges el resolvedor en Ajustes → DNS y activas Ajustes → Kill switch.' },
+      { q: '¿El modo incógnito evita las fugas de DNS?', a: 'No. El modo incógnito solo evita guardar el historial en el dispositivo. Las consultas salen igual que en una ventana normal.' },
     ],
   },
 

@@ -436,78 +436,80 @@ export const DEEP: DeepGuides = {
   },
 
   'what-is-dns-leak': {
-    h1: 'Qu’est-ce qu’une fuite DNS et comment choisir son DNS avec un VPN sur iPhone',
+    h1: 'Test de fuite DNS : causes, résultats et solutions',
     lead:
-      'Chaque fois que vous ouvrez un site, votre appareil demande d’abord son adresse à un serveur DNS. Si ces requêtes contournent le VPN, le réseau voit quand même les sites que vous visitez : c’est une fuite DNS. Voici ce que cela signifie concrètement et comment les préréglages DNS de FollowNet s’y intègrent.',
+      'En cas de fuite DNS, votre appareil interroge les sites hors du VPN et votre fournisseur voit chaque site visité. Voici comment la tester et la corriger.',
     sections: [
       {
-        title: 'Le DNS en un paragraphe',
+        title: 'C’est quoi une fuite DNS ?',
         body:
-          'Le DNS est l’annuaire d’internet. Votre iPhone demande à un résolveur « quelle est l’adresse d’example.com ? » avant de se connecter. Le résolveur apprend donc chaque domaine que vous consultez. Sans VPN, c’est généralement celui de votre fournisseur ou du réseau Wi‑Fi, et les requêtes circulent souvent en clair.',
+          'Avant d’ouvrir un site, votre téléphone demande son adresse à un serveur DNS. Avec un VPN actif, ces requêtes devraient passer par le tunnel jusqu’au résolveur du VPN. Il y a fuite quand elles partent vers votre fournisseur d’accès, votre opérateur mobile ou le réseau Wi‑Fi. Les pages restent chiffrées, mais pas la liste des domaines visités.',
       },
       {
-        title: 'Ce qu’est une fuite DNS',
+        title: 'Ce qu’une fuite révèle, et ce qu’elle ne révèle pas',
         body:
-          'Il y a fuite quand le tunnel protège votre trafic mais que les requêtes de noms partent quand même vers le résolveur du réseau local, hors du tunnel. Le contenu reste chiffré, mais le réseau voit la liste des domaines visités. En cause, le plus souvent : des apps mal configurées, des profils de configuration installés à la main ou des cas limites du système.',
+          'Celui qui reçoit les requêtes voit chaque nom de domaine et votre vraie adresse IP : il peut donc relier votre navigation à vous. Il ne voit ni le contenu des pages, ni les messages, ni les mots de passe, que HTTPS protège toujours. Une fuite est un problème de confidentialité, pas le signe d’un piratage de votre appareil.',
+      },
+      {
+        title: 'Pourquoi le DNS fuit',
+        body:
+          'Le plus souvent, un réglage passe avant le VPN : un serveur DNS saisi à la main dans le Wi‑Fi ou la box, le DNS privé d’Android, le DNS sécurisé du navigateur ou un ancien profil de configuration VPN. D’autres fuites arrivent quand le VPN coupe et que les requêtes repassent par le réseau local pendant quelques secondes, ou quand le réseau utilise IPv6 alors que le VPN ne couvre que IPv4. Les sites que vous excluez avec le split tunneling apparaissent hors du VPN, c’est normal.',
+      },
+      {
+        title: 'Corriger une fuite DNS sur iPhone, Android et Mac',
+        body:
+          'iPhone et iPad : dans Réglages → Wi‑Fi → ⓘ → Configurer le DNS, choisissez Automatique, et supprimez les profils inconnus dans Réglages → Général → VPN et gestion de l’appareil. Android : réglez le DNS privé sur Désactivé ou Automatique pendant que le VPN est actif, et activez VPN permanent et Bloquer les connexions sans VPN dans les paramètres VPN. Mac : supprimez les serveurs manuels dans Réglages Système → Wi‑Fi → Détails → DNS. Dans Chrome ou Firefox, désactivez le DNS sécurisé ou choisissez le même résolveur que dans le VPN. Reconnectez-vous, puis refaites le test.',
       },
       {
         title: 'Comment FollowNet gère le DNS',
         body:
-          'Pendant que FollowNet est connecté, vous choisissez le résolveur dans Réglages → DNS. « Par défaut » utilise le résolveur recommandé pour une compatibilité maximale. Cloudflare est rapide et axé confidentialité, Google largement disponible, Quad9 bloque les domaines malveillants connus, AdGuard bloque publicités, traqueurs et hameçonnage, et AdGuard Family ajoute un filtrage des contenus pour adultes.',
+          'Une fois FollowNet connecté, vous choisissez qui répond aux requêtes dans Réglages → DNS : Default, Cloudflare, Google, Quad9, AdGuard ou AdGuard Family. Réglages → Kill switch bloque Internet si le VPN coupe de façon inattendue, pour qu’aucune requête ne file vers le réseau local pendant la reconnexion. FollowNet fonctionne sur iPhone, iPad, Mac et Android avec un seul compte. L’offre Free a une limite de trafic hebdomadaire remise à zéro chaque lundi.',
         image: 'dns',
-        imageCaption: 'Préréglages DNS de FollowNet : Par défaut, Cloudflare, Google, AdGuard, AdGuard Family et Quad9.',
+        imageCaption: 'Préréglages DNS dans FollowNet : Default, Cloudflare, Google, AdGuard, AdGuard Family et Quad9.',
       },
       {
-        title: 'Choisir son résolveur',
+        title: 'Ce qu’un test ne prouve pas',
         body:
-          'Pour la plupart, Par défaut ou Cloudflare est le bon départ. Prenez Quad9 pour une protection supplémentaire contre les sites malveillants, AdGuard pour moins de publicité dans les apps et le navigateur, AdGuard Family pour les appareils des enfants. Si le site de la banque ou l’intranet de l’entreprise ne marche plus après le changement, revenez à Par défaut : les résolveurs filtrants bloquent parfois des domaines légitimes.',
-      },
-      {
-        title: 'Le DNS n’est pas du chiffrement',
-        body:
-          'Changer de DNS change qui répond aux requêtes ; cela ne chiffre pas votre trafic. C’est le tunnel VPN qui s’en charge. Ensemble, ils vous donnent les deux : un trafic chiffré et un résolveur de votre choix. Les profils réseau règlent les deux à la fois : Public Wi‑Fi utilise Quad9, Travel utilise Cloudflare.',
-      },
-      {
-        title: 'Tester les fuites',
-        body:
-          'Connectez FollowNet, ouvrez dans Safari un site de test de fuite DNS et lancez le test étendu. Les résolveurs affichés doivent appartenir au préréglage choisi ou au fournisseur VPN, pas à votre fournisseur d’accès ni à l’hôtel. Recommencez après un changement de réseau. Gardez iOS à jour et n’installez pas de profils VPN trouvés au hasard sur le web.',
+          'Un résultat propre vaut pour ce réseau, à cet instant. Refaites le test après un changement de réseau, de DNS ou de réglages du navigateur. Aucun VPN ne peut promettre zéro fuite dans tous les cas limites du système : gardez iOS, Android et macOS à jour. Pour les fuites WebRTC et IPv6, utilisez la page de vérification d’IP de ce site : elle tourne dans le navigateur et ne conserve rien.',
       },
     ],
     steps: {
-      title: 'Régler le DNS dans FollowNet',
+      title: 'Faire un test de fuite DNS en deux minutes',
       items: [
-        'Connectez FollowNet.',
-        'Ouvrez Réglages → DNS.',
-        'Choisissez un préréglage, par exemple Cloudflare ou Quad9.',
-        'Rechargez quelques sites et lancez un test de fuite DNS dans Safari.',
-        'Si quelque chose ne marche plus, revenez à Par défaut.',
+        'Coupez le VPN et notez le nom de votre fournisseur d’accès sur une page de vérification d’IP.',
+        'Connectez FollowNet, ou le VPN que vous voulez tester.',
+        'Ouvrez un site de test de fuite DNS comme dnsleaktest.com et lancez le test étendu.',
+        'Lisez la liste : vous devez voir les serveurs du VPN ou du DNS choisi, jamais ceux de votre fournisseur.',
+        'Recommencez en 4G/5G et sur un autre réseau Wi‑Fi.',
       ],
     },
     table: {
-      title: 'Quel préréglage DNS pour quel objectif',
-      head: ['Préréglage', 'Idéal pour', 'Remarque'],
+      title: 'Ce que signifie le résultat du test',
+      head: ['Résultat', 'Ce que ça veut dire', 'Que faire'],
       rows: [
-        ['Par défaut', 'Compatibilité maximale', 'Point de départ recommandé'],
-        ['Cloudflare', 'Vitesse et confidentialité', 'Utilisé par le profil Travel'],
-        ['Google', 'Fiabilité', 'Largement disponible'],
-        ['Quad9', 'Bloquer les domaines malveillants', 'Utilisé par Public Wi‑Fi et Restricted'],
-        ['AdGuard', 'Moins de pubs et de traqueurs', 'Peut bloquer des domaines légitimes'],
-        ['AdGuard Family', 'Appareils des enfants', 'Ajoute un filtre de contenus adultes'],
+        ['Seulement les serveurs du VPN ou du DNS choisi', 'Pas de fuite DNS', 'Rien'],
+        ['Votre fournisseur d’accès ou opérateur mobile', 'Fuite DNS', 'Retirez le DNS manuel, reconnectez, refaites le test'],
+        ['Le fournisseur DNS de votre navigateur', 'Le DNS sécurisé du navigateur passe avant le VPN', 'Désactivez-le ou alignez-le sur le VPN'],
+        ['Serveurs de l’hôtel, du bureau ou de l’école', 'Les requêtes sortent par le réseau local', 'Terminez la page de connexion, reconnectez, refaites le test'],
+        ['Société inconnue dans le pays du serveur VPN', 'En général, un partenaire d’hébergement ou DNS du VPN', 'Pas de souci si ce n’est pas votre fournisseur'],
+        ['Fuite seulement après un changement de réseau', 'Des requêtes ont filé pendant la reconnexion', 'Activez le kill switch'],
       ],
     },
     bullets: [
-      'Une fuite DNS révèle les domaines visités même si le trafic est chiffré',
-      'FollowNet permet de choisir le résolveur pendant la connexion',
-      'Quad9 et AdGuard ajoutent sécurité ou filtrage des pubs',
-      'Le choix du DNS ne remplace pas le chiffrement du VPN',
-      'Testez avec un site de fuite DNS après chaque changement',
+      'Une fuite DNS montre à votre fournisseur les sites visités, même avec le VPN',
+      'Lancez le test étendu, pas seulement le test standard',
+      'Si votre fournisseur apparaît dans les résultats, il y a fuite',
+      'DNS manuel, DNS privé et DNS sécurisé du navigateur causent la plupart des fuites',
+      'Le kill switch évite les fuites quand le VPN coupe',
     ],
     cta: CTA,
     faq: [
-      { q: 'Quel DNS est le plus privé ?', a: 'Cela dépend de la politique du fournisseur. Cloudflare et Quad9 publient leurs engagements de confidentialité : lisez-les et choisissez à qui vous faites confiance.' },
-      { q: 'AdGuard DNS peut-il remplacer un bloqueur de pubs ?', a: 'Il bloque de nombreux domaines publicitaires et de pistage dans toutes les apps, mais ne peut pas retirer les pubs servies depuis le même domaine que le contenu.' },
-      { q: 'Pourquoi un site ne marche-t-il plus après le changement de DNS ?', a: 'Les résolveurs filtrants bloquent parfois un domaine dont le site a besoin. Revenez à Par défaut et il devrait se charger.' },
-      { q: 'Dois-je forcément changer de DNS ?', a: 'Non. Par défaut fonctionne bien. Les préréglages DNS sont une option pour filtrer ou par préférence.' },
+      { q: 'Une fuite DNS est-elle dangereuse ?', a: 'Elle expose les domaines visités et votre vraie IP à l’opérateur du résolveur, en général votre fournisseur ou le propriétaire du Wi‑Fi. Le contenu des pages et les mots de passe restent protégés par HTTPS.' },
+      { q: 'Une fuite DNS révèle-t-elle mon adresse IP ?', a: 'Au résolveur, oui : il voit de quelle adresse vient chaque requête. Les sites que vous ouvrez voient toujours l’adresse du serveur VPN.' },
+      { q: 'Un test de fuite DNS est-il sûr ?', a: 'Oui. Le site fait interroger quelques noms aléatoires par votre appareil et montre quels serveurs ont posé la question. Vous n’installez rien et ne révélez rien de plus qu’à n’importe quel site.' },
+      { q: 'Mon iPhone peut-il avoir une fuite DNS avec un VPN ?', a: 'Oui, le plus souvent à cause d’un ancien profil de configuration, d’un DNS saisi à la main pour un réseau Wi‑Fi ou d’une coupure. Refaites le test après chaque changement.' },
+      { q: 'C’est quoi la protection contre les fuites DNS ?', a: 'L’app VPN gère elle-même vos requêtes DNS et bloque le trafic si le tunnel tombe. Dans FollowNet, vous choisissez le résolveur dans Réglages → DNS et activez Réglages → Kill switch.' },
+      { q: 'La navigation privée empêche-t-elle les fuites DNS ?', a: 'Non. Elle évite seulement de garder l’historique sur l’appareil. Les requêtes partent comme dans une fenêtre normale.' },
     ],
   },
 

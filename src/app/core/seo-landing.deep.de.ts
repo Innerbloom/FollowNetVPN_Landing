@@ -436,78 +436,80 @@ export const DEEP: DeepGuides = {
   },
 
   'what-is-dns-leak': {
-    h1: 'Was ist ein DNS-Leak und wie wählt man DNS mit VPN auf dem iPhone?',
+    h1: 'DNS-Leak-Test: Was ein DNS-Leak ist und wie Sie ihn beheben',
     lead:
-      'Jedes Mal, wenn Sie eine Website öffnen, fragt Ihr Gerät zuerst einen DNS-Server nach ihrer Adresse. Gehen diese Anfragen am VPN vorbei, sieht das Netz trotzdem, welche Websites Sie besuchen – das ist ein DNS-Leak. Hier steht, was das praktisch bedeutet und wie die DNS-Vorlagen von FollowNet dabei helfen.',
+      'Bei einem DNS-Leak fragt Ihr Gerät Webadressen am VPN vorbei ab, und Ihr Anbieter sieht weiter jede Seite, die Sie öffnen. So testen und beheben Sie das.',
     sections: [
-      {
-        title: 'DNS in einem Absatz',
-        body:
-          'DNS ist das Telefonbuch des Internets. Ihr iPhone fragt einen Resolver „Welche Adresse hat example.com?“, bevor es sich verbindet. Der Resolver erfährt also jede Domain, die Sie aufrufen. Ohne VPN ist das meist der Resolver Ihres Internetanbieters oder des WLANs – und die Anfragen laufen oft unverschlüsselt.',
-      },
       {
         title: 'Was ein DNS-Leak ist',
         body:
-          'Ein Leak entsteht, wenn der Tunnel Ihren Verkehr schützt, Namensanfragen aber trotzdem außerhalb des Tunnels an den Resolver des lokalen Netzes gehen. Der Inhalt bleibt verschlüsselt, doch das Netz sieht die Liste der besuchten Domains. Ursachen sind meist falsch konfigurierte Apps, manuell installierte Konfigurationsprofile oder Sonderfälle im Betriebssystem.',
+          'Bevor Ihr Smartphone eine Seite öffnet, fragt es einen DNS-Server nach deren Adresse. Mit VPN sollten diese Anfragen durch den Tunnel zum Resolver des VPN laufen. Ein Leak liegt vor, wenn sie stattdessen beim Internetanbieter, beim Mobilfunkanbieter oder beim WLAN-Betreiber landen. Die Seiten bleiben verschlüsselt, die Liste der besuchten Domains nicht.',
       },
       {
-        title: 'Wie FollowNet mit DNS umgeht',
+        title: 'Was ein Leak verrät und was nicht',
         body:
-          'Solange FollowNet verbunden ist, wählen Sie den Resolver unter Einstellungen → DNS. „Standard“ nutzt den empfohlenen Resolver für maximale Kompatibilität. Cloudflare ist schnell und datenschutzorientiert, Google weit verfügbar, Quad9 blockiert bekannte schädliche Domains, AdGuard blockiert Werbung, Tracker und Phishing-Domains, und AdGuard Family filtert zusätzlich Inhalte für Erwachsene.',
+          'Wer die geleakten Anfragen erhält, sieht jede Domain und Ihre echte IP-Adresse und kann Ihr Surfen so Ihnen zuordnen. Seiteninhalte, Nachrichten und Passwörter sieht er nicht, die schützt weiterhin HTTPS. Ein Leak ist ein Datenschutzproblem, kein Zeichen dafür, dass jemand in Ihr Gerät eingedrungen ist.',
+      },
+      {
+        title: 'Warum DNS-Leaks entstehen',
+        body:
+          'Meist hat eine Einstellung Vorrang vor dem VPN: ein von Hand eingetragener DNS-Server im WLAN oder Router, „Privates DNS“ unter Android, „Sicheres DNS“ im Browser oder ein altes VPN-Konfigurationsprofil. Andere Leaks entstehen, wenn das VPN kurz abbricht und Anfragen für einige Sekunden ins lokale Netz fallen, oder wenn das Netz IPv6 nutzt, das VPN aber nur IPv4 abdeckt. Seiten, die Sie per Split Tunneling am VPN vorbeischicken, tauchen erwartungsgemäß außerhalb auf.',
+      },
+      {
+        title: 'DNS-Leak beheben: iPhone, Android und Mac',
+        body:
+          'iPhone und iPad: Einstellungen → WLAN → ⓘ → DNS konfigurieren auf „Automatisch“ stellen und unbekannte Profile unter Einstellungen → Allgemein → VPN und Geräteverwaltung entfernen. Android: „Privates DNS“ bei aktivem VPN auf „Aus“ oder „Automatisch“ stellen und in den VPN-Einstellungen „Durchgehend aktives VPN“ und „Verbindungen ohne VPN blockieren“ einschalten. Mac: manuelle Server unter Systemeinstellungen → WLAN → Details → DNS löschen. In Chrome oder Firefox sicheres DNS ausschalten oder auf denselben Resolver wie im VPN stellen. Danach neu verbinden und erneut testen.',
+      },
+      {
+        title: 'So geht FollowNet mit DNS um',
+        body:
+          'Während FollowNet verbunden ist, wählen Sie unter Einstellungen → DNS, wer Anfragen beantwortet: Default, Cloudflare, Google, Quad9, AdGuard oder AdGuard Family. Einstellungen → Kill Switch blockiert das Internet, wenn das VPN unerwartet abbricht, damit beim Neuverbinden keine Anfragen ins lokale Netz rutschen. FollowNet läuft auf iPhone, iPad, Mac und Android mit einem Konto. Der Free-Tarif hat ein wöchentliches Datenlimit, das jeden Montag zurückgesetzt wird.',
         image: 'dns',
-        imageCaption: 'DNS-Vorlagen in FollowNet: Standard, Cloudflare, Google, AdGuard, AdGuard Family und Quad9.',
+        imageCaption: 'DNS-Voreinstellungen in FollowNet: Default, Cloudflare, Google, AdGuard, AdGuard Family und Quad9.',
       },
       {
-        title: 'Den Resolver wählen',
+        title: 'Was ein Test nicht beweist',
         body:
-          'Für die meisten ist Standard oder Cloudflare der richtige Start. Nehmen Sie Quad9 für zusätzlichen Schutz vor schädlichen Seiten, AdGuard für weniger Werbung in Apps und Browser, AdGuard Family für Kindergeräte. Funktioniert nach dem Wechsel die Bankseite oder das Firmenintranet nicht mehr, gehen Sie zurück zu Standard – filternde Resolver blockieren gelegentlich legitime Domains.',
-      },
-      {
-        title: 'DNS ist keine Verschlüsselung',
-        body:
-          'Ein DNS-Wechsel ändert, wer Anfragen beantwortet; er verschlüsselt Ihren Verkehr nicht. Das macht der VPN-Tunnel. Beides zusammen ergibt verschlüsselten Verkehr und einen Resolver Ihrer Wahl. Netzwerkprofile setzen beides auf einmal – Public Wi‑Fi nutzt Quad9, Travel nutzt Cloudflare.',
-      },
-      {
-        title: 'Auf Leaks testen',
-        body:
-          'Verbinden Sie FollowNet, öffnen Sie in Safari eine Website für DNS-Leak-Tests und starten Sie den erweiterten Test. Die angezeigten Resolver sollten zur gewählten Vorlage oder zum VPN-Anbieter gehören, nicht zu Ihrem Internetanbieter oder dem Hotel. Wiederholen Sie den Test nach einem Netzwechsel. Halten Sie iOS aktuell und installieren Sie keine beliebigen VPN-Konfigurationsprofile aus dem Netz.',
+          'Ein sauberes Ergebnis gilt für dieses Netz und diesen Moment. Testen Sie erneut, wenn Sie das Netz, die DNS-Voreinstellung oder Browser-Einstellungen ändern. Kein VPN kann null Leaks in jedem Sonderfall des Betriebssystems versprechen, halten Sie iOS, Android und macOS also aktuell. WebRTC- und IPv6-Leaks prüfen Sie auf unserer IP-Check-Seite: Sie läuft im Browser und speichert nichts.',
       },
     ],
     steps: {
-      title: 'DNS in FollowNet einstellen',
+      title: 'DNS-Leak-Test in zwei Minuten',
       items: [
-        'Verbinden Sie FollowNet.',
-        'Öffnen Sie Einstellungen → DNS.',
-        'Wählen Sie eine Vorlage – zum Beispiel Cloudflare oder Quad9.',
-        'Laden Sie einige Websites neu und starten Sie einen DNS-Leak-Test in Safari.',
-        'Wenn etwas nicht geht, zurück zu Standard.',
+        'VPN ausschalten und auf einer IP-Check-Seite den Namen Ihres Internetanbieters notieren.',
+        'FollowNet verbinden oder das VPN, das Sie testen möchten.',
+        'Eine DNS-Leak-Test-Seite wie dnsleaktest.com öffnen und den erweiterten Test starten.',
+        'Serverliste lesen: Dort sollten nur Server Ihres VPN oder des gewählten DNS-Anbieters stehen, nie Ihr Internetanbieter.',
+        'Im Mobilfunknetz und in einem anderen WLAN wiederholen.',
       ],
     },
     table: {
-      title: 'Welche DNS-Vorlage für welches Ziel',
-      head: ['Vorlage', 'Am besten für', 'Hinweis'],
+      title: 'Was Ihr DNS-Leak-Test bedeutet',
+      head: ['Ergebnis', 'Bedeutung', 'Was tun'],
       rows: [
-        ['Standard', 'Maximale Kompatibilität', 'Empfohlener Start'],
-        ['Cloudflare', 'Tempo und Datenschutz', 'Im Profil Travel'],
-        ['Google', 'Zuverlässigkeit', 'Weit verfügbar'],
-        ['Quad9', 'Blockieren schädlicher Domains', 'In den Profilen Public Wi‑Fi und Restricted'],
-        ['AdGuard', 'Weniger Werbung und Tracker', 'Blockiert manchmal legitime Domains'],
-        ['AdGuard Family', 'Kindergeräte', 'Zusätzlicher Filter für Erwachseneninhalte'],
+        ['Nur Server Ihres VPN oder gewählten DNS', 'Kein DNS-Leak', 'Nichts'],
+        ['Ihr Internet- oder Mobilfunkanbieter', 'DNS-Leak', 'Manuelles DNS entfernen, neu verbinden, erneut testen'],
+        ['Der DNS-Anbieter Ihres Browsers', 'Sicheres DNS im Browser übergeht das VPN', 'Ausschalten oder auf den VPN-Resolver stellen'],
+        ['Server von Hotel, Büro oder Schule', 'Anfragen laufen über das lokale Netz', 'Login-Seite abschließen, neu verbinden, erneut testen'],
+        ['Unbekannte Firma im Land des VPN-Servers', 'Meist Hosting- oder DNS-Partner des VPN', 'In Ordnung, solange es nicht Ihr Anbieter ist'],
+        ['Leak nur nach einem Netzwechsel', 'Anfragen entwischen beim Neuverbinden', 'Kill Switch einschalten'],
       ],
     },
     bullets: [
-      'Ein DNS-Leak verrät besuchte Domains trotz verschlüsseltem Verkehr',
-      'In FollowNet wählen Sie den Resolver bei aktiver Verbindung',
-      'Quad9 und AdGuard ergänzen Schutz oder Werbefilter',
-      'Die DNS-Wahl ersetzt nicht die VPN-Verschlüsselung',
-      'Nach Änderungen mit einer DNS-Leak-Testseite prüfen',
+      'Ein DNS-Leak zeigt Ihrem Anbieter trotz VPN, welche Seiten Sie besuchen',
+      'Starten Sie den erweiterten Test, nicht nur den Standardtest',
+      'Steht Ihr Anbieter in der Ergebnisliste, liegt ein Leak vor',
+      'Manuelles, privates und sicheres DNS im Browser verursachen die meisten Leaks',
+      'Ein Kill Switch verhindert Leaks, wenn das VPN abbricht',
     ],
     cta: CTA,
     faq: [
-      { q: 'Welcher DNS ist am privatesten?', a: 'Das hängt von der Richtlinie des Anbieters ab. Cloudflare und Quad9 veröffentlichen Datenschutzzusagen – lesen Sie sie und wählen Sie, wem Sie vertrauen.' },
-      { q: 'Kann AdGuard DNS einen Werbeblocker ersetzen?', a: 'Es blockiert viele Werbe- und Tracker-Domains in allen Apps, kann aber keine Werbung entfernen, die von derselben Domain wie der Inhalt kommt.' },
-      { q: 'Warum geht nach dem DNS-Wechsel eine Website nicht mehr?', a: 'Filternde Resolver blockieren manchmal eine benötigte Domain. Zurück zu Standard, dann sollte die Seite laden.' },
-      { q: 'Muss ich DNS überhaupt ändern?', a: 'Nein. Standard funktioniert gut. DNS-Vorlagen sind ein optionales Extra für Filter oder Vorlieben.' },
+      { q: 'Ist ein DNS-Leak gefährlich?', a: 'Er verrät die besuchten Domains und Ihre echte IP an den Betreiber des Resolvers, meist Ihren Anbieter oder den WLAN-Betreiber. Seiteninhalte und Passwörter schützt weiterhin HTTPS.' },
+      { q: 'Verrät ein DNS-Leak meine IP-Adresse?', a: 'Dem Resolver ja: Er sieht, von welcher Adresse jede Anfrage kommt. Die Websites selbst sehen weiterhin die Adresse des VPN-Servers.' },
+      { q: 'Ist ein DNS-Leak-Test sicher?', a: 'Ja. Die Testseite lässt Ihr Gerät einige zufällige Namen abfragen und zeigt, welche Server gefragt haben. Sie installieren nichts und geben nicht mehr preis als bei jeder anderen Website.' },
+      { q: 'Kann mein iPhone trotz VPN DNS leaken?', a: 'Ja, meist wegen eines alten Konfigurationsprofils, eines von Hand eingetragenen DNS-Servers für ein WLAN oder einer abgebrochenen Verbindung. Testen Sie nach jeder Änderung erneut.' },
+      { q: 'Was ist DNS-Leak-Schutz?', a: 'Die VPN-App übernimmt Ihre DNS-Anfragen selbst und blockiert den Verkehr, wenn der Tunnel abbricht. In FollowNet wählen Sie den Resolver unter Einstellungen → DNS und schalten Einstellungen → Kill Switch ein.' },
+      { q: 'Verhindert der Inkognito-Modus DNS-Leaks?', a: 'Nein. Inkognito speichert nur keinen Verlauf auf dem Gerät. Die Anfragen gehen genauso raus wie im normalen Fenster.' },
     ],
   },
 

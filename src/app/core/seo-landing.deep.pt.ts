@@ -436,78 +436,80 @@ export const DEEP: DeepGuides = {
   },
 
   'what-is-dns-leak': {
-    h1: 'O que é vazamento de DNS e como escolher o DNS com VPN no iPhone',
+    h1: 'Teste de vazamento de DNS: o que é e como corrigir',
     lead:
-      'Toda vez que você abre um site, o aparelho primeiro pergunta o endereço a um servidor DNS. Se essas consultas passam por fora da VPN, a rede ainda vê quais sites você visita — isso é vazamento de DNS. Veja o que isso significa na prática e como as opções de DNS do FollowNet entram nessa história.',
+      'Vazamento de DNS é quando o celular consulta os sites fora da VPN e o provedor de internet continua vendo cada site que você abre. Veja como testar e corrigir.',
     sections: [
-      {
-        title: 'DNS em um parágrafo',
-        body:
-          'O DNS é a lista telefônica da internet. O iPhone pergunta a um resolvedor «qual é o endereço de example.com?» antes de se conectar. Por isso o resolvedor fica sabendo de cada domínio que você procura. Sem VPN, ele costuma ser o do seu provedor ou da rede Wi‑Fi, e as consultas muitas vezes viajam sem criptografia.',
-      },
       {
         title: 'O que é vazamento de DNS',
         body:
-          'O vazamento acontece quando o túnel protege o tráfego, mas as consultas de nomes ainda vão para o resolvedor da rede local, por fora do túnel. O conteúdo continua criptografado, mas a rede vê a lista de domínios que você visita. As causas mais comuns são apps mal configurados, perfis de configuração instalados à mão ou casos-limite do sistema.',
+          'Antes de abrir um site, o celular pergunta a um servidor DNS qual é o endereço dele. Com a VPN ligada, essas consultas deveriam passar pelo túnel até o resolvedor da VPN. Há vazamento quando elas vão para o provedor de internet, para a operadora ou para a rede Wi‑Fi. As páginas continuam criptografadas, mas a lista de domínios que você visita, não.',
       },
       {
-        title: 'Como o FollowNet lida com o DNS',
+        title: 'O que um vazamento revela, e o que não revela',
         body:
-          'Enquanto o FollowNet está conectado, você escolhe o resolvedor em Ajustes → DNS. «Padrão» usa o resolvedor recomendado para máxima compatibilidade. Cloudflare é rápido e focado em privacidade, Google é amplamente disponível, Quad9 bloqueia domínios maliciosos conhecidos, AdGuard bloqueia anúncios, rastreadores e phishing, e AdGuard Family acrescenta filtro de conteúdo adulto.',
+          'Quem recebe as consultas vazadas vê cada domínio e o seu IP real, então consegue ligar a navegação a você. Não vê o conteúdo das páginas, mensagens ou senhas: o HTTPS continua protegendo isso. Vazamento é um problema de privacidade, não sinal de que invadiram o seu aparelho.',
+      },
+      {
+        title: 'Por que o DNS vaza',
+        body:
+          'Na maioria das vezes, alguma configuração passa por cima da VPN: um servidor DNS digitado no Wi‑Fi ou no roteador, o DNS privado do Android, o DNS seguro do navegador ou um perfil de configuração de VPN antigo. Outros vazamentos acontecem quando a VPN cai e as consultas voltam para a rede local por alguns segundos, ou quando a rede usa IPv6 e a VPN cobre só IPv4. Sites que você manda para fora da VPN com o split tunneling aparecem fora dela, e isso é esperado.',
+      },
+      {
+        title: 'Como corrigir no iPhone, no Android e no Mac',
+        body:
+          'iPhone e iPad: em Ajustes → Wi‑Fi → ⓘ → Configurar DNS, escolha Automático, e remova perfis que você não reconhece em Ajustes → Geral → VPN e Gerenciamento de Dispositivos. Android: deixe o DNS privado (DNS particular em alguns aparelhos) em Desativado ou Automático com a VPN ligada e ative VPN sempre ativa e Bloquear conexões sem VPN nas configurações de VPN. Mac: apague servidores manuais em Ajustes do Sistema → Wi‑Fi → Detalhes → DNS. No Chrome ou no Firefox, desative o DNS seguro ou use o mesmo resolvedor da VPN. Depois, reconecte e teste de novo.',
+      },
+      {
+        title: 'Como o FollowNet cuida do DNS',
+        body:
+          'Com o FollowNet conectado, você escolhe quem responde às consultas em Ajustes → DNS: Default, Cloudflare, Google, Quad9, AdGuard ou AdGuard Family. Ajustes → Kill switch bloqueia a internet se a VPN cair sem aviso, para nenhuma consulta escapar para a rede local na reconexão. O FollowNet funciona no iPhone, iPad, Mac e Android com uma só conta. O plano Free tem um limite semanal de tráfego que zera toda segunda-feira.',
         image: 'dns',
-        imageCaption: 'Opções de DNS no FollowNet: Padrão, Cloudflare, Google, AdGuard, AdGuard Family e Quad9.',
+        imageCaption: 'Opções de DNS no FollowNet: Default, Cloudflare, Google, AdGuard, AdGuard Family e Quad9.',
       },
       {
-        title: 'Como escolher o resolvedor',
+        title: 'O que o teste não garante',
         body:
-          'Para a maioria, Padrão ou Cloudflare é o ponto de partida certo. Escolha Quad9 para proteção extra contra sites maliciosos, AdGuard para menos anúncios nos apps e no navegador, AdGuard Family para aparelhos de crianças. Se depois da troca o site do banco ou a intranet da empresa parar de funcionar, volte para Padrão — resolvedores com filtro às vezes bloqueiam domínios legítimos.',
-      },
-      {
-        title: 'DNS não é criptografia',
-        body:
-          'Trocar o DNS muda quem responde às consultas; não criptografa o seu tráfego. Quem faz isso é o túnel da VPN. Juntos, eles dão as duas coisas: tráfego criptografado e um resolvedor escolhido por você. Os perfis de rede ajustam ambos de uma vez — o Public Wi‑Fi usa Quad9, o Travel usa Cloudflare.',
-      },
-      {
-        title: 'Como testar vazamentos',
-        body:
-          'Conecte o FollowNet, abra no Safari um site de teste de vazamento de DNS e rode o teste estendido. Os resolvedores mostrados devem pertencer à opção escolhida ou ao serviço de VPN, não ao seu provedor de casa nem ao hotel. Repita ao trocar de rede. Mantenha o iOS atualizado e não instale perfis de VPN aleatórios da internet.',
+          'Um resultado limpo vale para esta rede, neste momento. Teste de novo ao trocar de rede, de DNS ou de configuração do navegador. Nenhuma VPN pode prometer zero vazamentos em todos os casos extremos do sistema, então mantenha iOS, Android e macOS atualizados. Para vazamentos de WebRTC e IPv6, use a página de verificação de IP deste site: ela roda no navegador e não guarda nada.',
       },
     ],
     steps: {
-      title: 'Configurar o DNS no FollowNet',
+      title: 'Como fazer o teste de vazamento de DNS em dois minutos',
       items: [
-        'Conecte o FollowNet.',
-        'Abra Ajustes → DNS.',
-        'Escolha uma opção — por exemplo Cloudflare ou Quad9.',
-        'Recarregue alguns sites e rode um teste de vazamento de DNS no Safari.',
-        'Se algo quebrar, volte para Padrão.',
+        'Desligue a VPN e anote o nome do seu provedor numa página de verificação de IP.',
+        'Conecte o FollowNet ou a VPN que você quer testar.',
+        'Abra um site de teste de vazamento de DNS, como o dnsleaktest.com, e rode o teste estendido.',
+        'Confira a lista: devem aparecer servidores da VPN ou do DNS escolhido, nunca do seu provedor.',
+        'Repita nos dados móveis e em outra rede Wi‑Fi.',
       ],
     },
     table: {
-      title: 'Qual opção de DNS para cada objetivo',
-      head: ['Opção', 'Melhor para', 'Observação'],
+      title: 'O que o resultado do teste significa',
+      head: ['Resultado', 'O que significa', 'O que fazer'],
       rows: [
-        ['Padrão', 'Máxima compatibilidade', 'Ponto de partida recomendado'],
-        ['Cloudflare', 'Velocidade e privacidade', 'Usado no perfil Travel'],
-        ['Google', 'Confiabilidade', 'Amplamente disponível'],
-        ['Quad9', 'Bloquear domínios maliciosos', 'Usado nos perfis Public Wi‑Fi e Restricted'],
-        ['AdGuard', 'Menos anúncios e rastreadores', 'Pode bloquear domínios legítimos'],
-        ['AdGuard Family', 'Aparelhos de crianças', 'Acrescenta filtro de conteúdo adulto'],
+        ['Só servidores da VPN ou do DNS escolhido', 'Sem vazamento de DNS', 'Nada'],
+        ['Seu provedor de internet ou operadora', 'Vazamento de DNS', 'Tire o DNS manual, reconecte e teste de novo'],
+        ['O provedor de DNS do navegador', 'O DNS seguro do navegador passa por cima da VPN', 'Desative ou use o mesmo resolvedor da VPN'],
+        ['Servidores do hotel, do escritório ou da faculdade', 'As consultas saem pela rede local', 'Conclua o login da rede, reconecte e teste de novo'],
+        ['Empresa desconhecida no país do servidor VPN', 'Em geral, parceiro de hospedagem ou DNS da VPN', 'Tudo certo se não for o seu provedor'],
+        ['Vazamento só depois de trocar de rede', 'Consultas escaparam na reconexão', 'Ative o kill switch'],
       ],
     },
     bullets: [
-      'Vazamento de DNS revela os domínios visitados mesmo com tráfego criptografado',
-      'O FollowNet deixa você escolher o resolvedor com a VPN conectada',
-      'Quad9 e AdGuard acrescentam segurança ou filtro de anúncios',
-      'Escolher o DNS não substitui a criptografia da VPN',
-      'Depois de mudar, teste em um site de vazamento de DNS',
+      'Com vazamento de DNS, o provedor vê os sites que você visita mesmo com a VPN',
+      'Rode o teste estendido, não só o padrão',
+      'Se o seu provedor aparece no resultado, há vazamento',
+      'DNS manual, DNS privado e DNS seguro do navegador causam a maioria dos vazamentos',
+      'O kill switch evita vazamentos quando a VPN cai',
     ],
     cta: CTA,
     faq: [
-      { q: 'Qual DNS é o mais privado?', a: 'Depende da política do provedor. Cloudflare e Quad9 publicam seus compromissos de privacidade; leia e escolha em quem confia.' },
-      { q: 'O AdGuard DNS substitui um bloqueador de anúncios?', a: 'Ele bloqueia muitos domínios de anúncios e rastreamento em todos os apps, mas não remove anúncios servidos pelo mesmo domínio do conteúdo.' },
-      { q: 'Por que um site parou de funcionar depois de trocar o DNS?', a: 'Resolvedores com filtro às vezes bloqueiam um domínio de que o site precisa. Volte para Padrão e ele deve carregar.' },
-      { q: 'Preciso trocar o DNS?', a: 'Não. O Padrão funciona bem. As opções de DNS são um extra para filtragem ou preferência.' },
+      { q: 'Vazamento de DNS é perigoso?', a: 'Ele expõe os domínios que você visita e o seu IP real a quem opera o resolvedor, em geral o provedor ou o dono do Wi‑Fi. O conteúdo das páginas e as senhas seguem protegidos pelo HTTPS.' },
+      { q: 'Vazamento de DNS mostra o meu IP?', a: 'Para o resolvedor, sim: ele vê de qual endereço veio cada consulta. Os sites que você abre continuam vendo o endereço do servidor VPN.' },
+      { q: 'O teste de vazamento de DNS é seguro?', a: 'Sim. O site faz o seu aparelho consultar alguns nomes aleatórios e mostra quais servidores perguntaram. Você não instala nada nem revela mais do que a qualquer outro site.' },
+      { q: 'O iPhone pode vazar DNS com a VPN ligada?', a: 'Pode, quase sempre por causa de um perfil de configuração antigo, de um DNS digitado à mão numa rede Wi‑Fi ou de uma queda da conexão. Teste de novo depois de cada mudança.' },
+      { q: 'O que é proteção contra vazamento de DNS?', a: 'É quando o app de VPN cuida das consultas DNS e bloqueia o tráfego se o túnel cair. No FollowNet, você escolhe o resolvedor em Ajustes → DNS e liga Ajustes → Kill switch.' },
+      { q: 'A aba anônima evita vazamento de DNS?', a: 'Não. A aba anônima só não guarda o histórico no aparelho. As consultas saem do mesmo jeito que numa janela normal.' },
     ],
   },
 
