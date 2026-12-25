@@ -5,32 +5,81 @@ const CTA = 'Descargar en App Store';
 
 export const ES: Record<CoreLandingSlug, LandingContent> = {
   'vpn-for-iphone': {
-    h1: 'VPN para iPhone — rápida, privada y fácil de usar',
+    h1: 'VPN para iPhone: para qué sirve y cómo activarla',
     lead:
-      'FollowNet es una VPN para iOS pensada para iPhone y iPad: conexión con un toque, WireGuard e IKEv2, Smart Connect para redes restrictivas y un plan gratuito sin tarjeta de crédito.',
+      'Una VPN en el iPhone cifra el tráfico de todas las apps, por Wi‑Fi y con datos móviles. Instala una app, permite la VPN una vez y toca Conectar.',
     sections: [
       {
-        title: '¿Por qué usar una VPN en el iPhone?',
+        title: 'Qué hace una VPN en tu iPhone',
         body:
-          'El Wi‑Fi público, los hotspots de viaje y algunos operadores móviles exponen tu tráfico a espionaje o limitaciones de velocidad. Una VPN cifra la conexión y ayuda a mantener privados la navegación, la mensajería y el streaming en iOS.',
+          'Con la VPN activada, el iPhone envía todo su tráfico por un túnel cifrado hasta un servidor VPN. El Wi‑Fi de la cafetería, el hotel o el aeropuerto y tu operador solo ven que estás conectado a una VPN, no qué webs y apps abres. Las webs ven la IP del servidor en lugar de la tuya. Funciona con todas las apps, no solo con Safari.',
+        image: 'connect',
+        imageCaption: 'Un toque en Conectar activa la VPN.',
       },
       {
-        title: 'Hecha para iOS, no un clon genérico',
+        title: 'Lo que una VPN no hace',
         body:
-          'FollowNet usa las API nativas de VPN de iOS (Network Extension) y reúne Atajos, conexión automática, DNS personalizado y las ubicaciones listadas actualmente en la app en una interfaz pensada para el iPhone.',
+          'Una VPN no frena el phishing, el malware ni los mensajes de estafa, y no te oculta de los servicios en los que tienes sesión iniciada: Google, Instagram o tu banco siguen sabiendo que eres tú. Úsala para tener privacidad en redes que no controlas y mantén iOS actualizado.',
+      },
+      {
+        title: '¿El iPhone tiene VPN integrada?',
+        body:
+          'No una lista para usar. iOS incluye un cliente VPN para IKEv2, IPSec y L2TP en Ajustes → General → VPN y gestión de dispositivos, pero necesita la dirección de un servidor y unas credenciales, casi siempre de tu empresa. Retransmisión privada de iCloud tampoco es una VPN: forma parte de iCloud+, protege sobre todo Safari y no permite elegir el país del servidor. Para todas las apps y con elección de servidor necesitas una app de VPN.',
+      },
+      {
+        title: 'Cómo saber si la VPN está activa y cómo apagarla',
+        body:
+          'Con la VPN conectada aparece un icono VPN en la barra de estado; en los iPhone con Face ID, desliza hacia abajo desde la esquina superior derecha para verlo en el centro de control. Tras instalar una app de VPN también aparece un interruptor VPN en Ajustes. Para apagarla, toca Desconectar en la app o desactiva ese interruptor. Los perfiles antiguos se borran en Ajustes → General → VPN y gestión de dispositivos.',
+      },
+      {
+        title: 'FollowNet en el iPhone',
+        body:
+          'FollowNet empieza con el protocolo Smart, que elige una opción que funcione en la red actual y cambia a otra si falla la conexión. En Ajustes → Protocolo VPN también puedes elegir IKEv2, WireGuard, AmneziaWG o Hysteria2. Ajustes → Conexión automática activa la VPN sola por Wi‑Fi, con datos móviles o siempre, y Ajustes → Kill switch bloquea internet si la VPN se cae de forma inesperada. Además hay widget en la pantalla de inicio, control en el centro de control y Atajos de Apple.',
+        image: 'autoconnect',
+        imageCaption: 'La conexión automática activa la VPN al unirte a una red Wi‑Fi.',
+      },
+      {
+        title: 'Plan Free y Premium',
+        body:
+          'El plan Free da acceso a los servidores básicos con un límite semanal de tráfico que se reinicia cada lunes, para que pruebes FollowNet en tus propias redes. Premium desbloquea todos los servidores y quita el límite semanal, para hasta 5 dispositivos. Una cuenta sirve en iPhone, iPad, Mac y Android, y puedes empezar en modo invitado, sin cuenta.',
       },
     ],
+    steps: {
+      title: 'Cómo activar una VPN en el iPhone',
+      items: [
+        'Descarga FollowNet en el App Store.',
+        'Abre la app y sigue como invitado, o inicia sesión con Apple, Google o un código por correo.',
+        'Toca Conectar y elige Permitir cuando iOS pida añadir configuraciones VPN; luego confirma con Face ID, Touch ID o tu código.',
+        'Comprueba el icono VPN en la barra de estado o en el centro de control.',
+        'Pon Ajustes → Conexión automática en Solo Wi‑Fi y activa Ajustes → Kill switch.',
+      ],
+    },
+    table: {
+      title: 'Opciones de VPN en el iPhone',
+      head: ['Opción', 'Qué protege', 'Conviene saber'],
+      rows: [
+        ['App de VPN como FollowNet', 'Todas las apps, por Wi‑Fi y con datos móviles', 'Eliges el servidor; Free tiene límite semanal'],
+        ['Retransmisión privada de iCloud', 'Sobre todo Safari', 'Requiere iCloud+; no eliges el país del servidor'],
+        ['VPN configurada a mano en Ajustes', 'Todas las apps', 'Necesita servidor y credenciales, normalmente de la empresa'],
+        ['Sin VPN', 'Nada adicional', 'HTTPS oculta el contenido, pero la red ve qué webs visitas'],
+      ],
+    },
     bullets: [
-      'Plan Free con tráfico semanal — prueba antes de suscribirte',
-      'WireGuard, IKEv2, AmneziaWG, Hysteria2 y VLESS Reality (Smart Connect elige cuando hace falta)',
-      'El tratamiento de datos se explica en nuestra Política de privacidad',
-      'Premium: datos ilimitados y las ubicaciones incluidas en el plan actual',
+      'Una VPN cifra todas las apps, por Wi‑Fi y con datos móviles',
+      'iOS trae un cliente VPN, no un servicio de VPN',
+      'Retransmisión privada de iCloud protege sobre todo Safari',
+      'El icono VPN indica que la conexión está activa',
+      'La conexión automática y el Kill switch te protegen sin pensarlo',
     ],
     cta: CTA,
     faq: [
-      { q: '¿FollowNet es una VPN gratis para iPhone?', a: 'Sí. FollowNet ofrece un plan gratuito con tráfico semanal. Premium elimina el límite y da acceso a las ubicaciones que la app muestra para ese plan.' },
-      { q: '¿FollowNet funciona en iPad?', a: 'Sí. La misma app de iOS funciona en iPhone y iPad.' },
-      { q: '¿Qué protocolo VPN conviene usar en iOS?', a: 'WireGuard es rápido y moderno. IKEv2 es estable en redes móviles. Smart Connect elige automáticamente el mejor protocolo para tu red.' },
+      { q: '¿El iPhone trae una VPN gratis?', a: 'No. iOS se conecta a un servidor VPN que ya tengas, pero no incluye ninguno. Retransmisión privada es una función de pago de iCloud+ para Safari, no una VPN completa.' },
+      { q: '¿Hay una VPN gratis para iPhone?', a: 'Sí. FollowNet tiene un plan Free con servidores básicos y un límite semanal de tráfico que se reinicia cada lunes. Premium quita el límite.' },
+      { q: '¿Conviene dejar la VPN siempre activada?', a: 'En redes Wi‑Fi públicas o desconocidas, sí. Ajustes → Conexión automática lo hace por ti. Si una web da problemas, sácala de la VPN en Ajustes → Split tunneling.' },
+      { q: '¿La VPN gasta batería del iPhone?', a: 'Un poco, por el cifrado. WireGuard consume poca batería, y la conexión automática en Solo Wi‑Fi mantiene la VPN apagada cuando no la necesitas.' },
+      { q: '¿Cómo compruebo que la VPN funciona?', a: 'Busca el icono VPN y abre la página de comprobación de IP de esta web: debe mostrar la ubicación del servidor VPN, no la tuya.' },
+      { q: '¿Cómo desactivo la VPN en el iPhone?', a: 'Toca Desconectar en la app o usa el interruptor VPN de Ajustes. Tras desconectar a mano, internet funciona con normalidad; el kill switch solo actúa si la VPN se cae sola.' },
+      { q: '¿FollowNet funciona en iPad y Mac?', a: 'Sí. Una cuenta sirve en iPhone, iPad, Mac y Android. Premium cubre hasta 5 dispositivos.' },
     ],
   },
   'wireguard-vpn-ios': {

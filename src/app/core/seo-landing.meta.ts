@@ -8,10 +8,10 @@ type LandingMeta = Partial<Record<AppLang, SeoCopy>> & { en: SeoCopy };
 const M: Record<CoreLandingSlug, LandingMeta> = {
   'vpn-for-iphone': {
     en: {
-      title: 'VPN for iPhone — FollowNet | Free iOS VPN App',
-      ogTitle: 'VPN for iPhone — FollowNet',
+      title: 'iPhone VPN: What It Does and How to Turn It On | FollowNet',
+      ogTitle: 'VPN for iPhone: what it does and how to turn it on',
       description:
-        'Download a VPN built for iPhone: WireGuard, VLESS Reality, Smart Connect, free weekly traffic. No card required to try. Available on the App Store.',
+        'A VPN for iPhone encrypts every app on Wi‑Fi and mobile data. See how to turn an iOS VPN on, how it differs from Private Relay, and try FollowNet free.',
     },
     ru: {
       title: 'VPN для iPhone — FollowNet | Бесплатный VPN для iOS',
