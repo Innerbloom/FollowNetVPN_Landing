@@ -40,7 +40,7 @@
 | /de/vpn-for-iphone (DE, AT, CH) | 0 | 378 | 17.4 |
 | /pt/vpn-for-iphone (BR) | 0 | 294 | 17.8 |
 | /fr/vpn-for-iphone (FR, BE) | 0 | 0 | — |
-| /es/vpn-for-iphone (ES, MX, LatAm) | 0 | 186 | 15.4 |
+| /es/vpn-for-iphone (ES, MX, LatAm) | 0 | 186 | 14.9 |
 | /uk/vpn-for-iphone (UA) | 0 | 138 | 17.2 |
 | Итого | 0 | 1008 | ~17 |
 
