@@ -27,3 +27,29 @@
 **Заметки:** на /ip-check в dnsNote написано, что приложение проверяет DNS-утечки, а экран проверки IP и утечек по blog-facts.md ещё не выпущен; поправить при работе над /ip-check. Lastmod в sitemap для гайдов берётся из seo-landing.content.ts и не видит правок в seo-landing.deep.*.ts.
 
 **После (проверить 2027-01-21):** —
+
+## 2026-12-25 · /vpn-for-iphone (en, de, pt, fr, es, uk)
+
+**Запросы:** en: vpn for iphone, iphone vpn, ios vpn · de: vpn iphone, vpn für iphone, vpn für ios, vpn auf iphone · pt: vpn iphone, vpn para iphone, vpn no iphone, como usar vpn no iphone · fr: vpn iphone, vpn sur iphone, c'est quoi vpn iphone · es: vpn para iphone, vpn iphone, vpn ios · uk: vpn на айфоні, впн для айфона, впн для ios
+
+**До (28 дней, 2026-11-27…2026-12-24, целевые страны):**
+
+| Страница | Клики | Показы | Позиция |
+|---|---|---|---|
+| /vpn-for-iphone (US, GB, CA) | 0 | 12 | ~28 |
+| /de/vpn-for-iphone (DE, AT, CH) | 0 | 378 | 17.4 |
+| /pt/vpn-for-iphone (BR) | 0 | 294 | 17.8 |
+| /fr/vpn-for-iphone (FR, BE) | 0 | 0 | — |
+| /es/vpn-for-iphone (ES, MX, LatAm) | 0 | 186 | 15.4 |
+| /uk/vpn-for-iphone (UA) | 0 | 138 | 17.2 |
+| Итого | 0 | 1008 | ~17 |
+
+Все 6 URL в индексе. На de/es/pt страница ловит и запросы про iPad (vpn ipad, vpn für ipad): это тема 7, /vpn-for-ipad.
+
+**Конкуренты:** Proton, NordVPN, Surfshark, ExpressVPN, обзорщики (TechRadar, Macworld, netzwelt, cybernews). Чаще всего отвечают: встроен ли VPN в iPhone, как поставить и включить, как понять, что VPN работает, бесплатно ли. Чего не было у нас: шагов, ответа про встроенный VPN и iCloud Private Relay, значка VPN, честных ограничений; на de/pt/fr/es/uk было 2 раздела и 3 FAQ, а description был английский (у core-страниц без ручной меты брался description из en). На странице упоминался ещё не выпущенный VLESS Reality и «протоколы для обхода блоков».
+
+**Что сделал:** переписал страницу на 6 языках: H1 и title начинаются с местного запроса, прямой ответ в первом абзаце (он же description на языке страницы, ≤160 знаков), 6 разделов (что делает VPN, чего не делает, встроенный VPN и Private Relay, как понять, что VPN включён, FollowNet на iPhone, Free и Premium), 5 шагов, таблица «варианты VPN на iPhone», 7 FAQ. Ручная мета en переписана. Факты только из blog-facts.md. Убрал VLESS Reality из общей разметки Organization/WebSite в index.html. Дизайн не трогал. Внутренние ссылки уже есть с 7 гайдов, главной и хаба гайдов; canonical, hreflang (7 языков + x-default) и FAQPage на месте. Коммит bb68b5a. Скриншоты: превью 500 px и 1440 px, de и uk, тёмной темы нет.
+
+**Заметки:** главная и блок «Kostenloses Tool» показывают Multi-Hop, Tor, VLESS Reality и 32 страны, а blog-facts.md называет Multi-hop, Tor и VLESS не выпущенными и перечисляет 8 локаций. Похоже, blog-facts.md отстал от приложения; пока страницы пишу строго по нему.
+
+**После (проверить 2027-01-22):** —
