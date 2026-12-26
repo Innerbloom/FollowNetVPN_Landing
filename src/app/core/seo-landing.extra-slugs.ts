@@ -32,7 +32,8 @@ export type ExtraLandingSlug =
   | 'tor-over-vpn'
   | 'vpn-local-network-access'
   | 'webrtc-leak-test'
-  | 'ipv6-leak-test';
+  | 'ipv6-leak-test'
+  | 'free-vpn';
 
 export const EXTRA_LANDING_SLUGS: readonly ExtraLandingSlug[] = [
   'vless-reality-ios',
@@ -67,9 +68,19 @@ export const EXTRA_LANDING_SLUGS: readonly ExtraLandingSlug[] = [
   'vpn-local-network-access',
   'webrtc-leak-test',
   'ipv6-leak-test',
+  'free-vpn',
 ];
 
 const EXTRA_LABELS: Record<ExtraLandingSlug, Record<AppLang, string>> = {
+  'free-vpn': {
+    en: 'Free VPN',
+    ru: 'Бесплатный VPN',
+    uk: 'Безкоштовний VPN',
+    de: 'Kostenloses VPN',
+    es: 'VPN gratis',
+    fr: 'VPN gratuit',
+    pt: 'VPN grátis',
+  },
   'vpn-for-mac': {
     en: 'VPN for Mac',
     ru: 'VPN для Mac',

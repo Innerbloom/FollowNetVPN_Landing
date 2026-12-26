@@ -106,6 +106,6 @@ export const GUIDE_CATEGORIES: GuideCategory[] = [
       fr: 'Free et Premium, la limite hebdomadaire et FollowNet dans Chrome.',
       pt: 'Free e Premium, o limite semanal e o FollowNet no Chrome.',
     },
-    slugs: ['free-vpn-iphone', 'free-vpn-vs-paid', 'vpn-free-weekly-limit', 'vpn-premium-unlimited', 'vpn-chrome-extension', 'vpn-vs-proxy'],
+    slugs: ['free-vpn', 'free-vpn-iphone', 'free-vpn-vs-paid', 'vpn-free-weekly-limit', 'vpn-premium-unlimited', 'vpn-chrome-extension', 'vpn-vs-proxy'],
   },
 ];

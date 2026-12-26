@@ -3,7 +3,7 @@ import type { LandingSlug } from './seo-landing.slugs';
 /** Curated blog → guide links. The reverse (guide → blog) is derived from this map. */
 const BLOG_GUIDES: Record<string, LandingSlug[]> = {
   'follownet-features-overview': ['smart-connect-vpn', 'network-profiles-ios', 'vpn-for-iphone'],
-  'free-vs-premium-honest': ['free-vpn-vs-paid', 'vpn-free-weekly-limit', 'vpn-premium-unlimited'],
+  'free-vs-premium-honest': ['free-vpn', 'free-vpn-vs-paid', 'vpn-free-weekly-limit', 'vpn-premium-unlimited'],
   'which-protocol-when': ['wireguard-vpn-ios', 'ikev2-vpn-ios', 'hysteria2-vpn-ios'],
   'chrome-extension': ['vpn-chrome-extension', 'vpn-vs-proxy'],
   'smart-connect-explained': ['smart-connect-vpn', 'vpn-not-connecting-iphone', 'wireguard-vs-ikev2'],
@@ -23,7 +23,7 @@ const BLOG_GUIDES: Record<string, LandingSlug[]> = {
   'follownet-roadmap-2026': ['amneziawg-vpn-ios', 'vpn-chrome-extension'],
   'network-profiles-four-presets': ['network-profiles-ios', 'dns-vpn-ios', 'vpn-split-tunneling-ios'],
   'vpn-control-widget': ['vpn-widgets-ios', 'vpn-iphone-shortcuts'],
-  'free-weekly-traffic': ['vpn-free-weekly-limit', 'free-vpn-iphone', 'vpn-for-students'],
+  'free-weekly-traffic': ['free-vpn', 'vpn-free-weekly-limit', 'free-vpn-iphone', 'vpn-for-students'],
   'premium-devices-seats': ['vpn-premium-unlimited', 'vpn-for-ipad', 'vpn-for-remote-work'],
   'chrome-extension-architecture': ['vpn-chrome-extension', 'what-is-kill-switch-vpn'],
   'passwordless-account-restore': ['how-to-setup-vpn-iphone', 'vpn-for-beginners'],

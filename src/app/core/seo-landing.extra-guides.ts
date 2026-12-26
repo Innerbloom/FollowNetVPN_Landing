@@ -26,6 +26,69 @@ const UI: Record<AppLang, { cta: string; chromeCta: string; details: string; pra
 
 export const EXTRA_GUIDES: ExtraGuide[] = [
   {
+    slug: 'free-vpn',
+    label: {
+      en: 'Free VPN',
+      ru: 'Бесплатный VPN',
+      uk: 'Безкоштовний VPN',
+      de: 'Kostenloses VPN',
+      es: 'VPN gratis',
+      fr: 'VPN gratuit',
+      pt: 'VPN grátis',
+    },
+    seed: {
+      en: {
+        h1: 'Free VPN: what you get and where the catch is',
+        lead: 'A free VPN encrypts your connection at no cost, but every free plan has a catch. FollowNet Free has core servers and a weekly data cap that resets on Monday.',
+        details: 'Every free VPN pays for its servers somehow: a paid plan, ads or user data. A free plan from a paid VPN is the safest model.',
+        use: 'Install FollowNet from the App Store, Google Play or the Mac App Store, continue as a guest or sign in, allow the VPN configuration and tap Connect.',
+        limits: 'Free has core servers and a weekly cap that resets on Monday. Premium opens all servers, removes the cap and covers up to five devices.',
+      },
+      de: {
+        h1: 'Kostenloses VPN: was es kann, wo der Haken ist',
+        lead: 'Ein kostenloses VPN verschlüsselt Ihre Verbindung, doch jeder Gratis-Tarif hat einen Haken. FollowNet Free: Basis-Server und Wochenlimit, Neustart montags.',
+        details: 'Jedes Gratis-VPN finanziert seine Server irgendwie: per Abo, Werbung oder Nutzerdaten. Der Gratis-Tarif eines Bezahl-VPNs ist das sicherste Modell.',
+        use: 'FollowNet aus dem App Store, von Google Play oder aus dem Mac App Store laden, als Gast fortfahren oder anmelden, VPN-Konfiguration erlauben und auf Verbinden tippen.',
+        limits: 'Free bietet Basis-Server und ein Wochenlimit mit Neustart am Montag. Premium öffnet alle Server, hebt das Limit auf und gilt für bis zu fünf Geräte.',
+      },
+      pt: {
+        h1: 'VPN grátis: o que você ganha e quais os limites',
+        lead: 'Uma VPN grátis criptografa sua conexão, mas todo plano grátis tem um porém. O FollowNet Free tem servidores básicos e limite semanal que zera na segunda.',
+        details: 'Toda VPN grátis paga os servidores de algum jeito: plano pago, anúncios ou dados dos usuários. O plano grátis de uma VPN paga é o modelo mais seguro.',
+        use: 'Baixe o FollowNet na App Store, no Google Play ou na Mac App Store, continue como convidado ou entre, permita a configuração de VPN e toque em Conectar.',
+        limits: 'O Free tem servidores básicos e limite semanal que zera na segunda. O Premium libera todos os servidores, tira o limite e cobre até cinco aparelhos.',
+      },
+      fr: {
+        h1: 'VPN gratuit : ce qu’il offre et où est le piège',
+        lead: 'Un VPN gratuit chiffre votre connexion, mais toute offre gratuite a ses limites. FollowNet Free : serveurs de base et quota hebdo remis à zéro le lundi.',
+        details: 'Chaque VPN gratuit finance ses serveurs d’une façon ou d’une autre : offre payante, publicité ou données. L’offre gratuite d’un VPN payant est le modèle le plus sûr.',
+        use: 'Installez FollowNet depuis l’App Store, Google Play ou le Mac App Store, continuez en invité ou connectez-vous, autorisez la configuration VPN et activez la connexion.',
+        limits: 'Free comprend les serveurs de base et un quota hebdomadaire remis à zéro le lundi. Premium ouvre tous les serveurs, supprime le quota et couvre jusqu’à cinq appareils.',
+      },
+      es: {
+        h1: 'VPN gratis: qué ofrece y cuál es la trampa',
+        lead: 'Una VPN gratis cifra tu conexión, pero todo plan gratuito tiene trampa. FollowNet Free: servidores básicos y un límite semanal que se reinicia el lunes.',
+        details: 'Toda VPN gratis paga sus servidores de alguna forma: plan de pago, anuncios o datos de usuarios. El plan gratis de una VPN de pago es el modelo más seguro.',
+        use: 'Descarga FollowNet desde la App Store, Google Play o la Mac App Store, sigue como invitado o inicia sesión, permite la configuración VPN y toca Conectar.',
+        limits: 'Free tiene servidores básicos y un límite semanal que se reinicia el lunes. Premium abre todos los servidores, quita el límite y cubre hasta cinco dispositivos.',
+      },
+      uk: {
+        h1: 'Безкоштовний VPN: що він дає і де підступ',
+        lead: 'Безкоштовний VPN шифрує з’єднання без оплати, але кожен такий тариф має підступ. FollowNet Free: базові сервери й тижневий ліміт, що оновлюється в понеділок.',
+        details: 'Кожен безкоштовний VPN якось оплачує сервери: платним тарифом, рекламою чи даними користувачів. Безкоштовний тариф платного VPN — найбезпечніша модель.',
+        use: 'Встановіть FollowNet з App Store, Google Play або Mac App Store, продовжте як гість або увійдіть, дозвольте конфігурацію VPN і натисніть «Підключити».',
+        limits: 'Free дає базові сервери й тижневий ліміт, що оновлюється в понеділок. Premium відкриває всі сервери, знімає ліміт і покриває до п’яти пристроїв.',
+      },
+      ru: {
+        h1: 'Бесплатный VPN: что он даёт и в чём подвох',
+        lead: 'Бесплатный VPN шифрует соединение без оплаты, но у любого бесплатного тарифа есть подвох. FollowNet Free: базовые серверы и недельный лимит до понедельника.',
+        details: 'Серверы VPN стоят денег, поэтому каждый бесплатный VPN как-то окупается: платным тарифом, рекламой или данными пользователей. Безопаснее всего freemium — бесплатный тариф с ограничениями рядом с платным без них. Устанавливайте только из официальных магазинов приложений.',
+        use: 'Установите FollowNet из App Store, Google Play или Mac App Store, продолжите как гость или войдите по коду из письма, через Apple или Google, разрешите конфигурацию VPN и нажмите «Подключить».',
+        limits: 'Free даёт базовые серверы и недельный лимит трафика, который сбрасывается каждый понедельник. Premium открывает все серверы, снимает лимит и работает на пяти устройствах. VPN не защищает от фишинга и вредоносных программ.',
+      },
+    },
+  },
+  {
     slug: 'vpn-for-mac',
     label: {
       en: 'VPN for Mac',
@@ -1668,6 +1731,7 @@ export const EXTRA_GUIDES: ExtraGuide[] = [
 
 /** High-value extras to include in sitemap (competitor-style SEO, not every brand page). */
 export const SITEMAP_EXTRA_SLUGS: ExtraLandingSlug[] = [
+  'free-vpn',
   'multi-hop-vpn',
   'tor-over-vpn',
   'vpn-local-network-access',

@@ -94,7 +94,7 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
   readonly premiumPlanSavePercent = premiumPlanSavePercent;
 
   readonly faqItems: FaqItem[] = [
-    { q: 'FAQ_Q1', a: 'FAQ_A1', guides: ['free-vpn-iphone', 'vpn-for-iphone'] },
+    { q: 'FAQ_Q1', a: 'FAQ_A1', guides: ['free-vpn', 'free-vpn-iphone', 'vpn-for-iphone'] },
     { q: 'FAQ_Q2', a: 'FAQ_A2' },
     { q: 'FAQ_Q3', a: 'FAQ_A3', guides: ['best-vpn-iphone'] },
     { q: 'FAQ_Q4', a: 'FAQ_A4', guides: ['dns-vpn-ios'] },

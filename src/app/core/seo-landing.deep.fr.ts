@@ -1827,4 +1827,83 @@ export const DEEP: DeepGuides = {
       }
     ]
   },
+  'free-vpn': {
+    h1: 'VPN gratuit : ce qu’il offre et où est le piège',
+    lead:
+      'Un VPN gratuit chiffre votre connexion, mais toute offre gratuite a ses limites. FollowNet Free : serveurs de base et quota hebdo remis à zéro le lundi.',
+    sections: [
+      {
+        title: 'Un VPN gratuit est-il vraiment gratuit ?',
+        body:
+          'Faire tourner des serveurs VPN coûte de l’argent, donc chaque VPN gratuit se finance d’une façon ou d’une autre. Le modèle le plus sûr est le freemium : une offre gratuite limitée à côté d’une offre payante sans limites. D’autres affichent de la publicité, revendent des données sur votre activité ou font passer le trafic d’autres personnes par votre appareil. Avant d’installer, vérifiez le modèle. FollowNet est freemium : Free avec quota hebdomadaire, Premium sans.',
+      },
+      {
+        title: 'Ce qu’un VPN gratuit protège, et ce qu’il ne protège pas',
+        body:
+          'Un bon VPN gratuit fait le même travail de base qu’un payant : il chiffre le trafic entre votre appareil et le serveur VPN. Le Wi‑Fi du café ou de l’hôtel et votre fournisseur d’accès voient que vous utilisez un VPN, pas les sites et applis que vous ouvrez, et les sites voient l’adresse IP du serveur à la place de la vôtre. Il n’arrête ni le phishing, ni les malwares, ni les messages d’arnaque, et les services où vous êtes connecté, comme Google ou Instagram, savent toujours que c’est vous.',
+        image: 'connect',
+        imageCaption: 'Un appui sur le grand bouton de connexion active le VPN.',
+      },
+      {
+        title: 'Comment repérer un VPN gratuit à risque',
+        body:
+          'Passez votre chemin si vous ne savez pas qui édite l’appli, si la politique de confidentialité manque ou reste floue, ou si elle réclame vos contacts, photos ou position pour fonctionner. « Illimité et gratuit pour toujours », sans offre payante ni publicité, doit vous faire demander comment il paie ses serveurs. Installez uniquement depuis l’App Store, Google Play ou le Chrome Web Store. Une extension de navigateur protège ce navigateur, pas tout l’appareil.',
+      },
+      {
+        title: 'Un VPN gratuit sur iPhone, Android, Mac et Chrome',
+        body:
+          'FollowNet existe sur iPhone et iPad, Mac et Android, ainsi qu’en extension Chrome. Un seul compte fonctionne partout. La connexion se fait sans mot de passe, avec un code à usage unique reçu par e-mail ou avec Apple ou Google, et vous pouvez aussi démarrer en mode invité, sans compte. Les applis mobiles et Mac protègent toutes les applis de l’appareil ; l’extension couvre seulement Chrome.',
+      },
+      {
+        title: 'Ce que comprend FollowNet Free, et où il s’arrête',
+        body:
+          'Free donne accès aux serveurs de base avec un quota de trafic hebdomadaire remis à zéro chaque lundi. Une fois épuisé, le trafic gratuit revient le lundi, ou Premium supprime le quota. Premium ouvre aussi tous les serveurs et fonctionne sur cinq appareils maximum avec un seul abonnement. Les serveurs sont en France, en Allemagne, en Finlande, au Royaume-Uni, en Espagne, au Canada et aux États-Unis, et Emplacement optimal choisit celui au ping le plus bas.',
+        image: 'servers',
+        imageCaption: 'Emplacement optimal choisit le serveur au ping le plus bas.',
+      },
+      {
+        title: 'Quand le gratuit suffit, et quand payer',
+        body:
+          'Une offre gratuite convient à un usage ponctuel : Wi‑Fi public au café, à l’hôtel ou à l’aéroport, un voyage, ou essayer un VPN avant de s’engager. Si le VPN reste actif toute la journée, si vous téléchargez de gros fichiers ou voulez l’utiliser sur plusieurs appareils, le quota s’épuise vite et une offre payante devient plus logique. Commencez en gratuit, regardez combien de trafic vous consommez vraiment, puis décidez.',
+      },
+    ],
+    steps: {
+      title: 'Démarrer un VPN gratuit en deux minutes',
+      items: [
+        'Installez FollowNet depuis l’App Store, Google Play ou le Mac App Store.',
+        'Ouvrez l’appli et continuez en invité, ou connectez-vous avec un code e-mail, Apple ou Google.',
+        'Autorisez la configuration VPN quand l’appareil le demande. Cela n’arrive qu’une fois.',
+        'Appuyez sur le grand bouton de connexion et gardez Emplacement optimal.',
+        'Vérifiez que l’icône VPN apparaît dans la barre d’état, puis naviguez normalement.',
+      ],
+    },
+    table: {
+      title: 'Les types de VPN gratuits comparés',
+      head: ['Type', 'Ce que vous obtenez', 'La contrepartie'],
+      rows: [
+        ['Offre gratuite d’un VPN payant (FollowNet Free)', 'De vraies applis et du chiffrement, moins de serveurs', 'Un quota de données ou d’autres limites'],
+        ['Appli gratuite « illimitée » avec pub', 'Pas de quota', 'Publicité, éditeur et usage des données souvent flous'],
+        ['Extension de navigateur gratuite', 'S’installe vite', 'Protège un seul navigateur'],
+        ['Essai gratuit d’un VPN payant', 'Toutes les fonctions quelques jours', 'Carte souvent demandée, puis abonnement'],
+        ['Votre propre serveur VPN', 'Contrôle total', 'Compétences techniques, et le serveur est payant'],
+      ],
+    },
+    bullets: [
+      'Chaque VPN gratuit se finance : offre payante, pub ou vos données',
+      'L’offre gratuite d’un VPN payant est le modèle le plus sûr',
+      'Installez uniquement depuis les stores officiels',
+      'FollowNet Free : serveurs de base, quota hebdo remis à zéro le lundi',
+      'Premium : tous les serveurs, sans quota, jusqu’à 5 appareils',
+    ],
+    cta: CTA,
+    faq: [
+      { q: 'Existe-t-il un VPN totalement gratuit ?', a: 'Oui, beaucoup d’applis ne coûtent rien. Quelqu’un paie quand même les serveurs : les abonnés d’une offre payante, des annonceurs ou des acheteurs de données. Vérifiez lequel avant d’installer.' },
+      { q: 'Les VPN gratuits sont-ils sûrs ?', a: 'Certains oui, d’autres non. L’offre gratuite d’un éditeur qui vend aussi un abonnement est en général le choix le plus sûr. Évitez les applis sans éditeur clair, sans politique de confidentialité ou avec des autorisations inutiles.' },
+      { q: 'FollowNet est-il gratuit ?', a: 'Oui. FollowNet Free donne accès aux serveurs de base avec un quota hebdomadaire remis à zéro chaque lundi. Premium supprime le quota, ouvre tous les serveurs et couvre jusqu’à cinq appareils.' },
+      { q: 'Faut-il un compte pour FollowNet Free ?', a: 'Non, vous pouvez démarrer en mode invité. Un compte, par code e-mail ou connexion Apple ou Google, permet d’utiliser la même offre sur iPhone, iPad, Mac, Android et Chrome.' },
+      { q: 'Un VPN gratuit ralentit-il Internet ?', a: 'Tout VPN fait passer le trafic par son serveur, donc un serveur proche compte. Emplacement optimal dans FollowNet choisit celui au ping le plus bas, et le Speed Test intégré mesure débit descendant, montant et ping.' },
+      { q: 'Un VPN gratuit me rend-il anonyme ?', a: 'Non. Il cache votre trafic au réseau local et votre IP aux sites, mais les comptes connectés, les cookies et les sites eux-mêmes peuvent encore vous reconnaître.' },
+      { q: 'VPN gratuit ou payant : quelle différence ?', a: 'En général les limites, pas le chiffrement : quota de données, moins de serveurs, moins d’appareils. Chez FollowNet, Premium apporte tous les serveurs, aucun quota hebdomadaire et jusqu’à cinq appareils.' },
+    ],
+  },
 };

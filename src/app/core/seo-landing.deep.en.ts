@@ -1827,4 +1827,83 @@ export const DEEP: DeepGuides = {
       }
     ]
   },
+  'free-vpn': {
+    h1: 'Free VPN: what you get and where the catch is',
+    lead:
+      'A free VPN encrypts your connection at no cost, but every free plan has a catch. FollowNet Free has core servers and a weekly data cap that resets on Monday.',
+    sections: [
+      {
+        title: 'Is a free VPN really free?',
+        body:
+          'Running VPN servers costs money, so every free VPN pays for itself somehow. The safest model is freemium: a free plan with limits next to a paid plan without them. Others show ads, sell data about what you do, or route other people’s traffic through your device. Before you install one, find out which model it uses. FollowNet is freemium: a Free plan with a weekly cap and a Premium subscription without it.',
+      },
+      {
+        title: 'What a free VPN protects, and what it doesn’t',
+        body:
+          'A good free VPN does the same core job as a paid one: it encrypts traffic between your device and the VPN server. The café or hotel Wi‑Fi and your internet provider see that you use a VPN, not which sites and apps you open, and websites see the server’s IP address instead of yours. It doesn’t stop phishing, malware or scam messages, and services you are signed in to, such as Google or Instagram, still know it’s you.',
+        image: 'connect',
+        imageCaption: 'One tap on Connect turns the VPN on.',
+      },
+      {
+        title: 'How to spot a risky free VPN',
+        body:
+          'Walk away if you can’t tell who runs the app, if the privacy policy is missing or vague, or if it asks for contacts, photos or location to work. “Unlimited, free forever” with no paid plan and no ads should make you ask how it pays its bills. Install only from the App Store, Google Play or the Chrome Web Store, and remember that a browser extension protects that browser, not the whole device.',
+      },
+      {
+        title: 'A free VPN on iPhone, Android, Mac and Chrome',
+        body:
+          'FollowNet has apps for iPhone and iPad, Mac and Android, plus a Chrome extension. One account works on all of them. You can sign in without a password, with a one-time code sent by email or with Apple or Google, or start in guest mode without an account. The phone and Mac apps protect every app on the device; the Chrome extension covers Chrome only.',
+      },
+      {
+        title: 'What FollowNet Free includes and where it stops',
+        body:
+          'Free gives you the core servers and a weekly traffic cap that resets every Monday. When you use it up, free traffic comes back on Monday, or Premium removes the cap. Premium also opens all servers and works on up to five devices with one subscription. The servers are in France, Germany, Finland, the United Kingdom, Spain, Canada and the USA, and Optimal location picks the one with the lowest ping.',
+        image: 'servers',
+        imageCaption: 'Optimal location picks the server with the lowest ping.',
+      },
+      {
+        title: 'When free is enough, and when to pay',
+        body:
+          'A free plan fits occasional use: public Wi‑Fi in a café, a hotel or an airport, a trip, or trying a VPN before you commit. If the VPN stays on all day, you download large files, or you want it on several devices, a capped plan will run out and a paid plan makes more sense. Start free, see how much traffic you really use, then decide.',
+      },
+    ],
+    steps: {
+      title: 'How to start a free VPN in two minutes',
+      items: [
+        'Install FollowNet from the App Store, Google Play or the Mac App Store.',
+        'Open the app and continue as a guest, or sign in with an email code, Apple or Google.',
+        'Allow the VPN configuration when your device asks. This happens only once.',
+        'Tap Connect and leave Optimal location selected.',
+        'Check that the VPN icon appears in the status bar, then browse as usual.',
+      ],
+    },
+    table: {
+      title: 'Types of free VPN compared',
+      head: ['Type', 'What you get', 'The catch'],
+      rows: [
+        ['Free plan of a paid VPN (FollowNet Free)', 'Real apps and encryption, fewer servers', 'A data cap or other limits'],
+        ['“Unlimited” free app with ads', 'No data cap', 'Ads, and often an unclear owner and data use'],
+        ['Free browser extension', 'Quick to install', 'Protects one browser only'],
+        ['Free trial of a paid VPN', 'All features for a few days', 'Often needs a card and renews into a paid plan'],
+        ['Your own VPN server', 'Full control', 'Setup skills, and you pay for the server'],
+      ],
+    },
+    bullets: [
+      'Every free VPN pays for itself: a paid plan, ads or your data',
+      'A free plan from a paid VPN is the safest model',
+      'Install only from official app stores',
+      'FollowNet Free: core servers, weekly cap that resets on Monday',
+      'Premium: all servers, no cap, up to 5 devices',
+    ],
+    cta: CTA,
+    faq: [
+      { q: 'Is there a completely free VPN?', a: 'Yes, many apps cost nothing to use. Someone still pays for the servers, though: subscribers to a paid plan, advertisers, or buyers of user data. Check which one before you install.' },
+      { q: 'Are free VPNs safe?', a: 'Some are, some aren’t. A free plan from a company that also sells a paid plan is usually the safest choice. Avoid apps with no clear owner, no privacy policy, or permissions they don’t need.' },
+      { q: 'Is FollowNet free?', a: 'Yes. FollowNet Free gives you the core servers and a weekly traffic cap that resets every Monday. Premium removes the cap, opens all servers and covers up to five devices.' },
+      { q: 'Do I need an account to use FollowNet Free?', a: 'No. You can start in guest mode. An account, with an email code or Apple or Google sign-in, lets you use the same plan on iPhone, iPad, Mac, Android and Chrome.' },
+      { q: 'Does a free VPN slow down my internet?', a: 'Any VPN adds a detour through its server, so a nearby server matters. Optimal location in FollowNet picks the server with the lowest ping, and the in-app Speed Test shows download, upload and ping.' },
+      { q: 'Does a free VPN make me anonymous?', a: 'No. It hides your traffic from the local network and your IP from websites, but accounts you are signed in to, cookies and the sites themselves can still recognise you.' },
+      { q: 'What is the difference between a free and a paid VPN?', a: 'Usually limits rather than encryption: data caps, fewer servers and fewer devices. With FollowNet, Premium adds all servers, no weekly cap and up to five devices.' },
+    ],
+  },
 };

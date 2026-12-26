@@ -805,7 +805,7 @@ const EN: Record<CoreLandingSlug, LandingContent> = {
 export const LANDING_RELATED: Record<CoreLandingSlug, LandingSlug[]> = {
   'vpn-for-iphone': ['how-to-setup-vpn-iphone', 'free-vpn-iphone', 'best-vpn-iphone', 'vpn-widgets-ios'],
   'wireguard-vpn-ios': ['hysteria2-vpn-ios', 'amneziawg-vpn-ios', 'smart-connect-vpn', 'vpn-speed-test-ios'],
-  'free-vpn-iphone': ['vpn-for-iphone', 'how-to-setup-vpn-iphone', 'vpn-chrome-extension', 'no-logs-vpn'],
+  'free-vpn-iphone': ['free-vpn', 'vpn-for-iphone', 'how-to-setup-vpn-iphone', 'vpn-chrome-extension'],
   'vpn-for-ipad': ['vpn-for-iphone', 'vpn-for-mac', 'auto-connect-vpn-ios', 'dns-vpn-ios'],
   'ikev2-vpn-ios': ['wireguard-vpn-ios', 'hysteria2-vpn-ios', 'smart-connect-vpn', 'vpn-for-gaming-iphone'],
   'vpn-for-wifi': ['auto-connect-vpn-ios', 'secure-vpn-iphone', 'vpn-for-travel', 'smart-connect-vpn'],
@@ -828,8 +828,9 @@ export const LANDING_RELATED: Record<CoreLandingSlug, LandingSlug[]> = {
 
 /** Related guides for the extra (long-tail) guides — curated, every target is a strong page. */
 const EXTRA_RELATED: Record<ExtraLandingSlug, LandingSlug[]> = {
+  'free-vpn': ['free-vpn-iphone', 'free-vpn-mac', 'free-vpn-vs-paid', 'vpn-free-weekly-limit'],
   'vpn-for-mac': ['how-to-setup-vpn-mac', 'free-vpn-mac', 'wireguard-vpn-mac', 'vpn-chrome-extension'],
-  'free-vpn-mac': ['vpn-for-mac', 'vpn-free-weekly-limit', 'free-vpn-vs-paid', 'how-to-setup-vpn-mac'],
+  'free-vpn-mac': ['vpn-for-mac', 'free-vpn', 'vpn-free-weekly-limit', 'free-vpn-vs-paid'],
   'how-to-setup-vpn-mac': ['vpn-for-mac', 'wireguard-vpn-mac', 'what-is-kill-switch-vpn', 'free-vpn-mac'],
   'wireguard-vpn-mac': ['vpn-for-mac', 'wireguard-vs-ikev2', 'amneziawg-vpn-ios', 'smart-connect-vpn'],
   'what-is-a-vpn': ['how-vpn-works', 'do-i-need-a-vpn', 'vpn-for-beginners', 'free-vpn-vs-paid'],
@@ -837,7 +838,7 @@ const EXTRA_RELATED: Record<ExtraLandingSlug, LandingSlug[]> = {
   'do-i-need-a-vpn': ['what-is-a-vpn', 'vpn-for-wifi', 'free-vpn-vs-paid', 'vpn-for-beginners'],
   'vpn-for-beginners': ['how-to-setup-vpn-iphone', 'what-is-a-vpn', 'vpn-free-weekly-limit', 'vpn-not-connecting-iphone'],
   'vpn-vs-proxy': ['vpn-chrome-extension', 'vpn-for-mac', 'how-vpn-works', 'what-is-kill-switch-vpn'],
-  'free-vpn-vs-paid': ['vpn-free-weekly-limit', 'vpn-premium-unlimited', 'free-vpn-iphone', 'no-logs-vpn'],
+  'free-vpn-vs-paid': ['free-vpn', 'vpn-free-weekly-limit', 'vpn-premium-unlimited', 'free-vpn-iphone'],
   'what-is-dns-leak': ['webrtc-leak-test', 'ipv6-leak-test', 'dns-vpn-ios', 'what-is-kill-switch-vpn'],
   'vpn-hotel-wifi': ['captive-portal-vpn-iphone', 'vpn-airport-wifi', 'network-profiles-ios', 'vpn-slow-iphone'],
   'vpn-airport-wifi': ['vpn-hotel-wifi', 'vpn-for-travel', 'captive-portal-vpn-iphone', 'vpn-free-weekly-limit'],
@@ -856,7 +857,7 @@ const EXTRA_RELATED: Record<ExtraLandingSlug, LandingSlug[]> = {
   'vpn-slow-iphone': ['vpn-speed-test-ios', 'wireguard-vs-ikev2', 'vpn-not-connecting-iphone', 'smart-connect-vpn'],
   'captive-portal-vpn-iphone': ['vpn-hotel-wifi', 'vpn-airport-wifi', 'vpn-not-connecting-iphone', 'auto-connect-vpn-ios'],
   'vless-reality-ios': ['smart-connect-vpn', 'network-profiles-ios', 'amneziawg-vpn-ios', 'hysteria2-vpn-ios'],
-  'vpn-free-weekly-limit': ['vpn-premium-unlimited', 'free-vpn-vs-paid', 'free-vpn-iphone', 'vpn-speed-test-ios'],
+  'vpn-free-weekly-limit': ['free-vpn', 'vpn-premium-unlimited', 'free-vpn-vs-paid', 'free-vpn-iphone'],
   'vpn-premium-unlimited': ['vpn-free-weekly-limit', 'free-vpn-vs-paid', 'vpn-chrome-extension', 'how-to-setup-vpn-iphone'],
   'vpn-iphone-shortcuts': ['network-profiles-ios', 'auto-connect-vpn-ios', 'vpn-widgets-ios', 'smart-connect-vpn'],
   'vpn-battery-iphone': ['auto-connect-vpn-ios', 'wireguard-vs-ikev2', 'vpn-slow-iphone', 'network-profiles-ios'],

@@ -72,6 +72,7 @@
 /vpn-local-network-access
 /webrtc-leak-test
 /ipv6-leak-test
+/free-vpn
 /blog/follownet-features-overview
 /blog/free-vs-premium-honest
 /blog/which-protocol-when
@@ -173,6 +174,7 @@
 /ru/vpn-local-network-access
 /ru/webrtc-leak-test
 /ru/ipv6-leak-test
+/ru/free-vpn
 /ru/blog/follownet-features-overview
 /ru/blog/free-vs-premium-honest
 /ru/blog/which-protocol-when
@@ -274,6 +276,7 @@
 /de/vpn-local-network-access
 /de/webrtc-leak-test
 /de/ipv6-leak-test
+/de/free-vpn
 /de/blog/follownet-features-overview
 /de/blog/free-vs-premium-honest
 /de/blog/which-protocol-when
@@ -375,6 +378,7 @@
 /es/vpn-local-network-access
 /es/webrtc-leak-test
 /es/ipv6-leak-test
+/es/free-vpn
 /es/blog/follownet-features-overview
 /es/blog/free-vs-premium-honest
 /es/blog/which-protocol-when
@@ -476,6 +480,7 @@
 /fr/vpn-local-network-access
 /fr/webrtc-leak-test
 /fr/ipv6-leak-test
+/fr/free-vpn
 /fr/blog/follownet-features-overview
 /fr/blog/free-vs-premium-honest
 /fr/blog/which-protocol-when
@@ -577,6 +582,7 @@
 /pt/vpn-local-network-access
 /pt/webrtc-leak-test
 /pt/ipv6-leak-test
+/pt/free-vpn
 /pt/blog/follownet-features-overview
 /pt/blog/free-vs-premium-honest
 /pt/blog/which-protocol-when
@@ -678,6 +684,7 @@
 /uk/vpn-local-network-access
 /uk/webrtc-leak-test
 /uk/ipv6-leak-test
+/uk/free-vpn
 /uk/blog/follownet-features-overview
 /uk/blog/free-vs-premium-honest
 /uk/blog/which-protocol-when
