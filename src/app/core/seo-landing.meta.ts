@@ -2,6 +2,7 @@ import { AppLang } from './i18n.service';
 import { CoreLandingSlug, LandingSlug, landingSlugFromPath, landingLabel } from './seo-landing.slugs';
 import type { SeoCopy } from './seo-copy';
 import { isExtraLandingSlug } from './seo-landing.extra-slugs';
+import { landingSerpCopy } from './seo-landing.serp';
 
 type LandingMeta = Partial<Record<AppLang, SeoCopy>> & { en: SeoCopy };
 
@@ -333,6 +334,9 @@ export function titleFromH1(h1: string, label: string): string {
   // one that already names the brand would read "… FollowNet | FollowNet".
   const shortHeadOk = head.length >= 15 && !head.includes('FollowNet');
   if ((head.length >= 25 || shortHeadOk) && brand(head).length <= 60) return brand(head);
+  // A leading question is complete on its own: "¿Qué es una VPN? …" → "¿Qué es una VPN? | FollowNet".
+  const question = h1.match(/^.{14,58}?\?(?=\s)/)?.[0];
+  if (question) return brand(question).length <= 60 ? brand(question) : question;
   const cut = h1.slice(0, 60);
   const comma = cut.lastIndexOf(', ');
   // Prefer ending on a whole clause ("…: unlimited traffic, more locations") over a dangling word.
@@ -350,10 +354,19 @@ export function metaDescriptionFromLead(lead: string, lang: AppLang): string {
   const cut = text.slice(0, 156);
   const sentenceEnd = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('! '), cut.lastIndexOf('? '));
   if (sentenceEnd >= 90) return cut.slice(0, sentenceEnd + 1);
+  // A shorter whole sentence plus the product line beats a snippet that stops mid-phrase.
+  if (sentenceEnd >= 60) {
+    const sentence = cut.slice(0, sentenceEnd + 1);
+    return /\bMac/.test(sentence) ? sentence : `${sentence} ${DESCRIPTION_TAIL[lang]}`;
+  }
   return `${cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:—–-]+$/, '')}…`;
 }
 
 export function getLandingSeoCopy(slug: LandingSlug, lang: AppLang): SeoCopy {
+  return { ...baseLandingSeoCopy(slug, lang), ...landingSerpCopy(slug, lang) };
+}
+
+function baseLandingSeoCopy(slug: LandingSlug, lang: AppLang): SeoCopy {
   if (isExtraLandingSlug(slug)) {
     const label = landingLabel(slug, lang);
     return {

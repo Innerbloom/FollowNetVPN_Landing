@@ -58,5 +58,25 @@
 /hide-ip-iphone  /what-is-a-vpn  301
 /:lang/hide-ip-iphone  /:lang/what-is-a-vpn  301
 
+# Blog posts without a single click in three months, merged into the guide on the same topic (2026-12-26).
+/blog/what-no-logs-means  /no-logs-vpn  301
+/:lang/blog/what-no-logs-means  /:lang/no-logs-vpn  301
+/blog/when-vpn-wont-help  /do-i-need-a-vpn  301
+/:lang/blog/when-vpn-wont-help  /:lang/do-i-need-a-vpn  301
+/blog/passwordless-login  /how-to-setup-vpn-iphone  301
+/:lang/blog/passwordless-login  /:lang/how-to-setup-vpn-iphone  301
+/blog/passwordless-account-restore  /how-to-setup-vpn-iphone  301
+/:lang/blog/passwordless-account-restore  /:lang/how-to-setup-vpn-iphone  301
+/blog/premium-devices-seats  /vpn-premium-unlimited  301
+/:lang/blog/premium-devices-seats  /:lang/vpn-premium-unlimited  301
+/blog/multi-device-premium  /vpn-premium-unlimited  301
+/:lang/blog/multi-device-premium  /:lang/vpn-premium-unlimited  301
+/blog/network-profiles-four-presets  /network-profiles-ios  301
+/:lang/blog/network-profiles-four-presets  /:lang/network-profiles-ios  301
+/blog/free-weekly-traffic  /vpn-free-weekly-limit  301
+/:lang/blog/free-weekly-traffic  /:lang/vpn-free-weekly-limit  301
+/blog/public-wifi-risks  /vpn-for-wifi  301
+/:lang/blog/public-wifi-risks  /:lang/vpn-for-wifi  301
+
 # Legacy ?lang= URLs are redirected client-side to /ru/…, /de/… (Pages rules can't match query strings).
 # No SPA fallback: every real page is prerendered as <route>.html; anything else gets 404.html with a 404 status.

@@ -7,6 +7,7 @@ import { SeoService } from '../../core/seo.service';
 import { landingContent, landingRelated, type LandingContent } from '../../core/seo-landing.content';
 import { isLandingSlug, landingLabel, LandingSlug } from '../../core/seo-landing.slugs';
 import { hasLandingMeta, metaDescriptionFromLead, titleFromH1 } from '../../core/seo-landing.meta';
+import { landingSerpCopy } from '../../core/seo-landing.serp';
 import { environment } from '../../../environments/environment';
 import { deepGuideCached } from '../../core/seo-landing.deep';
 import type { LandingShot } from '../../core/seo-landing.content';
@@ -131,6 +132,7 @@ export class SeoLandingComponent implements OnInit {
         : {
             title: titleFromH1(this.content.h1, landingLabel(slug, lang)),
             description: metaDescriptionFromLead(this.content.lead, lang),
+            ...landingSerpCopy(slug, lang),
           }),
     });
     this.seo.updateForRoute(`/${slug}`, lang);

@@ -44,10 +44,7 @@ export class BlogPostComponent implements OnInit {
 
   /** Diagram per post (null = the post has no diagram). */
   private static readonly VISUALS: Record<string, BlogVisualKind> = {
-    'public-wifi-risks': 'tunnel',
     'travel-vpn-roaming': 'tunnel',
-    'what-no-logs-means': 'tunnel',
-    'when-vpn-wont-help': 'tunnel',
     'follownet-features-overview': 'tunnel',
     'app-store-vpn-review': 'tunnel',
     'which-protocol-when': 'protocols',
@@ -55,18 +52,12 @@ export class BlogPostComponent implements OnInit {
     'speed-test-in-app': 'protocols',
     'follownet-roadmap-2026': 'protocols',
     'smart-connect-explained': 'smart',
-    'multi-device-premium': 'devices',
-    'premium-devices-seats': 'devices',
-    'passwordless-login': 'devices',
-    'passwordless-account-restore': 'devices',
-    'free-weekly-traffic': 'quota',
     'free-vs-premium-honest': 'quota',
     'dns-profiles-explained': 'dns',
     'chrome-extension': 'chrome',
     'chrome-extension-architecture': 'chrome',
     'chrome-vs-ios-vpn': 'chrome',
     'auto-connect-wifi-lte': 'autoconnect',
-    'network-profiles-four-presets': 'autoconnect',
     'ios-widgets-vpn': 'autoconnect',
     'vpn-control-widget': 'smart',
   };
