@@ -53,3 +53,17 @@
 **Заметки:** главная и блок «Kostenloses Tool» показывают Multi-Hop, Tor, VLESS Reality и 32 страны, а blog-facts.md называет Multi-hop, Tor и VLESS не выпущенными и перечисляет 8 локаций. Похоже, blog-facts.md отстал от приложения; пока страницы пишу строго по нему.
 
 **После (проверить 2027-01-22):** —
+
+## 2026-12-26 · /free-vpn, новая страница (en, de, pt, fr, es, uk)
+
+**Запросы:** en: free vpn, is a free vpn safe, free vs paid vpn · de: kostenloses VPN, VPN kostenlos, Gratis-VPN · pt: vpn grátis, vpn gratuita, vpn grátis é segura · fr: vpn gratuit, vpn gratuit ou payant · es: vpn gratis, vpn gratis segura · uk: безкоштовний VPN, чи безпечний безкоштовний VPN
+
+**До (28 дней, 2026-11-29…2026-12-26, без России):** страницы не было. Главные запросы почти не показывают сайт: «free vpn» 1 показ (поз. 30), «vpn free» 6 показов (поз. 39.8), оба на /fr/free-vpn-vs-paid, 0 кликов. «vpn gratis», «vpn grátis», «vpn gratuit», «kostenloses vpn», «безкоштовний vpn» без уточнения устройства: 0 показов. Соседние страницы за тот же период: /de/free-vpn-iphone 422 показа (поз. 22.2), /fr/free-vpn-vs-paid 114 (21.7), /es/free-vpn-vs-paid 83 (15.3), /pt/free-vpn-vs-paid 75 (12.7), /free-vpn-mac 42 (6.1).
+
+**Конкуренты:** в топе Proton (страница free-vpn на всех языках), NordVPN (de: «Ist ein kostenloses VPN wirklich kostenlos?»), TechRadar, Tom's Guide, Cybernews, top10vpn, vpnoverview, pcwelt, netzwelt, hardware.com.br, futura-sciences. Человек ищет: есть ли нормальный бесплатный VPN, в чём подвох, безопасен ли он, чем отличается от платного. У Proton нет таблицы и FAQ на странице, у NordVPN бесплатного тарифа нет.
+
+**Что сделал:** новая страница /free-vpn на 6 языках из готовых блоков гайда: H1 и title начинаются с местного запроса, прямой ответ в первом абзаце (он же description, ≤160 знаков), 6 разделов (как бесплатный VPN окупается, что защищает и что нет, как распознать рискованный, FollowNet на iPhone/Android/Mac/Chrome, что входит во Free и где он заканчивается, когда хватит бесплатного), 5 шагов, таблица «виды бесплатных VPN», 7 FAQ. Недельный лимит Free назван прямо. Факты только из blog-facts.md. Ссылки на страницу: FAQ главной, хаб гайдов (раздел Free), связанные гайды /free-vpn-iphone, /free-vpn-mac, /free-vpn-vs-paid, /vpn-free-weekly-limit, 2 статьи блога. canonical, hreflang (7 языков + x-default), sitemap, FAQPage и BreadcrumbList на месте. ru сделан коротким, только потому что без него не проходит типизация и маршрут /ru/free-vpn всё равно собирается. На главной из ответа «Можно пользоваться бесплатно?» убрал VLESS Reality (по blog-facts.md не выпущен). Дизайн не трогал.
+
+**Заметки:** алерт GSC: «dns leak» за 7 дней 8.8 → 16.8 после переписи 24.12, ждём стабилизации, страницу не трогаю до 2027-01-21. Карта сайта в GSC: 658 URL, ошибок 0.
+
+**После (проверить 2027-01-23):** —
