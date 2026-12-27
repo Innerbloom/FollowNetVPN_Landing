@@ -1906,4 +1906,79 @@ export const DEEP: DeepGuides = {
       { q: 'What is the difference between a free and a paid VPN?', a: 'Usually limits rather than encryption: data caps, fewer servers and fewer devices. With FollowNet, Premium adds all servers, no weekly cap and up to five devices.' },
     ],
   },
+  'vpn-for-android': {
+    h1: 'VPN for Android: set it up in two minutes',
+    lead:
+      'A VPN for Android encrypts traffic from every app on your phone. Install FollowNet from Google Play, tap Connect and allow the request. Free has a weekly cap.',
+    sections: [
+      {
+        title: 'What a VPN does on your Android phone',
+        body:
+          'Android lets a VPN app send the traffic of every app through an encrypted tunnel: Chrome, messengers, email, games. The Wi‑Fi you are on and your mobile carrier see a connection to one VPN server, not the sites and apps you open, and websites see the server’s IP address instead of yours. A VPN doesn’t stop phishing, malware or scam messages, and accounts you are signed in to, such as Google, still know it’s you.',
+      },
+      {
+        title: 'An app or Android’s own VPN settings?',
+        body:
+          'Android has a VPN section in its settings, usually under Settings → Network & internet → VPN. The path differs by phone maker; searching “VPN” in Settings finds it. It is meant for connections you add by hand, such as a work or school VPN where IT gives you a server address and a login. For everyday use an app is simpler: it brings its own servers, picks a protocol and reconnects for you.',
+      },
+      {
+        title: 'How FollowNet works on Android',
+        body:
+          'The protocol is set to Smart by default: Smart Connect picks one that works on your current network and switches to another if a connection attempt fails, so you don’t need to know what WireGuard or Hysteria2 is. Optimal location picks the server with the lowest ping. Settings → Auto-connect turns the VPN on by itself on Wi‑Fi, on mobile data or always, and Settings → Kill switch keeps the internet blocked if the VPN drops unexpectedly.',
+      },
+      {
+        title: 'Battery, speed and disconnects',
+        body:
+          'Any VPN uses a little extra battery and adds a detour through its server, so a nearby server helps. WireGuard is known for low battery use, and the in-app Speed Test shows download, upload and ping. If the VPN drops when the screen is off, the phone’s battery saver is often stopping it in the background: in Android settings, set FollowNet’s battery use to Unrestricted. The option’s name varies by phone.',
+      },
+      {
+        title: 'FollowNet Free on Android, and its limit',
+        body:
+          'FollowNet Free gives you the core servers and a weekly traffic cap that resets every Monday. When it runs out, free traffic comes back on Monday, or Premium removes the cap. Premium also opens all servers and covers up to five devices, so one account works on your Android phone, an iPhone or iPad, a Mac and in Chrome. You can start in guest mode, or sign in with a one-time email code or with Google.',
+      },
+      {
+        title: 'How to install a VPN safely on Android',
+        body:
+          'Install VPN apps only from Google Play, not as APK files from random websites. Check who makes the app and whether it has a clear privacy policy. A VPN needs permission to create a VPN connection; it has no reason to ask for your contacts, photos or SMS. Be wary of apps that promise unlimited free traffic with no paid plan and no ads: someone still pays for those servers.',
+      },
+    ],
+    steps: {
+      title: 'How to set up a VPN on Android',
+      items: [
+        'Open Google Play, search for FollowNet and install it.',
+        'Open the app and continue as a guest, or sign in with an email code or Google.',
+        'Tap Connect. Android asks you to allow a VPN connection: tap OK. This happens only once.',
+        'Leave Optimal location selected, or pick a server from the list.',
+        'Look for the key icon in the status bar: the VPN is on.',
+        'Optional: turn on Settings → Auto-connect so the VPN starts by itself.',
+      ],
+    },
+    table: {
+      title: 'Ways to get a VPN on Android',
+      head: ['Way', 'Good for', 'Limits'],
+      rows: [
+        ['VPN app from Google Play (FollowNet)', 'Everyday use, public Wi‑Fi, travel', 'Free plan: core servers and a weekly cap'],
+        ['Android’s built-in VPN settings', 'A work or school VPN from IT', 'Manual setup, no server list'],
+        ['VPN inside a browser', 'Quick private browsing', 'Covers that browser only, not other apps'],
+        ['VPN on your home router', 'Every device at home', 'Only at home, setup takes some skill'],
+      ],
+    },
+    bullets: [
+      'A VPN app on Android protects traffic from every app',
+      'Android’s own VPN settings are for manual work connections',
+      'Smart Connect picks the protocol, Optimal location the server',
+      'Install only from Google Play',
+      'Free: core servers and a weekly cap that resets on Monday',
+    ],
+    cta: CTA,
+    faq: [
+      { q: 'Does Android have a built-in VPN?', a: 'Android has a VPN section in Settings for connections you add by hand, usually from work or school. It doesn’t come with servers, so for everyday use you install a VPN app.' },
+      { q: 'Is there a free VPN for Android?', a: 'Yes. FollowNet Free on Google Play gives you the core servers and a weekly traffic cap that resets every Monday. Premium removes the cap, opens all servers and covers up to five devices.' },
+      { q: 'How do I know the VPN is on?', a: 'Android shows a key icon in the status bar while a VPN is connected, and the FollowNet main screen shows the connection status.' },
+      { q: 'Why does my VPN keep disconnecting on Android?', a: 'Often a battery saver stops it in the background. Set FollowNet’s battery use to Unrestricted in Android settings and turn on Settings → Auto-connect. Kill switch keeps the internet blocked until the VPN is back.' },
+      { q: 'Does a VPN drain the battery on Android?', a: 'A little, because the phone encrypts everything it sends. A nearby server and the WireGuard protocol keep it low. If you only need protection on public networks, set Auto-connect to Wi‑Fi only.' },
+      { q: 'Can I use one account on Android and iPhone?', a: 'Yes. One FollowNet account works on Android, iPhone, iPad, Mac and in Chrome. Premium covers up to five devices with one subscription.' },
+      { q: 'Does a VPN make me anonymous on Android?', a: 'No. It hides your traffic from the local network and your IP address from websites, but apps and accounts you are signed in to can still recognise you.' },
+    ],
+  },
 };

@@ -26,6 +26,69 @@ const UI: Record<AppLang, { cta: string; chromeCta: string; details: string; pra
 
 export const EXTRA_GUIDES: ExtraGuide[] = [
   {
+    slug: 'vpn-for-android',
+    label: {
+      en: 'VPN for Android',
+      ru: 'VPN для Android',
+      uk: 'VPN для Android',
+      de: 'VPN für Android',
+      es: 'VPN para Android',
+      fr: 'VPN Android',
+      pt: 'VPN para Android',
+    },
+    seed: {
+      en: {
+        h1: 'VPN for Android: set it up in two minutes',
+        lead: 'A VPN for Android encrypts traffic from every app on your phone. Install FollowNet from Google Play, tap Connect and allow the request. Free has a weekly cap.',
+        details: 'A VPN app on Android protects traffic from every app. Android’s own VPN settings are meant for work connections you add by hand.',
+        use: 'Install FollowNet from Google Play, continue as a guest or sign in, tap Connect and allow the VPN connection when Android asks.',
+        limits: 'Free has core servers and a weekly cap that resets on Monday. Premium opens all servers, removes the cap and covers up to five devices.',
+      },
+      de: {
+        h1: 'VPN für Android: in zwei Minuten eingerichtet',
+        lead: 'Ein VPN für Android verschlüsselt den Verkehr aller Apps. FollowNet aus Google Play laden, auf Verbinden tippen, Anfrage erlauben. Free hat ein Wochenlimit.',
+        details: 'Eine VPN-App schützt auf Android den Verkehr aller Apps. Die VPN-Einstellungen von Android sind für Firmenzugänge gedacht, die Sie von Hand anlegen.',
+        use: 'FollowNet aus Google Play laden, als Gast fortfahren oder anmelden, auf Verbinden tippen und die VPN-Verbindung erlauben, wenn Android fragt.',
+        limits: 'Free bietet Basis-Server und ein Wochenlimit mit Neustart am Montag. Premium öffnet alle Server, hebt das Limit auf und gilt für bis zu fünf Geräte.',
+      },
+      pt: {
+        h1: 'VPN para Android: como configurar em 2 minutos',
+        lead: 'Uma VPN para Android criptografa o tráfego de todos os apps. Baixe o FollowNet no Google Play, toque em Conectar e permita. O Free tem limite semanal.',
+        details: 'Um app de VPN protege o tráfego de todos os apps do Android. As configurações de VPN do Android servem para conexões de trabalho criadas à mão.',
+        use: 'Baixe o FollowNet no Google Play, continue como convidado ou entre, toque em Conectar e permita a conexão VPN quando o Android pedir.',
+        limits: 'O Free tem servidores básicos e limite semanal que zera na segunda. O Premium libera todos os servidores, tira o limite e cobre até cinco aparelhos.',
+      },
+      fr: {
+        h1: 'VPN Android : l’installer en deux minutes',
+        lead: 'Un VPN Android chiffre le trafic de toutes vos applis. Installez FollowNet depuis Google Play, appuyez sur Se connecter, autorisez. Free a un quota hebdo.',
+        details: 'Une appli VPN protège le trafic de toutes les applis Android. Les réglages VPN d’Android servent aux connexions du travail ajoutées à la main.',
+        use: 'Installez FollowNet depuis Google Play, continuez en invité ou connectez-vous, appuyez sur Se connecter et autorisez la connexion VPN quand Android le demande.',
+        limits: 'Free comprend les serveurs de base et un quota hebdomadaire remis à zéro le lundi. Premium ouvre tous les serveurs, supprime le quota et couvre jusqu’à cinq appareils.',
+      },
+      es: {
+        h1: 'VPN para Android: configúrala en dos minutos',
+        lead: 'Una VPN para Android cifra el tráfico de todas tus apps. Descarga FollowNet en Google Play, toca Conectar y acepta el permiso. Free tiene límite semanal.',
+        details: 'Una app de VPN protege el tráfico de todas las apps de Android. Los ajustes de VPN de Android son para conexiones del trabajo que creas a mano.',
+        use: 'Descarga FollowNet en Google Play, sigue como invitado o inicia sesión, toca Conectar y permite la conexión VPN cuando Android lo pida.',
+        limits: 'Free tiene servidores básicos y un límite semanal que se reinicia el lunes. Premium abre todos los servidores, quita el límite y cubre hasta cinco dispositivos.',
+      },
+      uk: {
+        h1: 'VPN для Android: налаштування за дві хвилини',
+        lead: 'VPN для Android шифрує трафік усіх застосунків. Встановіть FollowNet з Google Play, натисніть «Підключити» і дозвольте запит. У Free є тижневий ліміт.',
+        details: 'VPN-застосунок на Android захищає трафік усіх застосунків. Вбудовані налаштування VPN в Android призначені для робочих з’єднань, які додають вручну.',
+        use: 'Встановіть FollowNet з Google Play, продовжте як гість або увійдіть, натисніть «Підключити» і дозвольте VPN-з’єднання, коли Android попросить.',
+        limits: 'Free дає базові сервери й тижневий ліміт, що оновлюється в понеділок. Premium відкриває всі сервери, знімає ліміт і покриває до п’яти пристроїв.',
+      },
+      ru: {
+        h1: 'VPN для Android: настройка за две минуты',
+        lead: 'VPN для Android шифрует трафик всех приложений на телефоне. Установите FollowNet из Google Play, нажмите «Подключить» и разрешите запрос. В Free есть недельный лимит.',
+        details: 'VPN-приложение на Android защищает трафик всех приложений. Встроенные настройки VPN в Android нужны для рабочих подключений, которые добавляют вручную.',
+        use: 'Установите FollowNet из Google Play, продолжите как гость или войдите по коду из письма или через Google, нажмите «Подключить» и разрешите VPN-подключение, когда Android спросит.',
+        limits: 'Free даёт базовые серверы и недельный лимит трафика, который сбрасывается каждый понедельник. Premium открывает все серверы, снимает лимит и работает на пяти устройствах. VPN не защищает от фишинга и вредоносных программ.',
+      },
+    },
+  },
+  {
     slug: 'free-vpn',
     label: {
       en: 'Free VPN',
@@ -1732,6 +1795,7 @@ export const EXTRA_GUIDES: ExtraGuide[] = [
 /** High-value extras to include in sitemap (competitor-style SEO, not every brand page). */
 export const SITEMAP_EXTRA_SLUGS: ExtraLandingSlug[] = [
   'free-vpn',
+  'vpn-for-android',
   'multi-hop-vpn',
   'tor-over-vpn',
   'vpn-local-network-access',

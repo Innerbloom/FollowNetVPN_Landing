@@ -33,7 +33,8 @@ export type ExtraLandingSlug =
   | 'vpn-local-network-access'
   | 'webrtc-leak-test'
   | 'ipv6-leak-test'
-  | 'free-vpn';
+  | 'free-vpn'
+  | 'vpn-for-android';
 
 export const EXTRA_LANDING_SLUGS: readonly ExtraLandingSlug[] = [
   'vless-reality-ios',
@@ -69,9 +70,19 @@ export const EXTRA_LANDING_SLUGS: readonly ExtraLandingSlug[] = [
   'webrtc-leak-test',
   'ipv6-leak-test',
   'free-vpn',
+  'vpn-for-android',
 ];
 
 const EXTRA_LABELS: Record<ExtraLandingSlug, Record<AppLang, string>> = {
+  'vpn-for-android': {
+    en: 'VPN for Android',
+    ru: 'VPN для Android',
+    uk: 'VPN для Android',
+    de: 'VPN für Android',
+    es: 'VPN para Android',
+    fr: 'VPN Android',
+    pt: 'VPN para Android',
+  },
   'free-vpn': {
     en: 'Free VPN',
     ru: 'Бесплатный VPN',

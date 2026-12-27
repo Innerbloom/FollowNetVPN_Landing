@@ -107,7 +107,7 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
     },
     { q: 'FAQ_Q8', a: 'FAQ_A8', guides: ['smart-connect-vpn', 'vpn-for-wifi'] },
     { q: 'FAQ_Q9', a: 'FAQ_A9', guides: ['smart-connect-vpn'] },
-    { q: 'FAQ_Q10', a: 'FAQ_A10' },
+    { q: 'FAQ_Q10', a: 'FAQ_A10', guides: ['vpn-for-android'] },
     { q: 'FAQ_Q11', a: 'FAQ_A11' },
     { q: 'FAQ_Q12', a: 'FAQ_A12', guides: ['vpn-for-mac', 'how-to-setup-vpn-mac'] },
   ];

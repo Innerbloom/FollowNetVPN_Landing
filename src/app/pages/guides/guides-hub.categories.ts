@@ -22,7 +22,7 @@ export const GUIDE_CATEGORIES: GuideCategory[] = [
       fr: 'Ce qu’est un VPN, si vous en avez besoin et comment le configurer sur iPhone.',
       pt: 'O que é uma VPN, se você precisa de uma e como configurá-la no iPhone.',
     },
-    slugs: ['what-is-a-vpn', 'how-vpn-works', 'do-i-need-a-vpn', 'vpn-for-beginners', 'how-to-setup-vpn-iphone', 'vpn-for-iphone', 'vpn-for-ipad', 'best-vpn-iphone', 'secure-vpn-iphone'],
+    slugs: ['what-is-a-vpn', 'how-vpn-works', 'do-i-need-a-vpn', 'vpn-for-beginners', 'how-to-setup-vpn-iphone', 'vpn-for-iphone', 'vpn-for-ipad', 'vpn-for-android', 'best-vpn-iphone', 'secure-vpn-iphone'],
   },
   {
     id: 'mac',

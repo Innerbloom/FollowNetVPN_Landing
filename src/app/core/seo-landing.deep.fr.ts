@@ -1906,4 +1906,79 @@ export const DEEP: DeepGuides = {
       { q: 'VPN gratuit ou payant : quelle différence ?', a: 'En général les limites, pas le chiffrement : quota de données, moins de serveurs, moins d’appareils. Chez FollowNet, Premium apporte tous les serveurs, aucun quota hebdomadaire et jusqu’à cinq appareils.' },
     ],
   },
+  'vpn-for-android': {
+    h1: 'VPN Android : l’installer en deux minutes',
+    lead:
+      'Un VPN Android chiffre le trafic de toutes vos applis. Installez FollowNet depuis Google Play, appuyez sur Se connecter, autorisez. Free a un quota hebdo.',
+    sections: [
+      {
+        title: 'Ce que fait un VPN sur un téléphone Android',
+        body:
+          'Android permet à une appli VPN de faire passer le trafic de toutes les applis dans un tunnel chiffré : Chrome, messageries, e-mail, jeux. Le Wi‑Fi auquel vous êtes connecté et votre opérateur voient une connexion vers un serveur VPN, pas les sites et applis que vous ouvrez, et les sites voient l’adresse IP du serveur au lieu de la vôtre. Un VPN n’arrête ni le phishing, ni les logiciels malveillants, ni les arnaques par message, et les comptes où vous êtes connecté, comme Google, savent toujours que c’est vous.',
+      },
+      {
+        title: 'Une appli ou les réglages VPN d’Android ?',
+        body:
+          'Android a une rubrique VPN dans ses paramètres, en général dans Paramètres → Réseau et Internet → VPN. Le chemin change selon le fabricant ; une recherche « VPN » dans les Paramètres la trouve. Elle sert aux connexions ajoutées à la main, comme le VPN du travail ou de la fac, avec l’adresse du serveur et les identifiants fournis par l’informatique. Au quotidien, une appli est plus simple : elle apporte ses serveurs, choisit le protocole et se reconnecte toute seule.',
+      },
+      {
+        title: 'Comment FollowNet fonctionne sur Android',
+        body:
+          'Le protocole est réglé sur Smart par défaut : Smart Connect en choisit un qui passe sur le réseau du moment et en change si une tentative de connexion échoue. Inutile donc de savoir ce que sont WireGuard ou Hysteria2. Emplacement optimal choisit le serveur au ping le plus bas. Réglages → Connexion automatique allume le VPN tout seul en Wi‑Fi, en données mobiles ou tout le temps, et Réglages → Kill switch bloque Internet si le VPN coupe de façon inattendue.',
+      },
+      {
+        title: 'Batterie, vitesse et coupures',
+        body:
+          'Tout VPN consomme un peu plus de batterie et fait un détour par son serveur, d’où l’intérêt d’un serveur proche. WireGuard est réputé économe, et le test de vitesse de l’appli affiche débit descendant, montant et ping. Si le VPN coupe écran éteint, c’est souvent l’économiseur de batterie qui arrête l’appli en arrière-plan : dans les paramètres d’Android, réglez l’utilisation de la batterie de FollowNet sur Non restreinte. Le nom de l’option varie selon le téléphone.',
+      },
+      {
+        title: 'FollowNet Free sur Android et sa limite',
+        body:
+          'FollowNet Free donne accès aux serveurs de base avec un quota de trafic hebdomadaire remis à zéro chaque lundi. Une fois épuisé, le trafic gratuit revient le lundi, ou Premium supprime le quota. Premium ouvre aussi tous les serveurs et couvre jusqu’à cinq appareils : le même compte marche sur Android, iPhone, iPad, Mac et dans Chrome. Vous pouvez commencer en invité, ou vous connecter avec un code reçu par e-mail ou avec Google.',
+      },
+      {
+        title: 'Installer un VPN Android sans risque',
+        body:
+          'Installez un VPN uniquement depuis Google Play, jamais via un fichier APK trouvé sur un site. Vérifiez qui édite l’appli et si sa politique de confidentialité est claire. Un VPN a besoin d’autoriser une connexion VPN ; il n’a aucune raison de demander vos contacts, vos photos ou vos SMS. Méfiez-vous des applis qui promettent un trafic gratuit illimité sans offre payante ni publicité : quelqu’un paie bien les serveurs.',
+      },
+    ],
+    steps: {
+      title: 'Configurer un VPN sur Android, étape par étape',
+      items: [
+        'Ouvrez Google Play, cherchez FollowNet et installez l’appli.',
+        'Ouvrez-la et continuez en invité, ou connectez-vous avec un code par e-mail ou avec Google.',
+        'Appuyez sur Se connecter. Android demande d’autoriser une connexion VPN : appuyez sur OK. Cela n’arrive qu’une fois.',
+        'Laissez Emplacement optimal ou choisissez un serveur dans la liste.',
+        'L’icône en forme de clé dans la barre d’état indique que le VPN est actif.',
+        'Facultatif : activez Réglages → Connexion automatique pour que le VPN démarre seul.',
+      ],
+    },
+    table: {
+      title: 'Les façons d’avoir un VPN sur Android',
+      head: ['Solution', 'Idéale pour', 'Limites'],
+      rows: [
+        ['Appli VPN sur Google Play (FollowNet)', 'Usage quotidien, Wi‑Fi public, voyages', 'Free : serveurs de base et quota hebdomadaire'],
+        ['Réglages VPN intégrés à Android', 'VPN du travail ou de la fac', 'Configuration manuelle, pas de liste de serveurs'],
+        ['VPN intégré au navigateur', 'Naviguer vite en privé', 'Protège ce navigateur seulement, pas les applis'],
+        ['VPN sur la box ou le routeur', 'Tous les appareils de la maison', 'À la maison seulement, demande des connaissances'],
+      ],
+    },
+    bullets: [
+      'Une appli VPN protège le trafic de toutes les applis Android',
+      'Les réglages VPN d’Android servent aux connexions du travail',
+      'Smart Connect choisit le protocole, Emplacement optimal le serveur',
+      'Installez uniquement depuis Google Play',
+      'Free : serveurs de base et quota remis à zéro le lundi',
+    ],
+    cta: CTA,
+    faq: [
+      { q: 'Android a-t-il un VPN intégré ?', a: 'Android a une rubrique VPN dans les Paramètres pour les connexions ajoutées à la main, en général celles du travail ou de la fac. Elle ne fournit pas de serveurs : au quotidien, on installe une appli VPN.' },
+      { q: 'Existe-t-il un VPN gratuit pour Android ?', a: 'Oui. FollowNet Free sur Google Play donne accès aux serveurs de base avec un quota hebdomadaire remis à zéro chaque lundi. Premium supprime le quota, ouvre tous les serveurs et couvre jusqu’à cinq appareils.' },
+      { q: 'Comment savoir si le VPN est activé ?', a: 'Android affiche une icône en forme de clé dans la barre d’état quand un VPN est connecté, et l’écran principal de FollowNet indique l’état de la connexion.' },
+      { q: 'Pourquoi mon VPN se déconnecte-t-il sur Android ?', a: 'Souvent, l’économiseur de batterie l’arrête en arrière-plan. Réglez la batterie de FollowNet sur Non restreinte et activez Réglages → Connexion automatique. Le Kill switch bloque Internet jusqu’au retour du VPN.' },
+      { q: 'Un VPN vide-t-il la batterie sur Android ?', a: 'Un peu, car le téléphone chiffre tout ce qu’il envoie. Un serveur proche et le protocole WireGuard limitent la consommation. Si vous voulez seulement être protégé sur les réseaux publics, réglez la Connexion automatique sur Wi‑Fi uniquement.' },
+      { q: 'Un seul compte pour Android et iPhone, c’est possible ?', a: 'Oui. Un compte FollowNet fonctionne sur Android, iPhone, iPad, Mac et dans Chrome. Premium couvre jusqu’à cinq appareils avec un seul abonnement.' },
+      { q: 'Un VPN me rend-il anonyme sur Android ?', a: 'Non. Il cache votre trafic au réseau local et votre adresse IP aux sites, mais les applis et comptes où vous êtes connecté peuvent toujours vous reconnaître.' },
+    ],
+  },
 };
