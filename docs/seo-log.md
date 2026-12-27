@@ -100,3 +100,17 @@
 **Для ежедневной задачи:** менялись только title и description, тексты страниц прежние. Правило 28 дней из-за этой записи к ним не применять, очередь тем идёт как раньше.
 
 **После (проверить 2027-01-23):** —
+
+## 2026-12-27 · /vpn-for-android (новая, тема 4 очереди)
+
+**Запросы:** vpn android, android vpn, vpn para android, VPN für Android, vpn android (fr), VPN для Android.
+
+**До (28 дней, 2026-11-30…2026-12-27, без России):** страницы не было. Запросы с «android»: 6 показов, 0 кликов (android vpn widget de 1 @7, vpn widget android de 2 @8.5 и ind 1 @9, c est quoi vpn sur android fra 2 @25.5).
+
+**Конкуренты:** NordVPN (de: «VPN auf Android einrichten», ручная настройка и «бесплатные VPN не нужны»), Proton (es/fr/uk: страница скачивания и free-vpn/android), Panda, Malwarebytes, AVG, Avast, Surfshark, Cybernews, top10vpn, heise, pcwelt. В топе в основном рейтинги и рекламные страницы. Почти никто не объясняет, чем встроенные настройки VPN в Android отличаются от приложения, почему VPN отключается при погашенном экране (экономия батареи) и как понять, что VPN включён.
+
+**Что сделал:** новая страница /vpn-for-android на 6 языках из готовых блоков гайда: H1 и title начинаются с местного запроса, прямой ответ в первом абзаце (он же description, ≤160 знаков), 6 разделов (что делает VPN на Android, приложение или настройки Android, как работает FollowNet: Smart Connect, Optimal location, Auto-connect, Kill switch; батарея и отключения; Free и его недельный лимит; как безопасно установить), 6 шагов, таблица «способы получить VPN на Android», 7 FAQ. Факты только из blog-facts.md; split tunneling, виджеты и версия Android не упомянуты (в фактах их для Android нет). Ссылки на страницу: FAQ главной «Как установить FollowNet на Android?», хаб гайдов (раздел «С чего начать»), связанные гайды /free-vpn и /vpn-for-beginners. canonical, hreflang (7 языков + x-default), sitemap, FAQPage, BreadcrumbList на месте. ru короткий, только для типизации и маршрута. Дизайн не трогал; скриншоты превью: de 1440 и 500 px (меньше браузер не даёт), uk 500 px, главная de с FAQ.
+
+**Для понедельничного отчёта:** в шапке гайда показывается скриншот iPhone, Android-скриншотов в репозитории нет; кнопка App Store стоит перед Google Play и на Android-странице (порядок задан компонентом, не менял).
+
+**После (проверить 2027-01-24):** —
