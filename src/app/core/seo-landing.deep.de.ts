@@ -2004,7 +2004,7 @@ export const DEEP: DeepGuides = {
       {
         title: 'Das VPN in Pixel-Handys',
         body:
-          'Pixel 7 und neuere Pixel-Handys sowie das Pixel Tablet haben VPN by Google ohne Aufpreis eingebaut, in den Ländern, die Google unterstützt, darunter Deutschland, Österreich und die Schweiz. Sie brauchen ein Google-Konto, können keinen Server und keinen Standort wählen, und manches, etwa ein Hotspot fürs Tablet, läuft nicht durch das VPN. Auf anderen Android-Handys fügt das VPN-Menü in den Einstellungen nur ein VPN hinzu, das Sie schon haben, etwa von der Firma.',
+          'Pixel 7 und neuere Pixel-Handys sowie das Pixel Tablet haben VPN by Google ohne Aufpreis eingebaut, in den Ländern, die Google unterstützt, darunter Deutschland, Österreich und die Schweiz. Sie brauchen ein Google-Konto, können keinen Server und keinen Standort wählen, und manches, etwa ein mobiler Hotspot, läuft nicht durch das VPN. Auf anderen Android-Handys fügt das VPN-Menü in den Einstellungen nur ein VPN hinzu, das Sie schon haben, etwa von der Firma.',
       },
       {
         title: 'FollowNet Free auf Android',

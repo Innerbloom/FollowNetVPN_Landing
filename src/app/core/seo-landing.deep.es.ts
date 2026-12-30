@@ -2004,7 +2004,7 @@ export const DEEP: DeepGuides = {
       {
         title: 'La VPN que traen los móviles Pixel',
         body:
-          'Los Pixel 7 y posteriores, y la Pixel Tablet, incluyen VPN by Google sin coste extra en los países donde Google la ofrece. Necesita una cuenta de Google, no deja elegir servidor ni cambiar de ubicación, y parte del tráfico, como el de la zona Wi‑Fi compartida, no pasa por ella. En otros móviles Android, el menú VPN de Ajustes solo sirve para añadir una VPN que ya tienes, por ejemplo la del trabajo.',
+          'Los Pixel 7 y posteriores, y la Pixel Tablet, incluyen VPN by Google sin coste extra en los países donde Google la ofrece. Necesita una cuenta de Google, no deja elegir servidor ni cambiar de ubicación, y parte del tráfico, como el de compartir internet con otros dispositivos, no pasa por ella. En otros móviles Android, el menú VPN de Ajustes solo sirve para añadir una VPN que ya tienes, por ejemplo la del trabajo.',
       },
       {
         title: 'FollowNet Free en Android',

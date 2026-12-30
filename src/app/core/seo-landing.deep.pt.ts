@@ -2004,7 +2004,7 @@ export const DEEP: DeepGuides = {
       {
         title: 'A VPN que já vem nos celulares Pixel',
         body:
-          'O Pixel 7 e os Pixel mais novos, além do Pixel Tablet, trazem a VPN do Google sem custo extra nos países em que o Google oferece o serviço. Ela pede uma conta Google, não deixa escolher servidor nem mudar de localização, e parte do tráfego, como o roteador ancorado, fica de fora. Nos outros celulares Android, o menu de VPN das Configurações só adiciona uma VPN que você já tem, por exemplo a da empresa.',
+          'O Pixel 7 e os Pixel mais novos, além do Pixel Tablet, trazem a VPN do Google sem custo extra nos países em que o Google oferece o serviço. Ela pede uma conta Google, não deixa escolher servidor nem mudar de localização, e parte do tráfego, como o compartilhamento de internet, fica de fora. Nos outros celulares Android, o menu de VPN das Configurações só adiciona uma VPN que você já tem, por exemplo a da empresa.',
       },
       {
         title: 'FollowNet Free no Android',
