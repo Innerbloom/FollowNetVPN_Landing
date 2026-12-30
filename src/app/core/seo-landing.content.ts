@@ -828,8 +828,9 @@ export const LANDING_RELATED: Record<CoreLandingSlug, LandingSlug[]> = {
 
 /** Related guides for the extra (long-tail) guides — curated, every target is a strong page. */
 const EXTRA_RELATED: Record<ExtraLandingSlug, LandingSlug[]> = {
-  'vpn-for-android': ['free-vpn', 'vpn-for-iphone', 'what-is-kill-switch-vpn', 'wireguard-vs-ikev2'],
-  'free-vpn': ['vpn-for-android', 'free-vpn-iphone', 'free-vpn-mac', 'free-vpn-vs-paid'],
+  'free-vpn-android': ['vpn-for-android', 'free-vpn', 'vpn-free-weekly-limit', 'free-vpn-vs-paid'],
+  'vpn-for-android': ['free-vpn-android', 'free-vpn', 'vpn-for-iphone', 'what-is-kill-switch-vpn'],
+  'free-vpn': ['free-vpn-android', 'free-vpn-iphone', 'free-vpn-mac', 'vpn-for-android'],
   'vpn-for-mac': ['how-to-setup-vpn-mac', 'free-vpn-mac', 'wireguard-vpn-mac', 'vpn-chrome-extension'],
   'free-vpn-mac': ['vpn-for-mac', 'free-vpn', 'vpn-free-weekly-limit', 'free-vpn-vs-paid'],
   'how-to-setup-vpn-mac': ['vpn-for-mac', 'wireguard-vpn-mac', 'what-is-kill-switch-vpn', 'free-vpn-mac'],
@@ -839,7 +840,7 @@ const EXTRA_RELATED: Record<ExtraLandingSlug, LandingSlug[]> = {
   'do-i-need-a-vpn': ['what-is-a-vpn', 'vpn-for-wifi', 'free-vpn-vs-paid', 'vpn-for-beginners'],
   'vpn-for-beginners': ['how-to-setup-vpn-iphone', 'vpn-for-android', 'what-is-a-vpn', 'vpn-free-weekly-limit'],
   'vpn-vs-proxy': ['vpn-chrome-extension', 'vpn-for-mac', 'how-vpn-works', 'what-is-kill-switch-vpn'],
-  'free-vpn-vs-paid': ['free-vpn', 'vpn-free-weekly-limit', 'vpn-premium-unlimited', 'free-vpn-iphone'],
+  'free-vpn-vs-paid': ['free-vpn', 'free-vpn-android', 'vpn-free-weekly-limit', 'free-vpn-iphone'],
   'what-is-dns-leak': ['webrtc-leak-test', 'ipv6-leak-test', 'dns-vpn-ios', 'what-is-kill-switch-vpn'],
   'vpn-hotel-wifi': ['captive-portal-vpn-iphone', 'vpn-airport-wifi', 'network-profiles-ios', 'vpn-slow-iphone'],
   'vpn-airport-wifi': ['vpn-hotel-wifi', 'vpn-for-travel', 'captive-portal-vpn-iphone', 'vpn-free-weekly-limit'],

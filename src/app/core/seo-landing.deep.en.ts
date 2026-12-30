@@ -1981,4 +1981,79 @@ export const DEEP: DeepGuides = {
       { q: 'Does a VPN make me anonymous on Android?', a: 'No. It hides your traffic from the local network and your IP address from websites, but apps and accounts you are signed in to can still recognise you.' },
     ],
   },
+  'free-vpn-android': {
+    h1: 'Free VPN for Android: how to pick a safe one',
+    lead:
+      'A free VPN for Android is safe when it comes from Google Play, asks only for VPN access and says how it pays for servers. FollowNet Free has a weekly cap.',
+    sections: [
+      {
+        title: 'Why many free Android VPNs are a risk',
+        body:
+          'Servers cost money, so every free VPN app is paid for somehow. Some fill the screen with ads, some collect data about the apps and sites you use, and some exist mainly to get permissions on your phone. Being on Google Play helps, but it doesn’t prove an app is honest. The safer kind is freemium: a free plan with limits next to a paid plan that keeps the servers running.',
+      },
+      {
+        title: 'Six checks before you install',
+        body:
+          'Check who makes the app and whether the developer has a website and a clear privacy policy. Read the Data safety section on the app’s Google Play page: it lists what the app says it collects and shares. A VPN needs permission to create a VPN connection, not your contacts, photos, SMS or location. Skip APK files from websites. Be wary of “unlimited, no ads, no paid plan”. After installing, check that the VPN keeps working when you switch from Wi‑Fi to mobile data.',
+      },
+      {
+        title: 'What free plans on Android usually limit',
+        body:
+          'Expect at least one limit: a data cap per day, week or month, fewer server locations, lower speed, ads, or a single device. A limit is not a bad sign. It is how an honest free plan pays for itself. What matters is that the app states the limit up front instead of hiding it in the small print.',
+      },
+      {
+        title: 'The VPN built into Pixel phones',
+        body:
+          'Pixel 7 and later Pixel phones and the Pixel Tablet include VPN by Google at no extra cost in the countries Google supports. It needs a Google account, you can’t choose a server or change your location, and some traffic, such as tethering, isn’t covered. On other Android phones the VPN menu in Settings only adds a VPN you already have, for example from work.',
+      },
+      {
+        title: 'FollowNet Free on Android',
+        body:
+          'FollowNet Free on Google Play gives you the core servers and a weekly traffic cap that resets every Monday. You can start in guest mode without an account. Smart Connect picks a protocol that works on your network, and Optimal location picks the server with the lowest ping. When the cap runs out, free traffic comes back on Monday, or Premium removes the cap, opens all servers and covers up to five devices.',
+      },
+      {
+        title: 'How to make the free traffic last',
+        body:
+          'Set Settings → Auto-connect to Wi‑Fi only: the VPN then turns on by itself on café, hotel and other Wi‑Fi, where it helps most, and doesn’t run on mobile data unless you tap Connect. Install big app updates and download videos on your home network without the VPN. The traffic statistics in the app show how much you use.',
+      },
+    ],
+    steps: {
+      title: 'How to get a free VPN on Android safely',
+      items: [
+        'Open Google Play and search for FollowNet.',
+        'Check the developer and the Data safety section on the app page.',
+        'Install the app and continue as a guest, or sign in with an email code or Google.',
+        'Tap Connect and allow the VPN connection when Android asks.',
+        'Look for the key icon in the status bar: the VPN is on.',
+        'Set Settings → Auto-connect to Wi‑Fi only to save free traffic.',
+      ],
+    },
+    table: {
+      title: 'Free VPN options on Android',
+      head: ['Option', 'What you get', 'The catch'],
+      rows: [
+        ['Freemium app (FollowNet Free)', 'Every app protected, core servers', 'Weekly cap, resets on Monday'],
+        ['VPN by Google on Pixel', 'Built in, no extra cost', 'Pixel 7 or later only, no server choice'],
+        ['“Unlimited” apps with ads', 'No data cap', 'Ads, unclear who pays for servers'],
+        ['Free VPN in a browser', 'Quick private browsing', 'That browser only, not other apps'],
+      ],
+    },
+    bullets: [
+      'Every free VPN is paid for somehow: ads, data or a paid plan',
+      'Install only from Google Play and read Data safety',
+      'A VPN needs VPN access, not contacts, photos or SMS',
+      'Pixel 7 and later include VPN by Google in some countries',
+      'FollowNet Free: core servers and a weekly cap that resets on Monday',
+    ],
+    cta: CTA,
+    faq: [
+      { q: 'What is the best free VPN for Android?', a: 'The one that is open about how it pays for servers and what its free plan limits. A freemium app from a known developer on Google Play is the safest choice. FollowNet Free gives core servers and a weekly cap that resets every Monday.' },
+      { q: 'Are free VPNs safe on Android?', a: 'Some are. Check the developer, the privacy policy and the Data safety section on Google Play, and skip apps that ask for contacts, photos or SMS. No VPN stops phishing or malware.' },
+      { q: 'Is there an unlimited free VPN for Android?', a: 'Some apps promise unlimited free traffic, but servers cost money, so ads or data pay for it. An honest free plan usually has a cap. FollowNet Premium has no weekly cap.' },
+      { q: 'Does Android have a free built-in VPN?', a: 'Pixel 7 and later Pixel phones include VPN by Google in supported countries. On other Android phones the VPN menu in Settings is only for adding a VPN you already have.' },
+      { q: 'What happens when the FollowNet Free cap runs out?', a: 'Free traffic comes back on Monday, when the weekly cap resets. If you need more before then, Premium removes the cap.' },
+      { q: 'Do I need an account for FollowNet Free?', a: 'No. You can start in guest mode. An account, with a one-time email code or Google, lets you use FollowNet on your other devices too.' },
+      { q: 'Should I install a free VPN APK from a website?', a: 'No. An APK from a website skips Google Play’s checks and can be changed by anyone. Install VPN apps only from Google Play.' },
+    ],
+  },
 };

@@ -1981,4 +1981,79 @@ export const DEEP: DeepGuides = {
       { q: 'Macht mich ein VPN auf Android anonym?', a: 'Nein. Es verbirgt Ihren Verkehr vor dem lokalen Netz und Ihre IP-Adresse vor Websites, aber Apps und Konten, in denen Sie angemeldet sind, erkennen Sie weiterhin.' },
     ],
   },
+  'free-vpn-android': {
+    h1: 'Kostenloses VPN für Android: sicher auswählen',
+    lead:
+      'Ein kostenloses VPN für Android ist sicher, wenn es aus Google Play kommt, nur VPN-Rechte will und offenlegt, wer zahlt. FollowNet Free hat ein Wochenlimit.',
+    sections: [
+      {
+        title: 'Warum viele Gratis-VPNs für Android ein Risiko sind',
+        body:
+          'Server kosten Geld, also wird jede kostenlose VPN-App irgendwie bezahlt. Manche zeigen bildschirmfüllende Werbung, manche sammeln Daten über die Apps und Seiten, die Sie nutzen, und manche wollen vor allem Berechtigungen auf Ihrem Handy. Ein Platz in Google Play hilft, beweist aber nicht, dass eine App ehrlich ist. Sicherer ist Freemium: ein Gratis-Tarif mit Grenzen neben einem Bezahltarif, der die Server finanziert.',
+      },
+      {
+        title: 'Sechs Prüfungen vor der Installation',
+        body:
+          'Prüfen Sie, wer die App entwickelt und ob es eine Website und eine klare Datenschutzerklärung gibt. Lesen Sie den Abschnitt Datensicherheit auf der Google-Play-Seite: Dort steht, welche Daten die App nach eigener Angabe erhebt und teilt. Ein VPN braucht die Erlaubnis für eine VPN-Verbindung, nicht Ihre Kontakte, Fotos, SMS oder Ihren Standort. Laden Sie keine APK-Dateien von Websites. Seien Sie skeptisch bei „unbegrenzt, ohne Werbung, ohne Bezahltarif“. Testen Sie nach der Installation, ob das VPN beim Wechsel von WLAN zu Mobilfunk verbunden bleibt.',
+      },
+      {
+        title: 'Was Gratis-Tarife auf Android meist begrenzen',
+        body:
+          'Rechnen Sie mit mindestens einer Grenze: Datenvolumen pro Tag, Woche oder Monat, weniger Serverstandorte, weniger Tempo, Werbung oder nur ein Gerät. Eine Grenze ist kein schlechtes Zeichen, so finanziert sich ein ehrlicher Gratis-Tarif. Wichtig ist, dass die App sie offen nennt und nicht im Kleingedruckten versteckt.',
+      },
+      {
+        title: 'Das VPN in Pixel-Handys',
+        body:
+          'Pixel 7 und neuere Pixel-Handys sowie das Pixel Tablet haben VPN by Google ohne Aufpreis eingebaut, in den Ländern, die Google unterstützt, darunter Deutschland, Österreich und die Schweiz. Sie brauchen ein Google-Konto, können keinen Server und keinen Standort wählen, und manches, etwa ein Hotspot fürs Tablet, läuft nicht durch das VPN. Auf anderen Android-Handys fügt das VPN-Menü in den Einstellungen nur ein VPN hinzu, das Sie schon haben, etwa von der Firma.',
+      },
+      {
+        title: 'FollowNet Free auf Android',
+        body:
+          'FollowNet Free aus Google Play bietet die Basis-Server und ein Wochenlimit, das jeden Montag neu startet. Sie können ohne Konto im Gastmodus beginnen. Smart Connect wählt ein Protokoll, das in Ihrem Netz funktioniert, und „Optimaler Standort“ den Server mit dem niedrigsten Ping. Ist das Limit aufgebraucht, kommt das Gratis-Volumen am Montag zurück, oder Premium hebt das Limit auf, öffnet alle Server und gilt für bis zu fünf Geräte.',
+      },
+      {
+        title: 'So reicht das Gratis-Volumen länger',
+        body:
+          'Stellen Sie Einstellungen → Automatisch verbinden auf „Nur WLAN“: Dann schaltet sich das VPN im Café-, Hotel- und anderen WLAN von selbst ein, wo es am meisten bringt, und läuft im Mobilfunk nur, wenn Sie auf Verbinden tippen. Große App-Updates und Videos laden Sie zu Hause ohne VPN. Die Traffic-Statistik in der App zeigt, wie viel Sie verbrauchen.',
+      },
+    ],
+    steps: {
+      title: 'Kostenloses VPN auf Android sicher einrichten',
+      items: [
+        'Google Play öffnen und nach FollowNet suchen.',
+        'Entwickler und den Abschnitt Datensicherheit auf der App-Seite prüfen.',
+        'App installieren und als Gast fortfahren oder per E-Mail-Code oder Google anmelden.',
+        'Auf Verbinden tippen und die VPN-Verbindung erlauben, wenn Android fragt.',
+        'Auf das Schlüssel-Symbol in der Statusleiste achten: Das VPN ist an.',
+        'Einstellungen → Automatisch verbinden auf „Nur WLAN“ stellen, um Volumen zu sparen.',
+      ],
+    },
+    table: {
+      title: 'Kostenlose VPN-Optionen auf Android',
+      head: ['Option', 'Was Sie bekommen', 'Der Haken'],
+      rows: [
+        ['Freemium-App (FollowNet Free)', 'Alle Apps geschützt, Basis-Server', 'Wochenlimit, Neustart am Montag'],
+        ['VPN by Google auf Pixel', 'Eingebaut, ohne Aufpreis', 'Nur ab Pixel 7, keine Serverwahl'],
+        ['„Unbegrenzte“ Apps mit Werbung', 'Kein Datenlimit', 'Werbung, unklar, wer die Server zahlt'],
+        ['Gratis-VPN im Browser', 'Schnell privat surfen', 'Nur dieser Browser, keine anderen Apps'],
+      ],
+    },
+    bullets: [
+      'Jedes Gratis-VPN wird bezahlt: mit Werbung, Daten oder einem Bezahltarif',
+      'Nur aus Google Play installieren und Datensicherheit lesen',
+      'Ein VPN braucht VPN-Zugriff, keine Kontakte, Fotos oder SMS',
+      'Ab Pixel 7 ist VPN by Google in einigen Ländern eingebaut',
+      'FollowNet Free: Basis-Server und ein Wochenlimit mit Neustart am Montag',
+    ],
+    cta: CTA,
+    faq: [
+      { q: 'Welches kostenlose VPN für Android ist das beste?', a: 'Das, das offen sagt, wie es die Server bezahlt und was der Gratis-Tarif begrenzt. Eine Freemium-App eines bekannten Entwicklers aus Google Play ist die sicherste Wahl. FollowNet Free bietet Basis-Server und ein Wochenlimit, das jeden Montag neu startet.' },
+      { q: 'Sind kostenlose VPNs auf Android sicher?', a: 'Manche. Prüfen Sie Entwickler, Datenschutzerklärung und den Abschnitt Datensicherheit in Google Play und meiden Sie Apps, die Kontakte, Fotos oder SMS wollen. Vor Phishing und Schadsoftware schützt kein VPN.' },
+      { q: 'Gibt es ein unbegrenztes Gratis-VPN für Android?', a: 'Manche Apps versprechen unbegrenztes Gratis-Volumen, aber Server kosten Geld, also zahlen Werbung oder Daten dafür. Ein ehrlicher Gratis-Tarif hat meist ein Limit. FollowNet Premium hat kein Wochenlimit.' },
+      { q: 'Hat Android ein kostenloses VPN eingebaut?', a: 'Pixel 7 und neuere Pixel-Handys haben VPN by Google in unterstützten Ländern. Auf anderen Android-Handys dient das VPN-Menü in den Einstellungen nur dazu, ein vorhandenes VPN hinzuzufügen.' },
+      { q: 'Was passiert, wenn das Limit von FollowNet Free aufgebraucht ist?', a: 'Das Gratis-Volumen kommt am Montag zurück, wenn das Wochenlimit neu startet. Brauchen Sie vorher mehr, hebt Premium das Limit auf.' },
+      { q: 'Brauche ich ein Konto für FollowNet Free?', a: 'Nein. Sie können im Gastmodus starten. Mit einem Konto, per Einmal-Code per E-Mail oder Google, nutzen Sie FollowNet auch auf Ihren anderen Geräten.' },
+      { q: 'Soll ich ein Gratis-VPN als APK von einer Website laden?', a: 'Nein. Eine APK von einer Website umgeht die Prüfungen von Google Play und kann von jedem verändert worden sein. Installieren Sie VPN-Apps nur aus Google Play.' },
+    ],
+  },
 };

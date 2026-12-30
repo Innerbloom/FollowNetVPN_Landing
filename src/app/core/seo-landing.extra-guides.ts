@@ -26,6 +26,69 @@ const UI: Record<AppLang, { cta: string; chromeCta: string; details: string; pra
 
 export const EXTRA_GUIDES: ExtraGuide[] = [
   {
+    slug: 'free-vpn-android',
+    label: {
+      en: 'Free VPN for Android',
+      ru: 'Бесплатный VPN для Android',
+      uk: 'Безкоштовний VPN для Android',
+      de: 'Kostenloses VPN für Android',
+      es: 'VPN gratis para Android',
+      fr: 'VPN gratuit Android',
+      pt: 'VPN grátis para Android',
+    },
+    seed: {
+      en: {
+        h1: 'Free VPN for Android: how to pick a safe one',
+        lead: 'A free VPN for Android is safe when it comes from Google Play, asks only for VPN access and says how it pays for servers. FollowNet Free has a weekly cap.',
+        details: 'Every free VPN is paid for somehow. On Android, check the developer, the Data safety section on Google Play and the permissions the app asks for.',
+        use: 'Install FollowNet from Google Play, continue as a guest, tap Connect and allow the VPN connection. Set Auto-connect to Wi‑Fi only to save free traffic.',
+        limits: 'Free has core servers and a weekly cap that resets on Monday. Premium removes the cap, opens all servers and covers up to five devices.',
+      },
+      de: {
+        h1: 'Kostenloses VPN für Android: sicher auswählen',
+        lead: 'Ein kostenloses VPN für Android ist sicher, wenn es aus Google Play kommt, nur VPN-Rechte will und offenlegt, wer zahlt. FollowNet Free hat ein Wochenlimit.',
+        details: 'Jedes Gratis-VPN wird irgendwie bezahlt. Prüfen Sie auf Android den Entwickler, den Abschnitt Datensicherheit in Google Play und die verlangten Berechtigungen.',
+        use: 'FollowNet aus Google Play laden, als Gast fortfahren, auf Verbinden tippen und die VPN-Verbindung erlauben. Automatisch verbinden auf „Nur WLAN“ spart Volumen.',
+        limits: 'Free bietet Basis-Server und ein Wochenlimit mit Neustart am Montag. Premium hebt das Limit auf, öffnet alle Server und gilt für bis zu fünf Geräte.',
+      },
+      pt: {
+        h1: 'VPN grátis para Android: como escolher bem',
+        lead: 'Uma VPN grátis para Android é segura quando vem do Google Play, só pede acesso de VPN e diz quem paga os servidores. O FollowNet Free tem limite semanal.',
+        details: 'Toda VPN grátis é paga de algum jeito. No Android, confira o desenvolvedor, a seção Segurança dos dados no Google Play e as permissões que o app pede.',
+        use: 'Baixe o FollowNet no Google Play, continue como convidado, toque em Conectar e permita a conexão VPN. Conexão automática em Só Wi‑Fi economiza tráfego.',
+        limits: 'O Free tem servidores básicos e limite semanal que zera na segunda. O Premium tira o limite, libera todos os servidores e cobre até cinco aparelhos.',
+      },
+      fr: {
+        h1: 'VPN gratuit Android : bien le choisir',
+        lead: 'Un VPN gratuit Android est sûr s’il vient de Google Play, ne demande que l’accès VPN et dit qui paie ses serveurs. FollowNet Free a un quota hebdomadaire.',
+        details: 'Tout VPN gratuit est payé d’une façon ou d’une autre. Sur Android, vérifiez l’éditeur, la rubrique Sécurité des données sur Google Play et les autorisations demandées.',
+        use: 'Installez FollowNet depuis Google Play, continuez en invité, appuyez sur Se connecter et autorisez la connexion VPN. Connexion automatique en Wi‑Fi uniquement économise le quota.',
+        limits: 'Free comprend les serveurs de base et un quota hebdomadaire remis à zéro le lundi. Premium supprime le quota, ouvre tous les serveurs et couvre jusqu’à cinq appareils.',
+      },
+      es: {
+        h1: 'VPN gratis para Android: cómo elegir una segura',
+        lead: 'Una VPN gratis para Android es segura si viene de Google Play, solo pide acceso de VPN y explica quién paga los servidores. FollowNet Free tiene límite semanal.',
+        details: 'Toda VPN gratis se paga de alguna forma. En Android, revisa el desarrollador, la sección Seguridad de los datos en Google Play y los permisos que pide la app.',
+        use: 'Descarga FollowNet en Google Play, sigue como invitado, toca Conectar y permite la conexión VPN. Conexión automática en Solo Wi‑Fi ahorra tráfico.',
+        limits: 'Free tiene servidores básicos y un límite semanal que se reinicia el lunes. Premium quita el límite, abre todos los servidores y cubre hasta cinco dispositivos.',
+      },
+      uk: {
+        h1: 'Безкоштовний VPN для Android: як вибрати',
+        lead: 'Безкоштовний VPN для Android безпечний, якщо він з Google Play, просить лише доступ до VPN і пояснює, хто платить за сервери. У FollowNet Free є тижневий ліміт.',
+        details: 'За кожен безкоштовний VPN хтось платить. На Android перевірте розробника, розділ «Безпека даних» у Google Play і дозволи, які просить застосунок.',
+        use: 'Встановіть FollowNet з Google Play, продовжте як гість, натисніть «Підключити» і дозвольте VPN-з’єднання. Автопідключення «Лише Wi‑Fi» заощаджує трафік.',
+        limits: 'Free дає базові сервери й тижневий ліміт, що оновлюється в понеділок. Premium знімає ліміт, відкриває всі сервери й покриває до п’яти пристроїв.',
+      },
+      ru: {
+        h1: 'Бесплатный VPN для Android: как выбрать безопасный',
+        lead: 'Бесплатный VPN для Android безопасен, если он из Google Play, просит только доступ к VPN и объясняет, кто платит за серверы. В FollowNet Free есть недельный лимит.',
+        details: 'За каждый бесплатный VPN кто-то платит. На Android проверьте разработчика, раздел «Безопасность данных» в Google Play и разрешения, которые просит приложение.',
+        use: 'Установите FollowNet из Google Play, продолжите как гость, нажмите «Подключить» и разрешите VPN-подключение. Автоподключение «Только Wi‑Fi» экономит трафик.',
+        limits: 'Free даёт базовые серверы и недельный лимит, который сбрасывается в понедельник. Premium снимает лимит, открывает все серверы и работает на пяти устройствах.',
+      },
+    },
+  },
+  {
     slug: 'vpn-for-android',
     label: {
       en: 'VPN for Android',
@@ -1796,6 +1859,7 @@ export const EXTRA_GUIDES: ExtraGuide[] = [
 export const SITEMAP_EXTRA_SLUGS: ExtraLandingSlug[] = [
   'free-vpn',
   'vpn-for-android',
+  'free-vpn-android',
   'multi-hop-vpn',
   'tor-over-vpn',
   'vpn-local-network-access',

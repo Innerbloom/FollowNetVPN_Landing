@@ -74,6 +74,7 @@
 /ipv6-leak-test
 /free-vpn
 /vpn-for-android
+/free-vpn-android
 /blog/follownet-features-overview
 /blog/free-vs-premium-honest
 /blog/which-protocol-when
@@ -168,6 +169,7 @@
 /ru/ipv6-leak-test
 /ru/free-vpn
 /ru/vpn-for-android
+/ru/free-vpn-android
 /ru/blog/follownet-features-overview
 /ru/blog/free-vs-premium-honest
 /ru/blog/which-protocol-when
@@ -262,6 +264,7 @@
 /de/ipv6-leak-test
 /de/free-vpn
 /de/vpn-for-android
+/de/free-vpn-android
 /de/blog/follownet-features-overview
 /de/blog/free-vs-premium-honest
 /de/blog/which-protocol-when
@@ -356,6 +359,7 @@
 /es/ipv6-leak-test
 /es/free-vpn
 /es/vpn-for-android
+/es/free-vpn-android
 /es/blog/follownet-features-overview
 /es/blog/free-vs-premium-honest
 /es/blog/which-protocol-when
@@ -450,6 +454,7 @@
 /fr/ipv6-leak-test
 /fr/free-vpn
 /fr/vpn-for-android
+/fr/free-vpn-android
 /fr/blog/follownet-features-overview
 /fr/blog/free-vs-premium-honest
 /fr/blog/which-protocol-when
@@ -544,6 +549,7 @@
 /pt/ipv6-leak-test
 /pt/free-vpn
 /pt/vpn-for-android
+/pt/free-vpn-android
 /pt/blog/follownet-features-overview
 /pt/blog/free-vs-premium-honest
 /pt/blog/which-protocol-when
@@ -638,6 +644,7 @@
 /uk/ipv6-leak-test
 /uk/free-vpn
 /uk/vpn-for-android
+/uk/free-vpn-android
 /uk/blog/follownet-features-overview
 /uk/blog/free-vs-premium-honest
 /uk/blog/which-protocol-when
