@@ -185,49 +185,82 @@ const EN: Record<CoreLandingSlug, LandingContent> = {
     ],
   },
   'free-vpn-iphone': {
-    h1: 'Free VPN for iPhone — try FollowNet with weekly traffic',
+    h1: 'Free VPN for iPhone: what you get and how to set it up',
     lead:
-      'Looking for a free VPN on iPhone without a credit card? FollowNet Free includes a weekly traffic allowance, modern protocols, Smart Connect, and the tools you need to evaluate the service before Premium.',
+      'FollowNet is a free VPN for iPhone with core servers and a weekly data limit that resets every Monday. Install it, start as a guest and tap Connect.',
     sections: [
       {
-        title: 'What you get on Free',
+        title: 'Is there a truly free VPN for iPhone?',
         body:
-          'FollowNet Free lets you connect on iPhone and iPad within a weekly traffic allowance. You can try the protocols currently offered for your plan, pick from the Free locations listed in the app, use Smart Connect, and check Auto-connect, DNS profiles, and Speed Test where available.',
+          'Yes, but not inside iOS: an iPhone can connect to a VPN server, yet it doesn’t come with one. In the App Store, “free” means one of three things. A free plan with limits, paid for by people on the full plan. An app paid for by ads or by data about you. Or a trial that turns into a subscription. The first kind is the one to look for, and FollowNet Free is one of them.',
       },
       {
-        title: 'How the weekly allowance works',
+        title: 'Free plan or free trial? Check before you tap',
         body:
-          'Free is capped per week, not “unlimited forever.” Use the allowance to test real Wi‑Fi and cellular networks you care about. When the weekly traffic is used up, wait for the next period or upgrade to Premium for unlimited traffic under current App Store terms.',
+          'A free plan has no end date and never charges you. A trial asks you to confirm a subscription in the App Store, and Apple renews it automatically unless you cancel at least 24 hours before the trial ends. If the first screen of an app shows a price “after 3 days” or “after 7 days”, that’s a trial. You can see and cancel every subscription in Settings → your name → Subscriptions. Deleting the app doesn’t cancel it.',
       },
       {
-        title: 'Free vs Premium — honest comparison',
+        title: 'What FollowNet Free gives you on iPhone',
         body:
-          'Free is for evaluation: weekly traffic and the Free servers shown in the app. Premium removes the traffic cap and unlocks Premium locations included in the current plan. Premium is not “stronger encryption” — it is capacity, locations, and convenience. Exact plan details live in the app.',
+          'You get the core servers and a weekly amount of traffic that resets every Monday. The VPN covers every app on the iPhone, not just Safari, on Wi‑Fi and mobile data. You can start in guest mode without an account. Premium opens all servers, removes the weekly limit and works on up to 5 devices. If your free traffic runs out midweek, you wait until Monday or upgrade.',
+        image: 'servers',
+        imageCaption: 'Optimal location picks the server with the lowest ping.',
       },
       {
-        title: 'How to get started without a card',
+        title: 'Free VPN settings for iPhone: do you type anything in?',
         body:
-          'Download FollowNet from the App Store, sign in with an email code, approve the iOS VPN configuration once, and tap Connect. No credit card is required for Free. Read the Privacy Policy before you rely on the app for sensitive sessions.',
+          'No. With an app, you allow the VPN configuration once and iOS fills in the rest. The form in Settings → General → VPN & Device Management is for people who already have a server address and login, usually from work. Be careful with websites that hand out free server addresses, passwords or configuration profiles: you don’t know who runs that server, and all your traffic would go through it.',
       },
       {
-        title: 'When Free is enough — and when it is not',
+        title: 'How to make the weekly limit last',
         body:
-          'Free works well for short public Wi‑Fi sessions, travel check-ins, and comparing protocols. Long HD streaming, all-day mobile use, or heavy downloads usually need Premium because of the weekly Free limit. Streaming unlocks are never guaranteed on any tier.',
+          'Use the VPN where it matters most: cafés, hotels, airports and other Wi‑Fi you don’t control. Set Settings → Auto-connect to Wi‑Fi only, so mobile data doesn’t use up the limit. Keep iOS updates, cloud backups and long videos for a time when the VPN is off. Sites that don’t need protection can go outside the VPN in Settings → Split tunneling.',
+        image: 'autoconnect',
+        imageCaption: 'Auto-connect decides when the VPN turns on.',
+      },
+      {
+        title: 'How to check a free VPN in the App Store',
+        body:
+          'Open the app’s page and scroll down. The developer’s name should lead to a real website, and App Privacy shows which data the app says it collects. In-App Purchases shows what is paid and whether a trial is involved. Then read the privacy policy: it should say plainly what is stored. If an app promises everything for free, with no limits, ads or paid plan, ask who pays for the servers.',
       },
     ],
+    steps: {
+      title: 'How to set up a free VPN on iPhone',
+      items: [
+        'Download FollowNet from the App Store.',
+        'Open the app and continue as a guest, or sign in with Apple, Google or a one-time email code.',
+        'Tap Connect and choose Allow when iOS asks to add VPN configurations. Confirm with Face ID, Touch ID or your passcode.',
+        'Look for the VPN icon in the status bar or Control Center.',
+        'Set Settings → Auto-connect to Wi‑Fi only to save your weekly traffic.',
+      ],
+    },
+    table: {
+      title: 'What “free” means for an iPhone VPN',
+      head: ['Type', 'What you pay with', 'Good to know'],
+      rows: [
+        ['Free plan with limits, like FollowNet Free', 'A cap on data, servers or devices', 'No end date; paid users cover the costs'],
+        ['Free app with ads', 'Your attention, sometimes your data', 'Read App Privacy and the privacy policy first'],
+        ['Free trial', 'A subscription after a few days', 'Renews by itself unless you cancel in time'],
+        ['Browser with a VPN inside', 'Usually a data cap', 'Covers that browser, not your other apps'],
+        ['Free server from a website', 'Trust in an unknown owner', 'Your traffic goes through their server; better to skip'],
+      ],
+    },
     bullets: [
-      'No credit card required for Free',
-      'Weekly traffic allowance — enough to evaluate, not unlimited',
-      'Protocols and Free locations are shown in the app',
-      'Smart Connect, Auto-connect, DNS, and Speed Test where available',
-      'Upgrade in-app via App Store when you need unlimited traffic',
+      'Free plan with no end date, not a trial',
+      'Weekly data limit that resets every Monday',
+      'Covers every app, on Wi‑Fi and mobile data',
+      'Nothing to type in: allow the VPN once',
+      'Guest mode: start without an account',
     ],
     cta: CTA,
     faq: [
-      { q: 'Is FollowNet really free on iPhone?', a: 'Yes. Free includes weekly traffic for evaluation. Premium is optional and removes the traffic cap according to the current plan terms in the app.' },
-      { q: 'Is the Free limit daily or weekly?', a: 'Weekly. Check the app for the current allowance and reset timing — do not assume a daily refill.' },
-      { q: 'Are there ads in the free version?', a: 'FollowNet Free is ad-supported in some regions; Premium is ad-free.' },
-      { q: 'Can I use Free on public Wi‑Fi?', a: 'Yes. Free still encrypts traffic within the weekly allowance — useful for cafés, airports, and hotels.' },
+      { q: 'Does the iPhone have a free VPN built in?', a: 'No. iOS has settings for connecting to a VPN server you already have, but no server of its own. iCloud Private Relay is a paid iCloud+ feature that mainly covers Safari.' },
+      { q: 'Is FollowNet free forever or just a trial?', a: 'Free is a plan, not a trial. It has a weekly data limit that resets every Monday, and it doesn’t turn into a subscription by itself.' },
+      { q: 'Which free iPhone VPN has no data limit?', a: 'Some providers offer free plans without a data cap and limit something else, such as the choice of server or the number of devices. FollowNet Free lets you use core servers with a weekly cap. Pick the limit that bothers you least.' },
+      { q: 'Is a free VPN safe on iPhone?', a: 'It depends on who runs it. Check the developer, App Privacy and the privacy policy. A VPN encrypts your traffic up to its server, but it doesn’t stop phishing or malware.' },
+      { q: 'What happens when the free traffic runs out?', a: 'Free traffic comes back on Monday. If you need the VPN sooner, Premium removes the weekly limit.' },
+      { q: 'Can I use the free VPN on an iPad too?', a: 'Yes. The app runs on iPhone and iPad, and one account works on Mac and Android as well.' },
+      { q: 'How do I remove a free VPN from my iPhone?', a: 'Delete the app, then check Settings → General → VPN & Device Management for a leftover profile. If you started a trial, cancel it separately under Subscriptions.' },
     ],
   },
   'vpn-for-ipad': {

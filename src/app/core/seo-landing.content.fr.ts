@@ -129,49 +129,82 @@ export const FR: Record<CoreLandingSlug, LandingContent> = {
     ],
   },
   'free-vpn-iphone': {
-    h1: 'VPN gratuit pour iPhone — essayez FollowNet avec un trafic hebdomadaire',
+    h1: 'VPN gratuit pour iPhone : limites et mise en route',
     lead:
-      'Vous cherchez un VPN gratuit sur iPhone sans carte bancaire ? FollowNet Free inclut un trafic hebdomadaire, des protocoles modernes, Smart Connect et tout le nécessaire pour évaluer le service avant Premium.',
+      'FollowNet est un VPN gratuit pour iPhone : serveurs de base et quota hebdomadaire remis à zéro le lundi. Installez l’appli, entrez en invité, connectez.',
     sections: [
       {
-        title: 'Ce que comprend Free',
+        title: 'Existe-t-il un VPN vraiment gratuit pour iPhone ?',
         body:
-          'FollowNet Free vous permet de vous connecter sur iPhone et iPad dans la limite d’un trafic hebdomadaire. Vous pouvez essayer les protocoles de votre offre, choisir parmi les emplacements Free listés dans l’app, utiliser Smart Connect et tester la connexion automatique, les profils DNS et le Speed Test quand ils sont disponibles.',
+          'Oui, mais pas dans iOS : l’iPhone sait se connecter à un serveur VPN, il n’en fournit pas. Sur l’App Store, « gratuit » veut dire l’une de ces trois choses. Une offre gratuite limitée, financée par les abonnés. Une appli qui vit de la publicité ou de vos données. Ou un essai qui devient un abonnement. Cherchez la première catégorie. FollowNet Free en fait partie.',
       },
       {
-        title: 'Comment fonctionne le quota hebdomadaire',
+        title: 'Offre gratuite ou essai gratuit ? Vérifiez avant d’accepter',
         body:
-          'Free est plafonné par semaine, pas « illimité pour toujours ». Utilisez ce quota pour tester les réseaux Wi‑Fi et mobiles qui comptent pour vous. Une fois épuisé, attendez la période suivante ou passez à Premium pour un trafic illimité selon les conditions actuelles de l’App Store.',
+          'Une offre gratuite n’a pas de date de fin et ne vous facture jamais. Un essai vous fait valider un abonnement sur l’App Store, et Apple le renouvelle automatiquement si vous ne l’annulez pas au moins 24 heures avant la fin. Si le premier écran affiche un prix « après 3 jours » ou « après 7 jours », c’est un essai. Vos abonnements se consultent et s’annulent dans Réglages → votre nom → Abonnements. Supprimer l’appli ne suffit pas.',
       },
       {
-        title: 'Free ou Premium — comparaison honnête',
+        title: 'Ce que FollowNet Free offre sur iPhone',
         body:
-          'Free sert à évaluer : trafic hebdomadaire et serveurs Free affichés dans l’app. Premium supprime la limite et débloque les emplacements Premium de l’offre actuelle. Premium n’est pas un « chiffrement plus fort » : c’est de la capacité, des emplacements et du confort. Le détail exact des offres est dans l’app.',
+          'Vous avez les serveurs de base et un quota de trafic hebdomadaire remis à zéro chaque lundi. Le VPN protège toutes les applis de l’iPhone, pas seulement Safari, en Wi‑Fi comme en données mobiles. Le mode invité permet de commencer sans compte. Premium ouvre tous les serveurs, supprime le quota et fonctionne sur 5 appareils maximum. Si le quota s’épuise en milieu de semaine, attendez lundi ou passez à Premium.',
+        image: 'servers',
+        imageCaption: 'Emplacement optimal choisit le serveur au ping le plus bas.',
       },
       {
-        title: 'Démarrer sans carte',
+        title: 'Réglages VPN gratuits : faut-il saisir quelque chose ?',
         body:
-          'Téléchargez FollowNet sur l’App Store, connectez-vous avec un code reçu par e-mail, approuvez une fois la configuration VPN d’iOS et touchez Se connecter. Aucune carte bancaire n’est requise pour Free. Lisez la Politique de confidentialité avant d’utiliser l’app pour des sessions sensibles.',
+          'Non. Avec une appli, vous autorisez la configuration VPN une fois et iOS remplit le reste. Le formulaire de Réglages → Général → VPN et gestion de l’appareil s’adresse à ceux qui ont déjà une adresse de serveur et des identifiants, souvent fournis par l’employeur. Méfiez-vous des sites qui distribuent gratuitement des serveurs, des mots de passe ou des profils de configuration : vous ignorez qui gère ce serveur, et tout votre trafic y passerait.',
       },
       {
-        title: 'Quand Free suffit — et quand ce n’est pas le cas',
+        title: 'Faire durer le quota hebdomadaire',
         body:
-          'Free convient bien aux courtes sessions sur Wi‑Fi public, aux escales en voyage et à la comparaison de protocoles. Le streaming HD prolongé, l’usage mobile toute la journée ou les gros téléchargements demandent généralement Premium à cause du quota hebdomadaire. Aucune offre ne garantit le déblocage de catalogues de streaming.',
+          'Utilisez le VPN là où il compte le plus : café, hôtel, aéroport et autres Wi‑Fi que vous ne contrôlez pas. Réglez Réglages → Connexion automatique sur Wi‑Fi uniquement, pour que les données mobiles n’entament pas le quota. Gardez les mises à jour iOS, les sauvegardes et les longues vidéos pour les moments où le VPN est coupé. Les sites qui n’ont pas besoin de protection peuvent passer hors du VPN dans Réglages → Split tunneling.',
+        image: 'autoconnect',
+        imageCaption: 'La connexion automatique décide quand le VPN s’active.',
+      },
+      {
+        title: 'Vérifier un VPN gratuit sur l’App Store',
+        body:
+          'Ouvrez la fiche de l’appli et faites défiler. Le nom du développeur doit mener à un vrai site, et Confidentialité de l’app indique les données que l’appli déclare collecter. Les achats intégrés montrent ce qui est payant et s’il y a un essai. Lisez ensuite la politique de confidentialité : elle doit dire clairement ce qui est conservé. Si une appli promet tout gratuitement, sans limite, ni publicité, ni offre payante, demandez-vous qui paie les serveurs.',
       },
     ],
+    steps: {
+      title: 'Installer un VPN gratuit sur iPhone',
+      items: [
+        'Téléchargez FollowNet sur l’App Store.',
+        'Ouvrez l’appli et continuez en invité, ou connectez-vous avec Apple, Google ou un code reçu par e-mail.',
+        'Touchez Se connecter et choisissez Autoriser quand iOS demande d’ajouter des configurations VPN. Validez avec Face ID, Touch ID ou votre code.',
+        'Repérez l’icône VPN dans la barre d’état ou le centre de contrôle.',
+        'Réglez Réglages → Connexion automatique sur Wi‑Fi uniquement pour économiser le quota.',
+      ],
+    },
+    table: {
+      title: 'Ce que « gratuit » veut dire pour un VPN iPhone',
+      head: ['Type', 'Ce que vous donnez', 'Bon à savoir'],
+      rows: [
+        ['Offre gratuite limitée, comme FollowNet Free', 'Une limite de données, de serveurs ou d’appareils', 'Sans date de fin ; les abonnés couvrent les coûts'],
+        ['Appli gratuite avec publicité', 'Votre attention, parfois vos données', 'Lisez d’abord la fiche confidentialité et la politique'],
+        ['Essai gratuit', 'Un abonnement après quelques jours', 'Se renouvelle si vous n’annulez pas à temps'],
+        ['Navigateur avec VPN intégré', 'Souvent une limite de données', 'Couvre ce navigateur, pas vos autres applis'],
+        ['Serveur gratuit trouvé sur un site', 'Votre confiance à un inconnu', 'Votre trafic passe par son serveur ; à éviter'],
+      ],
+    },
     bullets: [
-      'Aucune carte bancaire requise pour Free',
-      'Quota hebdomadaire — assez pour évaluer, pas illimité',
-      'Protocoles et emplacements Free affichés dans l’app',
-      'Smart Connect, connexion automatique, DNS et Speed Test quand disponibles',
-      'Passage à Premium dans l’app via l’App Store quand il vous faut de l’illimité',
+      'Offre gratuite sans date de fin, pas un essai',
+      'Quota hebdomadaire remis à zéro chaque lundi',
+      'Protège toutes les applis, en Wi‑Fi et en données mobiles',
+      'Rien à saisir : autorisez le VPN une fois',
+      'Mode invité : commencez sans compte',
     ],
     cta: CTA,
     faq: [
-      { q: 'FollowNet est-il vraiment gratuit sur iPhone ?', a: 'Oui. Free inclut un trafic hebdomadaire pour évaluer. Premium est facultatif et supprime la limite selon les conditions actuelles de l’offre dans l’app.' },
-      { q: 'La limite Free est-elle quotidienne ou hebdomadaire ?', a: 'Hebdomadaire. Consultez l’app pour le quota actuel et la date de renouvellement — ne comptez pas sur une recharge quotidienne.' },
-      { q: 'Y a-t-il des publicités dans la version gratuite ?', a: 'FollowNet Free est financé par la publicité dans certaines régions ; Premium est sans publicité.' },
-      { q: 'Puis-je utiliser Free sur un Wi‑Fi public ?', a: 'Oui. Free chiffre aussi le trafic dans la limite du quota hebdomadaire — utile dans les cafés, aéroports et hôtels.' },
+      { q: 'L’iPhone a-t-il un VPN gratuit intégré ?', a: 'Non. iOS a des réglages pour se connecter à un serveur VPN que vous avez déjà, mais pas de serveur à lui. Le Relais privé fait partie d’iCloud+, qui est payant, et protège surtout Safari.' },
+      { q: 'FollowNet est-il gratuit pour de bon ou est-ce un essai ?', a: 'Free est une offre, pas un essai. Elle a un quota hebdomadaire remis à zéro chaque lundi et ne devient pas un abonnement toute seule.' },
+      { q: 'Quel VPN gratuit pour iPhone est sans limite de données ?', a: 'Certains fournisseurs proposent une offre gratuite sans limite de données, mais restreignent autre chose, comme le choix du serveur ou le nombre d’appareils. FollowNet Free donne accès aux serveurs de base avec un quota hebdomadaire. Choisissez la limite qui vous gêne le moins.' },
+      { q: 'Un VPN gratuit est-il sûr sur iPhone ?', a: 'Cela dépend de qui le gère. Vérifiez le développeur, la fiche confidentialité et la politique de confidentialité. Un VPN chiffre le trafic jusqu’à son serveur, mais n’arrête ni le phishing ni les malwares.' },
+      { q: 'Que se passe-t-il quand le quota gratuit est épuisé ?', a: 'Le trafic gratuit revient le lundi. Si vous avez besoin du VPN avant, Premium supprime le quota hebdomadaire.' },
+      { q: 'Le VPN gratuit fonctionne-t-il aussi sur iPad ?', a: 'Oui. L’appli fonctionne sur iPhone et iPad, et le même compte sert sur Mac et Android.' },
+      { q: 'Comment supprimer un VPN gratuit de mon iPhone ?', a: 'Supprimez l’appli, puis regardez dans Réglages → Général → VPN et gestion de l’appareil s’il reste un profil. Si vous aviez lancé un essai, annulez-le à part dans Abonnements.' },
     ],
   },
   'vpn-for-ipad': {
