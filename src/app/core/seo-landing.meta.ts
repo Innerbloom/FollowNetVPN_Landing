@@ -37,10 +37,10 @@ const M: Record<CoreLandingSlug, LandingMeta> = {
   },
   'free-vpn-iphone': {
     en: {
-      title: 'Free VPN for iPhone — FollowNet | Weekly Data, No Card',
-      ogTitle: 'Free VPN for iPhone — FollowNet',
+      title: 'Free VPN for iPhone: What You Get, How to Set It Up',
+      ogTitle: 'Free VPN for iPhone: what you get and how to set it up',
       description:
-        'Try FollowNet free on iPhone: weekly traffic, WireGuard & VLESS Reality, Smart Connect, Auto-connect, DNS. Upgrade to Premium for unlimited.',
+        'FollowNet is a free VPN for iPhone with core servers and a weekly data limit that resets every Monday. Install it, start as a guest and tap Connect.',
     },
     ru: {
       title: 'Бесплатный VPN для iPhone — FollowNet',

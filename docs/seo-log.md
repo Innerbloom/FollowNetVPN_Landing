@@ -126,5 +126,30 @@
 **Что сделал:** новая страница /free-vpn-android на 6 языках из готовых блоков гайда. Угол отличается от /free-vpn (что такое бесплатный VPN и где подвох) и /vpn-for-android (настройка): как выбрать безопасный бесплатный VPN на Android. 6 разделов (почему бесплатные бывают рискованными; шесть проверок перед установкой; что ограничивают бесплатные тарифы; VPN by Google на Pixel по справке Google; FollowNet Free; как растянуть недельный лимит через Автоподключение «Только Wi‑Fi»), 6 шагов, таблица «бесплатные варианты VPN на Android», 7 FAQ. Факты о FollowNet только из blog-facts.md. Ссылки на страницу: FAQ главной «Можно пользоваться бесплатно?» (добавлена, vpn-for-iphone оставлен), хаб гайдов (раздел Free), связанные гайды /vpn-for-android, /free-vpn и /free-vpn-vs-paid. canonical, hreflang, sitemap, FAQPage, BreadcrumbList на месте. ru короткий, только для маршрута. Дизайн не трогал; превью de и uk на 1440 и 500 px.
 
 **Для понедельничного отчёта:** картинка в шапке гайдов показывает Multi-hop (в blog-facts он в «не выпущено»); на Android-страницах кнопка App Store стоит первой (порядок задан компонентом). Публиковал из сессии проекта: сама ежедневная задача с 28 декабря не может пушить (в её запусках нет репозитория).
+## 2026-12-30 · /free-vpn-iphone (переписана, тема 2 очереди)
+
+Тему 1 (/free-vpn-android) 30.12.2026 делает другая сессия, поэтому взята следующая.
+
+**Запросы:** en: free vpn iphone, free vpn for iphone, free vpn ios · de: kostenloses VPN iPhone, kostenloser VPN iPhone, vpn einrichten iphone kostenlos · pt: vpn grátis para iphone, vpn gratuita para iphone · fr: vpn gratuit iphone · es: vpn gratis para iphone, configurar vpn iphone gratis, ajustes de vpn gratis iphone · uk: безкоштовний VPN для iPhone, впн на айфон
+
+**До (28 дней, 2026-12-03…2026-12-30, целевые страны):**
+
+| Страница | Клики | Показы | Позиция |
+|---|---|---|---|
+| /free-vpn-iphone (US, GB, CA) | 0 | 11 | ~36.7 |
+| /de/free-vpn-iphone (DE, AT, CH) | 0 | 350 | 23.0 |
+| /pt/free-vpn-iphone (BR) | 1 | 77 | 21.2 |
+| /fr/free-vpn-iphone (FR, BE) | 0 | 8 | 11.8 |
+| /es/free-vpn-iphone (ES, MX, LatAm) | 0 | 83 | ~18.0 |
+| /uk/free-vpn-iphone (UA) | 0 | 25 | 12.8 |
+| Итого | 1 | 554 | ~21.6 |
+
+Все 6 URL в индексе.
+
+**Конкуренты (только по поисковой выдаче: сами сайты из этой сессии не открывались, сеть закрыта):** Proton (страница free-vpn/ios на всех языках), обзоры TechRadar, Tom's Guide, RTINGS, Cybernews, vpnoverview, netzwelt, applesfera, журналы сравнений и карточки App Store. У NordVPN бесплатного тарифа нет, есть пробный период. По заголовкам и описаниям выдачи это в основном рейтинги. Много наших показов идёт с «einstellungen», «configurar», «ajustes», «configurações»: люди ищут, что вписать в настройки.
+
+**Что сделал:** переписал страницу на 6 языках. Прямой ответ в первом абзаце (он же description), 6 разделов: есть ли бесплатный VPN на iPhone, тариф или пробный период, что даёт Free и его недельный лимит, нужно ли вводить настройки, как растянуть лимит, как проверить приложение в App Store. 5 шагов, таблица «что значит бесплатно», 7 FAQ. Мета en переписана. Убрал то, чего нет в blog-facts.md: рекламу в Free и VLESS Reality (кроме ru, её не трогал). Ссылки на страницу уже стоят с главной, хаба гайдов и 6 гайдов. Дизайн не трогал; скриншоты 390 и 1440 px, тёмной темы у сайта нет.
+
+**Заметки:** /free-vpn (en) Google ещё не знает («URL is unknown to Google»), /de/free-vpn и /vpn-for-android уже в индексе. В package-lock.json пакеты ссылаются на registry.npmmirror.com; если он закрыт, помогает `npm ci --replace-registry-host=always`.
 
 **После (проверить 2027-01-27):** —
