@@ -153,3 +153,28 @@
 **Заметки:** /free-vpn (en) Google ещё не знает («URL is unknown to Google»), /de/free-vpn и /vpn-for-android уже в индексе. В package-lock.json пакеты ссылаются на registry.npmmirror.com; если он закрыт, помогает `npm ci --replace-registry-host=always`.
 
 **После (проверить 2027-01-27):** —
+
+## 2026-12-31 · /vpn-for-ipad (переписана, тема 3 очереди)
+
+**Запросы:** en: ipad vpn, vpn for ipad · de: vpn für ipad, vpn ipad, vpn auf ipad einrichten, vpn ipad kostenlos · pt: vpn ipad, ipad vpn, vpn para ipad · fr: vpn ipad, vpn sur ipad · es: vpn ipad, vpn para ipad, mejor vpn para ipad, vpn gratis ipad · uk: впн на айпад, vpn для ipad
+
+**До (28 дней, 2026-12-04…2026-12-31, целевые страны):**
+
+| Страница | Клики | Показы | Позиция |
+|---|---|---|---|
+| /vpn-for-ipad (US, GB, CA) | 0 | 0 | — |
+| /de/vpn-for-ipad (DE, AT, CH) | 0 | 0 | — |
+| /pt/vpn-for-ipad (BR) | 0 | 0 | — |
+| /fr/vpn-for-ipad (FR, BE) | 0 | 0 | — |
+| /es/vpn-for-ipad (ES, MX, LatAm) | 0 | 67 | ~18.0 |
+| /uk/vpn-for-ipad (UA) | 0 | 0 | — |
+
+Все запросы с «ipad» без России: 278 показов, 0 кликов. На de и pt их собирают чужие страницы: /de/vpn-for-iphone, /de/free-vpn-iphone, /de/vpn-not-connecting-iphone, /pt/vpn-for-iphone, /pt/best-vpn-iphone. Через 28 дней проверить, перешли ли они на /vpn-for-ipad. Все 6 URL в индексе.
+
+**Конкуренты (только по поисковой выдаче, сами сайты из сессии не открываются):** NordVPN и Surfshark (установка через приложение и вручную), Proton (страница скачивания iOS), Mozilla VPN, рейтинги TechRadar, Tom's Guide, security.org, карточки App Store. В выдаче не видно ответа, защищает ли VPN на iPhone айпад через раздачу интернета, и как расходуется бесплатный лимит на айпаде.
+
+**Что сделал:** переписал страницу на 6 языках: прямой ответ в первом абзаце (он же description), 6 разделов (что делает VPN на iPad; Wi‑Fi, SIM и раздача с iPhone; есть ли встроенный VPN; как растянуть недельный лимит; как выбрать приложение; VPN не подключается), 6 шагов, таблица способов, 7 FAQ. Мета en переписана. Убрал VLESS Reality и «сети, которые блокируют VPN» (ru не трогал). Раньше ни один гайд не ссылался на страницу в «Читать дальше»; теперь ссылаются /vpn-for-iphone, /free-vpn-iphone, /best-vpn-iphone, /vpn-for-mac, /vpn-for-students плюс хаб гайдов. canonical, hreflang, sitemap, FAQPage, BreadcrumbList на месте. Дизайн не трогал; скриншоты 390 и 1440 px, тёмной темы нет.
+
+**Заметки:** Apple не описывает официально, что VPN на iPhone не действует на раздачу; это видно по сообщениям пользователей, поэтому в тексте «обычно». На 390 px в украинской шапке логотип обрезан («FollowNe»), это было и раньше.
+
+**После (проверить 2027-01-28):** —

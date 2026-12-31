@@ -208,19 +208,85 @@ export const PT: Record<CoreLandingSlug, LandingContent> = {
     ],
   },
   'vpn-for-ipad': {
-    h1: 'VPN para iPad — o mesmo app FollowNet, otimizado para iOS',
+    h1: 'VPN para iPad: como configurar e usar grátis',
     lead:
-      'O FollowNet está disponível para iPhone e iPad como app de iOS, com os protocolos e recursos de conta da versão atual da App Store.',
+      'Uma VPN para iPad criptografa o tráfego de todos os apps, no Wi‑Fi e nos dados móveis. Baixe o FollowNet, permita a VPN e conecte. Tem plano grátis.',
     sections: [
-      { title: 'Por que usar VPN no iPad?', body: 'O iPad costuma usar o mesmo Wi‑Fi público que o celular: viagens, coworking e redes de visitantes. Uma VPN ajuda a proteger o Safari, os apps e os downloads na rede móvel e no Wi‑Fi.' },
-      { title: 'Usando o FollowNet no iPad', body: 'Configure a VPN pela mesma permissão do iOS e depois escolha o protocolo, a conexão automática e as opções de DNS disponíveis na versão atual.' },
+      {
+        title: 'O que a VPN faz no iPad',
+        body:
+          'Ela leva tudo o que o iPad envia e recebe por um túnel criptografado até um servidor VPN. Quem cuida do Wi‑Fi do café ou do hotel vê que você usa uma VPN, mas não quais sites e apps você abre. Os sites enxergam o endereço IP do servidor, não o seu. A VPN funciona no nível do sistema e protege Safari, Mail, jogos e mensageiros ao mesmo tempo, mesmo com dois apps lado a lado no Split View ou no Stage Manager.',
+        image: 'connect',
+        imageCaption: 'Um toque em Conectar liga a VPN.',
+      },
+      {
+        title: 'Wi‑Fi, chip ou internet do iPhone: o que fica protegido',
+        body:
+          'O iPad só com Wi‑Fi fica protegido em qualquer rede em que você entrar. O iPad com chip fica protegido também nos dados móveis. A surpresa está no Acesso Pessoal: quando o iPad usa a internet do iPhone, a VPN ligada no iPhone normalmente não vale para o iPad. O celular protege os próprios apps e repassa o tráfego do iPad por fora do túnel. Por isso, ligue a VPN no próprio iPad. A mesma conta FollowNet serve nos dois.',
+      },
+      {
+        title: 'O iPad já vem com VPN?',
+        body:
+          'Vem com os ajustes, não com o serviço. Em Ajustes → Geral → VPN e Gerenciamento de Dispositivo dá para digitar o endereço de um servidor e um login, em geral fornecidos pela empresa ou pela faculdade. O iPadOS não traz um servidor próprio. A Retransmissão Privada do iCloud também não é uma VPN completa: faz parte do iCloud+, que é pago, protege principalmente o Safari e não deixa escolher o país do servidor. Para proteger todos os apps, você precisa de um app de VPN.',
+      },
+      {
+        title: 'VPN grátis no iPad: como fazer o limite render',
+        body:
+          'O FollowNet Free dá acesso aos servidores básicos e a uma cota semanal de tráfego que zera toda segunda-feira. No iPad ela pode acabar mais rápido do que no celular, porque é nele que muita gente vê vídeos e baixa arquivos grandes. Se o seu iPad não tem chip, a opção Só Wi‑Fi em Ajustes → Conexão automática liga a VPN em casa também. Para economizar, deixe a Conexão automática desligada e toque em Conectar quando estiver no Wi‑Fi dos outros. O Premium tira o limite.',
+        image: 'autoconnect',
+        imageCaption: 'A Conexão automática define quando a VPN liga.',
+      },
+      {
+        title: 'Como escolher a melhor VPN para o seu iPad',
+        body:
+          'Comece pela página do app na App Store. Ela deve citar o iPad em compatibilidade, trazer um desenvolvedor com site de verdade e mostrar em Privacidade do App quais dados são coletados. Veja se “grátis” é um plano ou um teste que vira assinatura. Depois teste nas suas redes: se conecta rápido, se as chamadas de vídeo não travam e se a VPN volta quando o iPad sai do repouso. Para esse teste, um plano grátis já basta.',
+      },
+      {
+        title: 'A VPN não conecta no iPad?',
+        body:
+          'Primeiro veja se a internet funciona sem a VPN. O Wi‑Fi de hotel e aeroporto costuma pedir que você aceite os termos em uma página de login. Depois confira se há só um app de VPN ativo, porque o iPadOS usa um por vez. No FollowNet, deixe Ajustes → Protocolo VPN em Smart, para o app poder tentar outro protocolo, e escolha outro servidor. Se nada ajudar, reinicie o iPad e atualize o app.',
+        image: 'servers',
+        imageCaption: 'O Local ideal escolhe o servidor de menor ping.',
+      },
     ],
-    bullets: ['App universal de iOS — iPhone e iPad', 'VPN nativa via Network Extension', 'Smart Connect para redes restritivas', 'Plano Free e Premium pela App Store'],
+    steps: {
+      title: 'Como configurar uma VPN no iPad',
+      items: [
+        'Baixe o FollowNet na App Store. É o mesmo app do iPhone.',
+        'Abra o app e continue como convidado ou entre com Apple, Google ou um código enviado por e-mail.',
+        'Toque em Conectar e escolha Permitir quando o iPadOS pedir para adicionar configurações de VPN.',
+        'Confirme com Face ID, Touch ID ou código.',
+        'Confira o ícone VPN na barra de status ou na Central de Controle.',
+        'Ligue Ajustes → Kill switch se quiser que a internet pare quando a VPN cair.',
+      ],
+    },
+    table: {
+      title: 'Formas de usar VPN no iPad',
+      head: ['Opção', 'O que protege', 'Bom saber'],
+      rows: [
+        ['App de VPN, como o FollowNet', 'Todos os apps do iPad', 'Permita uma vez; depois é só um toque'],
+        ['Configuração manual nos Ajustes', 'Todos os apps do iPad', 'Exige endereço de servidor e login'],
+        ['Retransmissão Privada do iCloud', 'Principalmente o Safari', 'Exige iCloud+; sem escolha de país do servidor'],
+        ['Navegador com VPN embutida', 'Só esse navegador', 'Mail, jogos e outros apps ficam de fora'],
+        ['VPN no iPhone que compartilha a internet', 'O iPhone, normalmente não o iPad', 'Ligue a VPN no iPad também'],
+      ],
+    },
+    bullets: [
+      'Um só app para iPhone e iPad',
+      'Protege todos os apps, não só o Safari',
+      'Funciona no iPad só com Wi‑Fi e no iPad com chip',
+      'Usando a internet do iPhone? Ligue a VPN no iPad',
+      'Plano grátis com limite semanal que zera na segunda',
+    ],
     cta: CTA,
     faq: [
-      { q: 'Preciso de um app separado para iPad?', a: 'Não. Baixe o FollowNet uma vez na App Store; ele roda no iPhone e no iPad.' },
-      { q: 'A VPN funciona com o teclado do iPad e o Stage Manager?', a: 'Sim. A VPN funciona no nível do sistema e não interfere na multitarefa.' },
-      { q: 'Posso usar servidores diferentes no iPad e no iPhone?', a: 'Sua conta funciona em qualquer aparelho conectado; escolha o servidor em cada aparelho.' },
+      { q: 'Preciso de VPN no iPad?', a: 'Ela ajuda mais em redes Wi‑Fi que não são suas: café, hotel, aeroporto, faculdade. Em casa, evita que o provedor de internet veja quais sites você abre. Ela não impede phishing, malware nem o rastreamento por contas em que você entrou.' },
+      { q: 'Existe VPN grátis para iPad?', a: 'Sim. O FollowNet Free funciona no iPad com servidores básicos e um limite semanal que zera toda segunda-feira. É um plano, não um teste.' },
+      { q: 'Preciso de outro app ou outra conta para o iPad?', a: 'Não. O mesmo app da App Store funciona no iPhone e no iPad, e a mesma conta vale no Mac e no Android. O Premium cobre até 5 aparelhos.' },
+      { q: 'A VPN do iPhone protege o iPad?', a: 'Não. Cada aparelho precisa da própria conexão, normalmente até quando o iPad usa a internet do iPhone.' },
+      { q: 'Posso usar VPN no iPad da escola ou da empresa?', a: 'Pergunte antes a quem administra o aparelho. iPads gerenciados podem restringir novos apps e ajustes de VPN, ou já ter uma VPN da organização.' },
+      { q: 'Dá para deixar alguns sites fora da VPN?', a: 'Sim. Em Ajustes → Split tunneling você escolhe quais sites ficam fora da VPN no iPad. Isso também economiza a cota da semana.' },
+      { q: 'Como desligar ou remover a VPN do iPad?', a: 'Toque em Desconectar no app. Para remover, apague o app e veja em Ajustes → Geral → VPN e Gerenciamento de Dispositivo se sobrou algum perfil.' },
     ],
   },
   'ikev2-vpn-ios': {

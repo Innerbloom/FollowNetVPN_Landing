@@ -264,53 +264,85 @@ const EN: Record<CoreLandingSlug, LandingContent> = {
     ],
   },
   'vpn-for-ipad': {
-    h1: 'VPN for iPad — fast, private, one tap on Wi‑Fi and cellular',
+    h1: 'iPad VPN: how to set it up and what it protects',
     lead:
-      'FollowNet is a VPN for iPad that protects every app, not just the browser. It is one universal App Store app for iPhone and iPad, with WireGuard, Smart Connect for networks that block VPNs, a free tier to start, and Premium for unlimited data.',
+      'A VPN for iPad encrypts traffic from every app, on Wi‑Fi and mobile data. Install FollowNet, allow the VPN once and tap Connect. There’s a Free plan.',
     sections: [
       {
-        title: 'Why use a VPN on iPad?',
-        body: 'An iPad lives on public Wi‑Fi far more than a desktop — cafés, hotels, airports, campus, and coworking spaces. On each of those the network owner can see which sites and apps you reach and can throttle or tamper with unencrypted traffic. A VPN encrypts everything between your iPad and the FollowNet server, so the hotspot only sees an encrypted connection. At home it also stops your internet provider from building a profile of your browsing.',
+        title: 'What a VPN does on your iPad',
+        body:
+          'It sends everything your iPad downloads and uploads through an encrypted tunnel to a VPN server. The owner of the café or hotel Wi‑Fi sees that you use a VPN, not which sites and apps you open. Websites see the server’s IP address instead of yours. The VPN works at system level, so it covers Safari, Mail, games and messengers at once, also when two apps share the screen in Split View or Stage Manager.',
         image: 'connect',
-        imageCaption: 'One tap to connect on iPad',
+        imageCaption: 'One tap on Connect turns the VPN on.',
       },
       {
-        title: 'Protects every iPad app, not just Safari',
-        body: 'A browser extension only covers one browser. FollowNet uses Apple Network Extension — the same system VPN layer iPadOS uses for corporate VPNs — so every app is protected: Safari and Chrome, Mail, Telegram, Zoom, the App Store, games, and downloads. It keeps working across Split View, Slide Over, and Stage Manager, because the tunnel runs at the system level and does not interfere with multitasking.',
+        title: 'Wi‑Fi, SIM or iPhone hotspot: what is covered',
+        body:
+          'An iPad with Wi‑Fi only is protected on any network you join. A cellular iPad is protected on mobile data too. The surprise is the hotspot: when your iPad goes online through your iPhone, a VPN running on the iPhone normally doesn’t cover the iPad. The phone protects its own apps and passes the iPad’s traffic on outside the tunnel. So turn the VPN on on the iPad itself. The same FollowNet account works on both.',
       },
       {
-        title: 'Wi‑Fi and cellular iPad, same protection',
-        body: 'FollowNet works on Wi‑Fi‑only iPads on any network you join, and on cellular iPad models (Pro, Air, mini) over mobile data too. Turn on Auto‑connect and the VPN starts by itself whenever your iPad joins an untrusted Wi‑Fi network, so you are protected before you open the first app.',
+        title: 'Does the iPad have a VPN built in?',
+        body:
+          'It has the settings, not the service. In Settings → General → VPN & Device Management you can enter a server address and login, usually ones you got from work or school. iPadOS doesn’t come with a server of its own. iCloud Private Relay isn’t a full VPN either: it’s part of paid iCloud+, mainly covers Safari and doesn’t let you choose a server country. For all apps you need a VPN app.',
+      },
+      {
+        title: 'Free VPN on iPad: make the weekly limit last',
+        body:
+          'FollowNet Free gives you the core servers and a weekly amount of traffic that resets every Monday. An iPad can use that up faster than a phone, because it’s where people watch videos and download big files. If your iPad has no SIM, the “Wi‑Fi only” mode in Settings → Auto-connect also turns the VPN on at home. To save traffic, leave Auto-connect disabled and tap Connect when you’re on someone else’s Wi‑Fi. Premium removes the limit.',
         image: 'autoconnect',
-        imageCaption: 'Auto‑connect on untrusted Wi‑Fi',
+        imageCaption: 'Auto-connect decides when the VPN turns on.',
       },
       {
-        title: 'When a network blocks VPNs',
-        body: 'Some school, office, hotel, and travel networks block standard VPN traffic. Smart Connect detects this and automatically picks a path that gets through — WireGuard, AmneziaWG, Hysteria2, or VLESS Reality — without you choosing a protocol by hand. It is the same engine the iPhone app uses, running natively on iPad.',
+        title: 'How to choose a VPN app for your iPad',
+        body:
+          'Look at the App Store page first. It should list iPad under compatibility, name a developer with a real website and show under App Privacy what data the app says it collects. Check whether “free” means a plan or a trial that turns into a subscription. Then try it on your own networks: how quickly it connects, whether video calls stay smooth and whether it reconnects after the iPad wakes up. A free plan is enough for that test.',
+      },
+      {
+        title: 'VPN not connecting on your iPad?',
+        body:
+          'Check the internet without the VPN first. Hotel and airport Wi‑Fi often wants you to accept its terms on a login page before anything else works. Then make sure only one VPN app is active: iPadOS runs one at a time. In FollowNet, set Settings → VPN Protocol to Smart, so the app can try another protocol, and pick a different server. If nothing helps, restart the iPad and update the app.',
         image: 'servers',
-        imageCaption: 'Smart Connect picks the best path',
-      },
-      {
-        title: 'Free to start, Premium for unlimited',
-        body: 'Start on the free plan with a weekly traffic allowance and no credit card, so you can test real speed on your own networks first. Premium removes the limit for unlimited data. The same account signs in across iPhone, iPad, and Mac — one subscription covers all your Apple devices.',
+        imageCaption: 'Optimal location picks the server with the lowest ping.',
       },
     ],
+    steps: {
+      title: 'How to set up a VPN on iPad',
+      items: [
+        'Download FollowNet from the App Store. It’s the same app as on iPhone.',
+        'Open it and continue as a guest, or sign in with Apple, Google or a one-time email code.',
+        'Tap Connect and choose Allow when iPadOS asks to add VPN configurations.',
+        'Confirm with Face ID, Touch ID or your passcode.',
+        'Look for the VPN icon in the status bar or Control Center.',
+        'Turn on Settings → Kill switch if traffic should stop whenever the VPN drops.',
+      ],
+    },
+    table: {
+      title: 'Ways to use a VPN on iPad',
+      head: ['Option', 'What it covers', 'Good to know'],
+      rows: [
+        ['VPN app, like FollowNet', 'Every app on the iPad', 'Allow it once, then one tap'],
+        ['Manual setup in Settings', 'Every app on the iPad', 'You need a server address and login'],
+        ['iCloud Private Relay', 'Mainly Safari', 'Needs iCloud+; no choice of server country'],
+        ['Browser with a VPN inside', 'Only that browser', 'Mail, games and other apps stay outside'],
+        ['VPN on the iPhone that shares its hotspot', 'The iPhone, normally not the iPad', 'Turn the VPN on on the iPad as well'],
+      ],
+    },
     bullets: [
-      'One universal iOS app — iPhone and iPad, no separate download',
-      'Protects every app, not just the browser (Network Extension)',
-      'WireGuard, AmneziaWG, Hysteria2, VLESS Reality',
-      'Smart Connect gets through networks that block VPNs',
-      'Auto‑connect on untrusted Wi‑Fi; works with Stage Manager',
-      'Free weekly tier, no card — Premium for unlimited data',
+      'One app for iPhone and iPad',
+      'Covers every app, not just Safari',
+      'Works on Wi‑Fi‑only and cellular iPads',
+      'Using an iPhone hotspot? Turn the VPN on on the iPad',
+      'Free plan with a weekly limit that resets on Monday',
     ],
     cta: CTA,
     faq: [
-      { q: 'Do I need a separate iPad app?', a: 'No. Download FollowNet once from the App Store and the same universal app runs on both iPhone and iPad.' },
-      { q: 'Does it work on a Wi‑Fi‑only iPad?', a: 'Yes. It protects any Wi‑Fi network you join. On cellular iPad models it also works over mobile data.' },
-      { q: 'Will it protect every app or only Safari?', a: 'Every app. FollowNet is a system VPN (Network Extension), not a browser extension, so Mail, messengers, games, and downloads are all covered.' },
-      { q: 'Does the VPN work with Stage Manager and Split View?', a: 'Yes. The tunnel runs at the system level and does not conflict with iPad multitasking.' },
-      { q: 'Can I use it free on iPad?', a: 'Yes. The free plan includes a weekly traffic allowance with no card. Premium removes the limit for unlimited data.' },
-      { q: 'Is one account enough for iPad and iPhone?', a: 'Yes. One FollowNet account signs in across iPhone, iPad, and Mac.' },
+      { q: 'Do I need a VPN on my iPad?', a: 'It helps most on Wi‑Fi you don’t control: cafés, hotels, airports, campuses. At home it hides the sites you open from your internet provider. It doesn’t stop phishing, malware or tracking by accounts you’re signed in to.' },
+      { q: 'Is there a free VPN for iPad?', a: 'Yes. FollowNet Free works on iPad with core servers and a weekly limit that resets every Monday. It’s a plan, not a trial.' },
+      { q: 'Do I need a separate app or account for my iPad?', a: 'No. The same App Store app runs on iPhone and iPad, and one account works on Mac and Android too. Premium covers up to 5 devices.' },
+      { q: 'Does the VPN on my iPhone protect my iPad?', a: 'No. Each device needs its own connection, normally even when the iPad uses the iPhone’s hotspot.' },
+      { q: 'Can I use a VPN on a school or work iPad?', a: 'Ask the administrator first. Managed iPads can restrict new apps and VPN settings, or already have a VPN set up by the organization.' },
+      { q: 'Can some sites skip the VPN?', a: 'Yes. In Settings → Split tunneling you choose which sites go outside the VPN on iPad. That also saves weekly traffic.' },
+      { q: 'How do I turn off or remove a VPN on iPad?', a: 'Tap Disconnect in the app. To remove it, delete the app and check Settings → General → VPN & Device Management for a leftover profile.' },
     ],
   },
   'ikev2-vpn-ios': {
@@ -836,10 +868,10 @@ const EN: Record<CoreLandingSlug, LandingContent> = {
 
 /** Related guides shown at the bottom of each landing page (internal linking). */
 export const LANDING_RELATED: Record<CoreLandingSlug, LandingSlug[]> = {
-  'vpn-for-iphone': ['how-to-setup-vpn-iphone', 'free-vpn-iphone', 'best-vpn-iphone', 'vpn-widgets-ios'],
+  'vpn-for-iphone': ['how-to-setup-vpn-iphone', 'free-vpn-iphone', 'best-vpn-iphone', 'vpn-for-ipad'],
   'wireguard-vpn-ios': ['hysteria2-vpn-ios', 'amneziawg-vpn-ios', 'smart-connect-vpn', 'vpn-speed-test-ios'],
-  'free-vpn-iphone': ['free-vpn', 'vpn-for-iphone', 'how-to-setup-vpn-iphone', 'vpn-chrome-extension'],
-  'vpn-for-ipad': ['vpn-for-iphone', 'vpn-for-mac', 'auto-connect-vpn-ios', 'dns-vpn-ios'],
+  'free-vpn-iphone': ['free-vpn', 'vpn-for-iphone', 'how-to-setup-vpn-iphone', 'vpn-for-ipad'],
+  'vpn-for-ipad': ['vpn-for-iphone', 'free-vpn-iphone', 'auto-connect-vpn-ios', 'vpn-not-connecting-iphone'],
   'ikev2-vpn-ios': ['wireguard-vpn-ios', 'hysteria2-vpn-ios', 'smart-connect-vpn', 'vpn-for-gaming-iphone'],
   'vpn-for-wifi': ['auto-connect-vpn-ios', 'secure-vpn-iphone', 'vpn-for-travel', 'smart-connect-vpn'],
   'smart-connect-vpn': ['network-profiles-ios', 'hysteria2-vpn-ios', 'amneziawg-vpn-ios', 'vless-reality-ios'],
@@ -849,7 +881,7 @@ export const LANDING_RELATED: Record<CoreLandingSlug, LandingSlug[]> = {
   'auto-connect-vpn-ios': ['vpn-for-wifi', 'vpn-widgets-ios', 'vpn-for-travel', 'how-to-setup-vpn-iphone'],
   'dns-vpn-ios': ['secure-vpn-iphone', 'no-logs-vpn', 'auto-connect-vpn-ios', 'vpn-for-iphone'],
   'vpn-for-travel': ['smart-connect-vpn', 'hysteria2-vpn-ios', 'auto-connect-vpn-ios', 'vpn-for-wifi'],
-  'best-vpn-iphone': ['vpn-for-iphone', 'how-to-setup-vpn-iphone', 'vpn-speed-test-ios', 'no-logs-vpn'],
+  'best-vpn-iphone': ['vpn-for-iphone', 'how-to-setup-vpn-iphone', 'vpn-speed-test-ios', 'vpn-for-ipad'],
   'vpn-speed-test-ios': ['vpn-for-gaming-iphone', 'vpn-for-wifi', 'wireguard-vpn-ios', 'hysteria2-vpn-ios'],
   'secure-vpn-iphone': ['auto-connect-vpn-ios', 'dns-vpn-ios', 'no-logs-vpn', 'vpn-for-wifi'],
   'hysteria2-vpn-ios': ['smart-connect-vpn', 'amneziawg-vpn-ios', 'wireguard-vpn-ios', 'vpn-speed-test-ios'],
@@ -864,7 +896,7 @@ const EXTRA_RELATED: Record<ExtraLandingSlug, LandingSlug[]> = {
   'free-vpn-android': ['vpn-for-android', 'free-vpn', 'vpn-free-weekly-limit', 'free-vpn-vs-paid'],
   'vpn-for-android': ['free-vpn-android', 'free-vpn', 'vpn-for-iphone', 'what-is-kill-switch-vpn'],
   'free-vpn': ['free-vpn-android', 'free-vpn-iphone', 'free-vpn-mac', 'vpn-for-android'],
-  'vpn-for-mac': ['how-to-setup-vpn-mac', 'free-vpn-mac', 'wireguard-vpn-mac', 'vpn-chrome-extension'],
+  'vpn-for-mac': ['how-to-setup-vpn-mac', 'free-vpn-mac', 'vpn-for-ipad', 'vpn-chrome-extension'],
   'free-vpn-mac': ['vpn-for-mac', 'free-vpn', 'vpn-free-weekly-limit', 'free-vpn-vs-paid'],
   'how-to-setup-vpn-mac': ['vpn-for-mac', 'wireguard-vpn-mac', 'what-is-kill-switch-vpn', 'free-vpn-mac'],
   'wireguard-vpn-mac': ['vpn-for-mac', 'wireguard-vs-ikev2', 'amneziawg-vpn-ios', 'smart-connect-vpn'],
@@ -878,7 +910,7 @@ const EXTRA_RELATED: Record<ExtraLandingSlug, LandingSlug[]> = {
   'vpn-hotel-wifi': ['captive-portal-vpn-iphone', 'vpn-airport-wifi', 'network-profiles-ios', 'vpn-slow-iphone'],
   'vpn-airport-wifi': ['vpn-hotel-wifi', 'vpn-for-travel', 'captive-portal-vpn-iphone', 'vpn-free-weekly-limit'],
   'vpn-for-remote-work': ['vpn-for-mac', 'vpn-for-wifi', 'vpn-chrome-extension', 'vpn-premium-unlimited'],
-  'vpn-for-students': ['free-vpn-vs-paid', 'vpn-for-wifi', 'vpn-free-weekly-limit', 'vpn-for-beginners'],
+  'vpn-for-students': ['free-vpn-vs-paid', 'vpn-for-ipad', 'vpn-free-weekly-limit', 'vpn-for-beginners'],
   'vpn-for-banking-apps': ['secure-vpn-iphone', 'vpn-for-wifi', 'what-is-dns-leak', 'do-i-need-a-vpn'],
   'wireguard-vs-ikev2': ['wireguard-vpn-ios', 'ikev2-vpn-ios', 'smart-connect-vpn', 'vpn-slow-iphone'],
   'what-is-kill-switch-vpn': ['auto-connect-vpn-ios', 'vpn-chrome-extension', 'network-profiles-ios', 'what-is-dns-leak'],

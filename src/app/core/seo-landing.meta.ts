@@ -51,10 +51,10 @@ const M: Record<CoreLandingSlug, LandingMeta> = {
   },
   'vpn-for-ipad': {
     en: {
-      title: 'VPN for iPad — FollowNet | Free, Protects Every App',
-      ogTitle: 'VPN for iPad — FollowNet',
+      title: 'iPad VPN: How to Set It Up and What It Protects | FollowNet',
+      ogTitle: 'iPad VPN: how to set it up and what it protects',
       description:
-        'A VPN built for iPad: protect every app on Wi‑Fi and cellular, not just Safari. WireGuard and Smart Connect, free weekly data, no card. On the App Store.',
+        'A VPN for iPad encrypts traffic from every app, on Wi‑Fi and mobile data. Install FollowNet, allow the VPN once and tap Connect. There’s a Free plan.',
     },
     ru: {
       title: 'VPN для iPad — FollowNet | Бесплатный, защищает все приложения',
