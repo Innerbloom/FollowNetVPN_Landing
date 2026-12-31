@@ -38,6 +38,12 @@
   <meta name="twitter:title" content="FollowNet — VPN for iPhone & iOS" />
   <meta name="twitter:description" content="Free VPN for iPhone with weekly traffic: WireGuard, VLESS Reality, Smart Connect. Premium for unlimited data." />
   <meta name="twitter:image" content="https://follow-net.com/og/og.png" />
+  <!-- Payment window of the Chrome extension: no site menu or footer. Set before the first paint. -->
+  <script>
+    if (/\/checkout\/?$/.test(location.pathname) && /[?&]utm_source=chrome_extension(&|$)/.test(location.search)) {
+      document.documentElement.classList.add('checkout-window');
+    }
+  </script>
   <link rel="icon" type="image/png" sizes="16x16" href="/icons/icon-16.png?v=fn6">
   <link rel="icon" type="image/png" sizes="32x32" href="/icons/icon-32.png?v=fn6">
   <link rel="icon" type="image/png" sizes="48x48" href="/icons/icon-48.png?v=fn6">

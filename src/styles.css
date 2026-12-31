@@ -117,3 +117,15 @@ h2,
 a {
   color: inherit;
 }
+
+/* Payment window of the Chrome extension */
+.checkout-window app-header,
+.checkout-window app-footer,
+.checkout-window app-lang-suggest,
+html.checkout-window .checkout-wrap .back-link {
+  display: none;
+}
+
+html.checkout-window app-checkout .checkout-page {
+  padding: 20px 0 24px;
+}

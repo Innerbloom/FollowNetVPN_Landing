@@ -14,7 +14,7 @@ import {
   firstValueFrom,
 } from 'rxjs';
 import { I18nService, type AppLang } from '../../core/i18n.service';
-import { WayForPayCheckoutService } from '../../core/wayforpay-checkout.service';
+import { WayForPayCheckoutService, wayForPayLanguage } from '../../core/wayforpay-checkout.service';
 import { WayForPayCheckoutEligibilityService } from '../../core/wayforpay-checkout-eligibility.service';
 import { FirstPromoterService } from '../../core/firstpromoter.service';
 import { PREMIUM_PLANS, premiumPlanPerMonth, premiumPlanSavePercent, premiumPlanTotal, type PremiumPlanId } from '../../core/premium-plans';
@@ -56,7 +56,7 @@ export class CheckoutComponent implements OnInit {
   checkoutLoading = false;
   eligibilityLoading = false;
   inlineMessage = '';
-  checkoutStatus: 'success' | 'cancel' | null = null;
+  checkoutStatus: 'success' | 'pending' | 'cancel' | null = null;
 
   checkoutBlockActive = false;
   activeUntilIso: string | null = null;
@@ -169,6 +169,11 @@ export class CheckoutComponent implements OnInit {
 
   get webCheckoutPaused(): boolean {
     return !this.envWebCheckoutEnabled || this.apiSaysWebCheckoutDisabled;
+  }
+
+  /** Paid or on the way: no second Pay button. */
+  get paymentSent(): boolean {
+    return this.checkoutStatus === 'success' || this.checkoutStatus === 'pending';
   }
 
   dismissCheckoutStatus(): void {
@@ -285,15 +290,11 @@ export class CheckoutComponent implements OnInit {
     return map[lang];
   }
 
-  private wayForPayLanguage(): string {
-    const lang = this.i18n.current;
-    if (lang === 'uk' || lang === 'ru') return 'UA';
-    if (lang === 'en') return 'EN';
-    if (lang === 'de') return 'DE';
-    if (lang === 'es') return 'ES';
-    if (lang === 'fr') return 'FR';
-    if (lang === 'pt') return 'PT';
-    return 'UA';
+  /** Back to the same page: its language and, in the extension window, its compact look. */
+  private returnPath(): string {
+    const path = window.location.pathname;
+    const source = this.route.snapshot.queryParamMap.get('utm_source');
+    return `${path}?checkout=success${source === 'chrome_extension' ? '&utm_source=chrome_extension' : ''}`;
   }
 
   async openWebCheckout(): Promise<void> {
@@ -330,11 +331,24 @@ export class CheckoutComponent implements OnInit {
         this.firstPromoter.trackReferral({ email });
       }
 
-      await this.wayForPayCheckout.openWidgetCheckout(
+      const result = await this.wayForPayCheckout.openWidgetCheckout(
         ticket ? { checkoutToken: ticket } : { email: email! },
         this.selectedPremiumPlanId,
-        this.wayForPayLanguage(),
+        wayForPayLanguage(this.i18n.current),
+        this.returnPath(),
       );
+      if (result === 'pending') {
+        this.checkoutStatus = 'pending';
+        return;
+      }
+      this.checkoutStatus = 'success';
+      // The extension watches for this address to close the window.
+      await this.router.navigate([], {
+        relativeTo: this.route,
+        queryParams: { checkout: 'success' },
+        queryParamsHandling: 'merge',
+        replaceUrl: true,
+      });
     } catch (err: unknown) {
       // Widget closed without paying: nothing to report.
       if (err instanceof Error && err.message === 'Payment closed') return;

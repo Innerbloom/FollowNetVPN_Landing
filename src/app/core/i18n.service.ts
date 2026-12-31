@@ -1830,6 +1830,15 @@ const DICT: Dict = {
     pt: 'Pagamento concluído',
     uk: 'Оплату успішно проведено',
   },
+  CHECKOUT_PENDING: {
+    ru: 'Банк ещё обрабатывает платёж. Premium включится, как только он пройдёт.',
+    en: 'Your bank is still processing the payment. Premium turns on as soon as it goes through.',
+    de: 'Die Bank bearbeitet die Zahlung noch. Premium wird aktiviert, sobald sie durch ist.',
+    es: 'El banco aún está procesando el pago. Premium se activará en cuanto se complete.',
+    fr: 'La banque traite encore le paiement. Premium sera activé dès qu’il sera validé.',
+    pt: 'O banco ainda está processando o pagamento. O Premium será ativado assim que ele for concluído.',
+    uk: 'Банк ще обробляє платіж. Premium увімкнеться, щойно він пройде.',
+  },
   CHECKOUT_SUCCESS_TEXT: {
     ru: 'Подписка активируется в течение минуты. Если не обновилось — перезапустите приложение.',
     en: 'Your subscription should activate within a minute. If not, reopen the app.',

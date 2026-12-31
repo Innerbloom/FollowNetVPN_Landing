@@ -2,6 +2,7 @@ import { Injectable, inject } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { firstValueFrom } from 'rxjs';
 import { environment } from '../../environments/environment';
+import type { AppLang } from './i18n.service';
 import type { PremiumPlanId } from './premium-plans';
 
 declare global {
@@ -42,6 +43,11 @@ export interface WayForPayWidgetPayload {
   regularMode?: string;
   regularAmount?: string;
   regularOn?: number;
+}
+
+/** Form language for a site language; the server shows Portuguese in English. */
+export function wayForPayLanguage(lang: AppLang): string {
+  return lang === 'uk' ? 'UA' : lang.toUpperCase();
 }
 
 @Injectable({ providedIn: 'root' })
@@ -158,7 +164,7 @@ export class WayForPayCheckoutService {
     planId: PremiumPlanId,
     language?: string,
     returnPath?: string,
-  ): Promise<void> {
+  ): Promise<'approved' | 'pending'> {
     await this.loadScript();
     const token = identity.checkoutToken?.trim();
     let minted = false;
@@ -172,7 +178,7 @@ export class WayForPayCheckoutService {
         throw new Error('WayForPay widget is not available');
       }
       const instance = new Wfp();
-      await new Promise<void>((resolve, reject) => {
+      const result = await new Promise<'approved' | 'pending'>((resolve, reject) => {
         let settled = false;
         const settle = (fn: () => void) => {
           if (settled) return;
@@ -190,14 +196,15 @@ export class WayForPayCheckoutService {
         window.addEventListener('message', onMessage);
         instance.run(
           widget as unknown as Record<string, unknown>,
-          () => settle(resolve),
+          () => settle(() => resolve('approved')),
           () => settle(() => reject(new Error('Payment declined'))),
-          () => settle(resolve),
+          () => settle(() => resolve('pending')),
         );
       });
       if (token) {
         await this.discardCheckoutTicketHold(token);
       }
+      return result;
     } catch (e) {
       if (orderReference) {
         await this.failPendingCheckoutOrder(orderReference);

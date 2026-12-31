@@ -13,7 +13,7 @@ import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { I18nService } from '../../core/i18n.service';
 import { localizedPath } from '../../core/locale-url';
 import { LocalizePipe } from '../../shared/localize.pipe';
-import { WayForPayCheckoutService } from '../../core/wayforpay-checkout.service';
+import { WayForPayCheckoutService, wayForPayLanguage } from '../../core/wayforpay-checkout.service';
 import {
   PREMIUM_PLANS,
   PremiumPlanId,
@@ -747,12 +747,6 @@ export class AccountComponent implements OnDestroy {
   initial(): string {
     return (this.profile?.email?.trim()[0] ?? 'F').toUpperCase();
   }
-}
-
-/** WayForPay widget languages; ru/uk visitors get the Ukrainian widget like on /checkout. */
-function wayForPayLanguage(lang: string): string {
-  const map: Record<string, string> = { en: 'EN', de: 'DE', es: 'ES', fr: 'FR', pt: 'PT' };
-  return map[lang] ?? 'UA';
 }
 
 let gsiPromise: Promise<boolean> | null = null;

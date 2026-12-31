@@ -12,6 +12,12 @@
       </button>
     </div>
 
+    <div class="checkout-status checkout-status--ok" *ngIf="checkoutStatus === 'pending'" role="status">
+      <div class="checkout-status-body">
+        <div class="checkout-status-text">{{ i18n.t('CHECKOUT_PENDING') }}</div>
+      </div>
+    </div>
+
     <div class="checkout-status checkout-status--warn" *ngIf="checkoutStatus === 'cancel'">
       <div class="checkout-status-body">
         <div class="checkout-status-title">{{ i18n.t('CHECKOUT_CANCEL_TITLE') }}</div>
@@ -31,7 +37,7 @@
       <p class="note">{{ i18n.t('WEB_CHECKOUT_PAUSED_APP_HINT') }}</p>
     </div>
 
-    <div class="checkout-card" *ngIf="!webCheckoutPaused">
+    <div class="checkout-card" *ngIf="!webCheckoutPaused && !paymentSent">
       <header class="checkout-head">
         <p class="checkout-kicker">Premium</p>
         <h1>{{ i18n.t('CHECKOUT_TITLE') }}</h1>
