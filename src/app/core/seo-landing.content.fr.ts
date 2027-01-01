@@ -720,49 +720,85 @@ export const FR: Record<CoreLandingSlug, LandingContent> = {
     ],
   },
   'how-to-setup-vpn-iphone': {
-    h1: 'Configurer un VPN sur iPhone avec FollowNet',
+    h1: 'Comment configurer un VPN sur iPhone : appli ou manuel',
     lead:
-      'Installez FollowNet depuis l’App Store, connectez-vous avec un code e-mail, autorisez une fois la configuration VPN et connectez-vous en un geste — trafic hebdomadaire Free inclus, Premium quand il vous faut de l’illimité.',
+      'Pour configurer un VPN sur iPhone, installez une appli, touchez Se connecter et autorisez le VPN. À la main, il faut un serveur et des identifiants.',
     sections: [
       {
-        title: 'Configuration étape par étape',
+        title: 'Appli ou configuration manuelle : que choisir ?',
         body:
-          '1) Téléchargez FollowNet sur l’App Store. 2) Connectez-vous avec le code de vérification reçu par e-mail. 3) Approuvez l’invite de configuration VPN d’iOS. 4) Touchez Se connecter ou activez Smart Connect. 5) Si vous le souhaitez, réglez la connexion automatique, les profils DNS et un widget sur l’écran d’accueil.',
+          'Pour protéger votre vie privée sur les Wi‑Fi publics et en voyage, prenez une appli. Elle crée la configuration VPN à votre place, et vous changez de serveur d’un geste. La configuration manuelle concerne un VPN auquel vous avez déjà accès : le réseau de l’entreprise ou de l’université, ou votre propre serveur. Si personne ne vous a donné d’adresse de serveur ni d’identifiants, vous n’avez rien à saisir dans ces champs. L’appli est alors la bonne solution.',
+        image: 'connect',
+        imageCaption: 'Un appui sur Se connecter active le VPN.',
       },
       {
-        title: 'Ce que signifie l’autorisation VPN d’iOS',
+        title: 'Que saisir dans chaque champ du VPN manuel',
         body:
-          'Apple exige une autorisation explicite pour les apps VPN Network Extension. Vous ajoutez une configuration VPN système gérée par FollowNet — pas un profil quelconque installé à part. Si vous désinstallez l’app, vous pouvez la supprimer dans Réglages iOS → VPN.',
+          'Ouvrez Réglages → Général → VPN et gestion de l’appareil → VPN et ajoutez une configuration VPN. Choisissez le type indiqué par l’administrateur : IKEv2, IPSec ou L2TP. La description est libre. Le serveur est une adresse du type vpn.example.com. IKEv2 demande aussi un identifiant distant, souvent identique à l’adresse du serveur, puis un nom d’utilisateur et un mot de passe ou un certificat. L2TP exige en plus un secret partagé. WireGuard et OpenVPN ne figurent pas dans la liste : il leur faut une appli.',
       },
       {
-        title: 'Conseils pour la première utilisation',
+        title: 'Méfiez-vous des « réglages VPN gratuits » trouvés en ligne',
         body:
-          'Testez sur le Wi‑Fi de la maison avant de voyager. Lancez le Speed Test avec et sans VPN. Choisissez un emplacement proche parmi ceux listés dans l’app. Si WireGuard échoue sur un réseau restrictif, laissez Smart Connect activé ou essayez AmneziaWG, IKEv2 ou Hysteria2 dans Réglages → Protocole.',
+          'Certains sites publient des adresses de serveur et des mots de passe à recopier sur l’iPhone. Évitez-les. Celui qui gère le serveur peut voir à quels sites vous vous connectez, et vous ne savez pas qui c’est. Même prudence avec les profils de configuration venus de pages inconnues : un profil peut modifier bien plus que le VPN. Pour un VPN gratuit, prenez une appli de l’App Store dont le développeur est clairement identifié.',
       },
       {
-        title: 'Réglages recommandés après la connexion',
+        title: 'Pourquoi iOS demande d’ajouter des configurations VPN',
         body:
-          'Pour les cafés et les hôtels, réglez la connexion automatique sur Wi‑Fi uniquement. Gardez Smart Connect activé en voyage. Ajoutez un widget pour vérifier l’état. Ne changez le DNS que si vous voulez un résolveur précis — il ne remplace pas le chiffrement VPN.',
+          'Ce message s’affiche à la première connexion avec n’importe quelle appli VPN. iOS prévient que l’activité réseau peut être filtrée ou surveillée, car tout votre trafic passe par le VPN. N’autorisez donc qu’une appli en qui vous avez confiance. Vous avez refusé par erreur ? Touchez de nouveau Se connecter et la demande revient.',
       },
       {
-        title: 'Free hebdomadaire ou Premium après l’installation',
+        title: 'Activer le VPN automatiquement',
         body:
-          'Free fonctionne tout de suite, sans carte bancaire, et inclut un trafic hebdomadaire pour évaluer. Quand le quota ne suffit plus, passez à Premium sur l’App Store pour un trafic illimité et les emplacements Premium de cette offre. Aucune offre ne garantit le déblocage du streaming.',
+          'Dans FollowNet, ouvrez Réglages → Connexion automatique et choisissez Wi‑Fi uniquement, données mobiles uniquement ou toujours. Wi‑Fi uniquement convient à la plupart des gens et fait durer l’offre Free, dont le quota de trafic hebdomadaire est remis à zéro chaque lundi. Activez Réglages → Kill switch si Internet doit rester bloqué quand le VPN tombe sans prévenir.',
+        image: 'autoconnect',
+        imageCaption: 'La connexion automatique décide quand le VPN s’active.',
+      },
+      {
+        title: 'Le VPN est configuré, mais ne se connecte pas',
+        body:
+          'Avec l’appli : vérifiez qu’Internet fonctionne sans le VPN et validez la page de connexion du Wi‑Fi s’il y en a une. Réglez ensuite Réglages → Protocole VPN sur Smart et essayez un autre serveur. Pour un VPN manuel, la cause est souvent une faute de frappe dans le serveur, l’identifiant distant ou le mot de passe, ou un mauvais type. Comparez chaque champ avec les informations reçues. L’iPhone n’utilise qu’un VPN de ce genre à la fois : déconnectez d’abord l’autre.',
+        image: 'protocol',
+        imageCaption: 'Smart choisit un protocole qui fonctionne sur le réseau actuel.',
       },
     ],
+    steps: {
+      title: 'Configurer un VPN sur iPhone avec une appli',
+      items: [
+        'Téléchargez FollowNet sur l’App Store.',
+        'Ouvrez-la et continuez en invité, ou connectez-vous avec Apple, Google ou un code reçu par e-mail.',
+        'Touchez Se connecter. Le serveur est déjà choisi : Emplacement optimal prend celui au ping le plus bas.',
+        'Touchez Autoriser quand iOS demande d’ajouter des configurations VPN, puis validez avec votre code, Face ID ou Touch ID.',
+        'Repérez l’icône VPN dans la barre d’état ou le centre de contrôle.',
+        'Réglez Réglages → Connexion automatique sur Wi‑Fi uniquement si vous utilisez souvent des Wi‑Fi publics.',
+      ],
+    },
+    table: {
+      title: 'VPN sur iPhone : appli ou configuration manuelle',
+      head: ['Comparatif', 'Appli VPN', 'Manuel dans Réglages'],
+      rows: [
+        ['Ce qu’il vous faut', 'L’appli de l’App Store', 'Adresse du serveur, identifiants, parfois un secret ou un certificat'],
+        ['Pour quel usage', 'Wi‑Fi public, voyage, quotidien', 'Entreprise, université, serveur personnel'],
+        ['Changer de serveur', 'Le choisir dans la liste', 'Modifier la configuration ou en créer une autre'],
+        ['Protocoles', 'Selon l’appli ; FollowNet propose IKEv2, WireGuard et d’autres', 'IKEv2, IPSec, L2TP'],
+        ['En cas d’échec', 'Changer de protocole ou de serveur dans l’appli', 'Vérifier chaque champ ou demander à l’administrateur'],
+      ],
+    },
     bullets: [
-      'Installation depuis l’App Store — aucun profil de configuration à installer à part',
-      'Connexion par e-mail sans mot de passe',
-      'Autorisez Network Extension une fois, puis connectez-vous',
-      'Smart Connect, connexion automatique, DNS, Speed Test, widgets',
-      'Limite hebdomadaire Free pour évaluer avant Premium',
+      'L’appli configure le VPN à votre place',
+      'À la main, il faut un serveur et des identifiants',
+      'Ne recopiez pas de réglages VPN trouvés au hasard',
+      'Une autorisation, puis un simple appui',
+      'Offre gratuite avec un quota remis à zéro le lundi',
     ],
     cta: CTA,
     faq: [
-      { q: 'Faut-il une carte bancaire pour la configuration ?', a: 'Non. FollowNet Free fonctionne sans carte. Premium est facultatif via l’App Store.' },
-      { q: 'Pourquoi iOS demande-t-il d’ajouter une configuration VPN ?', a: 'Apple exige une autorisation explicite pour les apps VPN Network Extension. C’est normal pour les VPN de l’App Store.' },
-      { q: 'Puis-je utiliser le même compte sur iPad et dans Chrome ?', a: 'Oui. Connectez-vous avec le même e-mail sur l’iPad et dans l’extension Chrome.' },
-      { q: 'La configuration a échoué ou le VPN ne se connecte pas — que faire ?', a: 'Vérifiez que la configuration VPN est autorisée, essayez Smart Connect, changez de protocole ou d’emplacement dans l’app et retestez sur un autre réseau si un portail captif est en jeu.' },
+      { q: 'Où se trouvent les réglages VPN sur iPhone ?', a: 'Dans Réglages → Général → VPN et gestion de l’appareil. Vous y trouvez les applis VPN et les configurations ajoutées à la main.' },
+      { q: 'Peut-on configurer un VPN gratuit sur iPhone ?', a: 'Oui. FollowNet Free donne accès aux serveurs de base avec un quota hebdomadaire remis à zéro chaque lundi. Vous pouvez commencer en invité, sans compte.' },
+      { q: 'Peut-on configurer un VPN sans appli ?', a: 'Oui, si vous avez une adresse de serveur et des identifiants, par exemple ceux de votre entreprise. iOS intègre le client VPN, mais aucun serveur.' },
+      { q: 'Que mettre dans serveur et identifiant distant ?', a: 'Ce que l’administrateur ou le fournisseur du VPN vous a donné. L’identifiant distant reprend souvent l’adresse du serveur, mais pas toujours : ne devinez pas.' },
+      { q: 'Comment activer ou désactiver le VPN sur iPhone ?', a: 'Touchez Se connecter ou Déconnecter dans l’appli, ou utilisez l’interrupteur VPN dans les Réglages de l’iPhone. Après une déconnexion manuelle, Internet fonctionne normalement.' },
+      { q: 'Comment supprimer un VPN de l’iPhone ?', a: 'Supprimez l’appli. Pour un VPN ajouté à la main, ouvrez Réglages → Général → VPN et gestion de l’appareil → VPN, touchez le bouton d’information à côté et supprimez la configuration.' },
+      { q: 'Faut-il laisser le VPN activé sur iPhone ?', a: 'Oui sur les Wi‑Fi que vous ne contrôlez pas. Chez vous, c’est selon vos préférences. Il n’arrête ni le phishing, ni les malwares, ni le suivi par les comptes où vous êtes connecté.' },
     ],
   },
   'vpn-for-gaming-iphone': {

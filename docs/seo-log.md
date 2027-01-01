@@ -178,3 +178,29 @@
 **Заметки:** Apple не описывает официально, что VPN на iPhone не действует на раздачу; это видно по сообщениям пользователей, поэтому в тексте «обычно». На 390 px в украинской шапке логотип обрезан («FollowNe»), это было и раньше.
 
 **После (проверить 2027-01-28):** —
+
+## 2027-01-01 · /how-to-setup-vpn-iphone (переписана, тема 4 очереди)
+
+**Запросы:** en: how to set up vpn on iphone, vpn setup iphone · de: vpn auf iphone einrichten, vpn iphone einrichten, vpn ios einrichten · pt: como configurar vpn no iphone, configurar vpn iphone, como ativar o vpn no iphone · fr: comment configurer un vpn sur iphone · es: como configurar vpn en iphone, configurar vpn iphone, como activar vpn en iphone · uk: як налаштувати впн на айфоні
+
+**До (28 дней, 2026-12-05…2027-01-01, целевые страны):**
+
+| Страница | Клики | Показы | Позиция |
+|---|---|---|---|
+| /how-to-setup-vpn-iphone (US, GB, CA) | 0 | 0 | — |
+| /de/how-to-setup-vpn-iphone (DE, AT, CH) | 0 | 296 | ~25.6 |
+| /pt/how-to-setup-vpn-iphone (BR) | 0 | 191 | 26.2 |
+| /fr/how-to-setup-vpn-iphone (FR) | 0 | 25 | 32.0 |
+| /es/how-to-setup-vpn-iphone (ES, MX, LatAm) | 0 | 165 | ~26.5 |
+| /uk/how-to-setup-vpn-iphone (UA) | 0 | 12 | 16.0 |
+| Итого | 0 | 689 | ~26 |
+
+Все 6 URL в индексе. По тем же запросам Google иногда ставит выше другие наши страницы: /pt/vpn-not-connecting-iphone («configurar vpn iphone», 32 показа, позиция 10.7) и /de/do-i-need-a-vpn («vpn iphone einrichten», 4 показа, 1 клик, позиция 2.5). Через 28 дней проверить, перешли ли запросы на эту страницу.
+
+**Конкуренты (только по поисковой выдаче, сами сайты из сессии не открываются):** Surfshark, NordVPN, ExpressVPN, Proton (справка), McAfee, heise, Macwelt, giga, Xataka, applesfera, справка Apple. Почти все дают два пути: приложение и ручная настройка. В выдаче не видно, что вписывать в каждое поле и почему опасны «бесплатные настройки VPN» с чужих сайтов; а такие запросы у нас есть («ajustes de vpn gratis iphone», «kostenlose vpn einstellungen iphone»).
+
+**Что сделал:** переписал страницу на 6 языках: прямой ответ в первом абзаце (он же description), 6 разделов (приложение или вручную; что вписать в поля; осторожно с чужими настройками; зачем iOS просит разрешение; автоподключение и недельный лимит; VPN не подключается), 6 шагов, таблица «приложение и ручная настройка», 7 FAQ. Мета en переписана. Убрал VLESS и рассуждения о стриминге (ru не трогал). Новые ссылки на страницу в «Читать дальше»: /vpn-not-connecting-iphone, /do-i-need-a-vpn, /ikev2-vpn-ios; раньше уже ссылались 7 гайдов и хаб. canonical, hreflang, sitemap, FAQPage, BreadcrumbList на месте. Дизайн не трогал; скриншоты 390 и 1440 px, тёмной темы нет.
+
+**Заметки:** гайды с текстом в seo-landing.deep.*.ts (например, /vpn-not-connecting-iphone) всё ещё упоминают VLESS Reality, которого по blog-facts.md в приложении нет.
+
+**После (проверить 2027-01-29):** —

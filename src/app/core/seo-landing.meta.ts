@@ -275,10 +275,10 @@ const M: Record<CoreLandingSlug, LandingMeta> = {
   },
   'how-to-setup-vpn-iphone': {
     en: {
-      title: 'How to Set Up VPN on iPhone — FollowNet Guide',
-      ogTitle: 'How to Set Up VPN on iPhone — FollowNet',
+      title: 'How to Set Up a VPN on iPhone: App or Manual | FollowNet',
+      ogTitle: 'How to set up a VPN on iPhone: app or manual',
       description:
-        'Install FollowNet from the App Store, sign in with email code, allow VPN configuration, and connect in one tap. Free weekly traffic, Smart Connect, Auto-connect.',
+        'To set up a VPN on iPhone, install a VPN app, tap Connect and allow the VPN configuration. Manual setup in Settings needs a server address and a login.',
     },
     ru: {
       title: 'Как настроить VPN на iPhone — гайд FollowNet',

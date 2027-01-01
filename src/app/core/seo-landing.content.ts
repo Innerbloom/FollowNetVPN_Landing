@@ -803,49 +803,85 @@ const EN: Record<CoreLandingSlug, LandingContent> = {
     ],
   },
   'how-to-setup-vpn-iphone': {
-    h1: 'How to set up a VPN on iPhone with FollowNet',
+    h1: 'How to set up a VPN on iPhone: app or manual',
     lead:
-      'Install FollowNet from the App Store, sign in with an email code, allow the VPN configuration once, and connect in one tap — Free weekly traffic included, Premium when you need unlimited.',
+      'To set up a VPN on iPhone, install a VPN app, tap Connect and allow the VPN configuration. Manual setup in Settings needs a server address and a login.',
     sections: [
       {
-        title: 'Step-by-step setup',
+        title: 'App or manual setup: which one do you need?',
         body:
-          '1) Download FollowNet from the App Store. 2) Sign in with the email verification code. 3) Approve the iOS VPN configuration prompt. 4) Tap Connect or enable Smart Connect. 5) Optionally set Auto-connect, DNS profiles, and a Home Screen widget.',
+          'For privacy on public Wi‑Fi and on the road, use an app. It creates the VPN configuration for you, and you switch servers with a tap. Manual setup is for a VPN you already have access to: a work or university network, or your own server. If nobody gave you a server address and a login, there is nothing to type into those fields, and the app is the way to go.',
+        image: 'connect',
+        imageCaption: 'One tap on Connect turns the VPN on.',
       },
       {
-        title: 'What the iOS VPN permission means',
+        title: 'What to enter when you add a VPN manually',
         body:
-          'Apple requires explicit permission for Network Extension VPN apps. You are adding a system VPN configuration managed by FollowNet — not sideloading a random profile. You can remove it later in iOS Settings → VPN if you uninstall.',
+          'Open Settings → General → VPN & Device Management → VPN and add a VPN configuration. Choose the type your administrator named: IKEv2, IPSec or L2TP. The description can be anything. The server is an address such as vpn.example.com. IKEv2 also asks for a remote ID, often the same as the server address, and a username and password or a certificate. L2TP needs a shared secret too. WireGuard and OpenVPN aren’t on the list: they need an app.',
       },
       {
-        title: 'First-run tips',
+        title: 'Careful with “free VPN settings” from the web',
         body:
-          'Test on home Wi‑Fi before travel. Run Speed Test with VPN on and off. Pick a nearby location from those listed in the app. If WireGuard fails on a restrictive network, leave Smart Connect on or try AmneziaWG, IKEv2, or Hysteria2 in Settings → Protocol.',
+          'Some sites publish server addresses and passwords to copy into your iPhone. Skip them. Whoever runs that server can see which sites you connect to, and you don’t know who it is. The same goes for configuration profiles from unknown pages: a profile can change more than the VPN. If you want a free VPN, take an app from the App Store with a named developer.',
       },
       {
-        title: 'Recommended settings after connect',
+        title: 'Why iOS asks to add VPN configurations',
         body:
-          'For cafés and hotels, set Auto-connect to Wi‑Fi Only. Keep Smart Connect on when you travel. Add a widget to confirm status. Review DNS only if you want a specific resolver — it does not replace VPN encryption.',
+          'iOS shows this request the first time you connect with any VPN app. It warns that network activity may be filtered or monitored, because a VPN carries all your traffic. That’s the reason to allow it only for an app you trust. Tapped Don’t Allow by mistake? Tap Connect again and the request comes back.',
       },
       {
-        title: 'Free weekly vs Premium after setup',
+        title: 'Make the VPN turn on by itself',
         body:
-          'Free works immediately without a credit card and includes weekly traffic for evaluation. When you outgrow the allowance, upgrade to Premium in the App Store for unlimited traffic and Premium locations shown for that plan. Streaming unlocks are never guaranteed on either tier.',
+          'In FollowNet, open Settings → Auto-connect and pick Wi‑Fi only, mobile data only or Always. Wi‑Fi only suits most people, and it helps the Free plan last: Free has a weekly traffic limit that resets every Monday. Turn on Settings → Kill switch if the internet should stay blocked whenever the VPN drops unexpectedly.',
+        image: 'autoconnect',
+        imageCaption: 'Auto-connect decides when the VPN turns on.',
+      },
+      {
+        title: 'The VPN is set up but won’t connect',
+        body:
+          'In the app: check that the internet works without the VPN and finish the Wi‑Fi login page if there is one. Then set Settings → VPN Protocol to Smart and try another server. With a manual VPN, the cause is usually a typo in the server, remote ID or password, or the wrong type. Compare each field with what you were given. Your iPhone uses one VPN of this kind at a time, so disconnect the other one first.',
+        image: 'protocol',
+        imageCaption: 'Smart picks a protocol that works on the current network.',
       },
     ],
+    steps: {
+      title: 'Set up a VPN on iPhone with an app',
+      items: [
+        'Download FollowNet from the App Store.',
+        'Open it and continue as a guest, or sign in with Apple, Google or a one-time email code.',
+        'Tap Connect. The server is already chosen: Optimal location takes the one with the lowest ping.',
+        'Tap Allow when iOS asks to add VPN configurations, then confirm with your passcode, Face ID or Touch ID.',
+        'Look for the VPN icon in the status bar or Control Center.',
+        'Set Settings → Auto-connect to Wi‑Fi only if you often use public Wi‑Fi.',
+      ],
+    },
+    table: {
+      title: 'App or manual VPN setup on iPhone',
+      head: ['What to compare', 'VPN app', 'Manual in Settings'],
+      rows: [
+        ['What you need', 'The app from the App Store', 'Server address, login, sometimes a secret or certificate'],
+        ['Best for', 'Public Wi‑Fi, travel, everyday privacy', 'Work, university, your own server'],
+        ['Changing servers', 'Pick one from the list', 'Edit the configuration or add another'],
+        ['Protocols', 'Depends on the app; FollowNet has IKEv2, WireGuard and more', 'IKEv2, IPSec, L2TP'],
+        ['If it fails', 'Switch protocol or server in the app', 'Check every field or ask the administrator'],
+      ],
+    },
     bullets: [
-      'App Store install — no configuration profiles to sideload',
-      'Passwordless email login',
-      'Approve Network Extension once, then connect',
-      'Smart Connect, Auto-connect, DNS, Speed Test, widgets',
-      'Free weekly limit to evaluate before Premium',
+      'An app sets up the VPN for you',
+      'Manual setup needs a server and a login',
+      'Don’t copy VPN settings from random sites',
+      'Allow the VPN configuration once, then just tap Connect',
+      'Free plan with a weekly limit that resets on Monday',
     ],
     cta: CTA,
     faq: [
-      { q: 'Do I need a credit card for setup?', a: 'No. FollowNet Free works without a card. Premium is optional via the App Store.' },
-      { q: 'Why does iOS ask to add a VPN configuration?', a: 'Apple requires explicit permission for Network Extension VPN apps. This is normal for App Store VPNs.' },
-      { q: 'Can I use the same account on iPad and Chrome?', a: 'Yes. Sign in with the same email on iPad and the Chrome extension.' },
-      { q: 'Setup failed or VPN will not connect — what next?', a: 'Confirm the VPN configuration is allowed, try Smart Connect, switch protocol or location listed in the app, and re-test on another network if a captive portal is involved.' },
+      { q: 'Where are the VPN settings on iPhone?', a: 'In Settings → General → VPN & Device Management. VPN apps and manual configurations are both listed there.' },
+      { q: 'Can I set up a VPN on iPhone for free?', a: 'Yes. FollowNet Free gives you core servers and a weekly traffic limit that resets every Monday. You can start as a guest, without an account.' },
+      { q: 'Can I set up a VPN without an app?', a: 'Yes, if you have a server address and a login, for example from work. iOS has the VPN client but no server of its own.' },
+      { q: 'What do I put in Server and Remote ID?', a: 'What your administrator or VPN provider gave you. The remote ID often matches the server address, but not always, so don’t guess.' },
+      { q: 'How do I turn the VPN on and off?', a: 'Tap Connect or Disconnect in the app, or use the VPN switch in the iPhone’s Settings. After a manual Disconnect the internet works as usual.' },
+      { q: 'How do I remove a VPN from my iPhone?', a: 'Delete the app. For a manual VPN, open Settings → General → VPN & Device Management → VPN, tap the info button next to it and delete the configuration.' },
+      { q: 'Should a VPN be on or off on iPhone?', a: 'On for Wi‑Fi you don’t control. At home it’s your choice. It doesn’t stop phishing, malware or tracking by accounts you’re signed in to.' },
     ],
   },
   'vpn-for-gaming-iphone': {
@@ -872,7 +908,7 @@ export const LANDING_RELATED: Record<CoreLandingSlug, LandingSlug[]> = {
   'wireguard-vpn-ios': ['hysteria2-vpn-ios', 'amneziawg-vpn-ios', 'smart-connect-vpn', 'vpn-speed-test-ios'],
   'free-vpn-iphone': ['free-vpn', 'vpn-for-iphone', 'how-to-setup-vpn-iphone', 'vpn-for-ipad'],
   'vpn-for-ipad': ['vpn-for-iphone', 'free-vpn-iphone', 'auto-connect-vpn-ios', 'vpn-not-connecting-iphone'],
-  'ikev2-vpn-ios': ['wireguard-vpn-ios', 'hysteria2-vpn-ios', 'smart-connect-vpn', 'vpn-for-gaming-iphone'],
+  'ikev2-vpn-ios': ['wireguard-vpn-ios', 'hysteria2-vpn-ios', 'smart-connect-vpn', 'how-to-setup-vpn-iphone'],
   'vpn-for-wifi': ['auto-connect-vpn-ios', 'secure-vpn-iphone', 'vpn-for-travel', 'smart-connect-vpn'],
   'smart-connect-vpn': ['network-profiles-ios', 'hysteria2-vpn-ios', 'amneziawg-vpn-ios', 'vless-reality-ios'],
   'network-profiles-ios': ['smart-connect-vpn', 'auto-connect-vpn-ios', 'dns-vpn-ios', 'vpn-for-wifi'],
@@ -887,7 +923,7 @@ export const LANDING_RELATED: Record<CoreLandingSlug, LandingSlug[]> = {
   'hysteria2-vpn-ios': ['smart-connect-vpn', 'amneziawg-vpn-ios', 'wireguard-vpn-ios', 'vpn-speed-test-ios'],
   'vpn-chrome-extension': ['vpn-for-mac', 'vpn-vs-proxy', 'what-is-kill-switch-vpn', 'vpn-for-iphone'],
   'vpn-widgets-ios': ['auto-connect-vpn-ios', 'how-to-setup-vpn-iphone', 'vpn-for-iphone', 'secure-vpn-iphone'],
-  'how-to-setup-vpn-iphone': ['vpn-for-iphone', 'free-vpn-iphone', 'auto-connect-vpn-ios', 'vpn-widgets-ios'],
+  'how-to-setup-vpn-iphone': ['vpn-for-iphone', 'free-vpn-iphone', 'vpn-not-connecting-iphone', 'auto-connect-vpn-ios'],
   'vpn-for-gaming-iphone': ['vpn-speed-test-ios', 'wireguard-vpn-ios', 'ikev2-vpn-ios', 'smart-connect-vpn'],
 };
 
@@ -902,7 +938,7 @@ const EXTRA_RELATED: Record<ExtraLandingSlug, LandingSlug[]> = {
   'wireguard-vpn-mac': ['vpn-for-mac', 'wireguard-vs-ikev2', 'amneziawg-vpn-ios', 'smart-connect-vpn'],
   'what-is-a-vpn': ['how-vpn-works', 'do-i-need-a-vpn', 'vpn-for-beginners', 'free-vpn-vs-paid'],
   'how-vpn-works': ['what-is-a-vpn', 'wireguard-vs-ikev2', 'what-is-dns-leak', 'smart-connect-vpn'],
-  'do-i-need-a-vpn': ['what-is-a-vpn', 'vpn-for-wifi', 'free-vpn-vs-paid', 'vpn-for-beginners'],
+  'do-i-need-a-vpn': ['what-is-a-vpn', 'vpn-for-wifi', 'free-vpn-vs-paid', 'how-to-setup-vpn-iphone'],
   'vpn-for-beginners': ['how-to-setup-vpn-iphone', 'vpn-for-android', 'what-is-a-vpn', 'vpn-free-weekly-limit'],
   'vpn-vs-proxy': ['vpn-chrome-extension', 'vpn-for-mac', 'how-vpn-works', 'what-is-kill-switch-vpn'],
   'free-vpn-vs-paid': ['free-vpn', 'free-vpn-android', 'vpn-free-weekly-limit', 'free-vpn-iphone'],
@@ -920,7 +956,7 @@ const EXTRA_RELATED: Record<ExtraLandingSlug, LandingSlug[]> = {
   'vpn-local-network-access': ['vpn-split-tunneling-ios', 'what-is-kill-switch-vpn', 'vpn-for-remote-work', 'how-vpn-works'],
   'webrtc-leak-test': ['ipv6-leak-test', 'what-is-dns-leak', 'what-is-kill-switch-vpn', 'how-vpn-works'],
   'ipv6-leak-test': ['webrtc-leak-test', 'what-is-dns-leak', 'what-is-kill-switch-vpn', 'how-vpn-works'],
-  'vpn-not-connecting-iphone': ['captive-portal-vpn-iphone', 'vpn-slow-iphone', 'smart-connect-vpn', 'vpn-free-weekly-limit'],
+  'vpn-not-connecting-iphone': ['captive-portal-vpn-iphone', 'vpn-slow-iphone', 'smart-connect-vpn', 'how-to-setup-vpn-iphone'],
   'vpn-slow-iphone': ['vpn-speed-test-ios', 'wireguard-vs-ikev2', 'vpn-not-connecting-iphone', 'smart-connect-vpn'],
   'captive-portal-vpn-iphone': ['vpn-hotel-wifi', 'vpn-airport-wifi', 'vpn-not-connecting-iphone', 'auto-connect-vpn-ios'],
   'vless-reality-ios': ['smart-connect-vpn', 'network-profiles-ios', 'amneziawg-vpn-ios', 'hysteria2-vpn-ios'],
