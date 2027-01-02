@@ -73,24 +73,6 @@ const SERP_COPY: Partial<Record<LandingSlug, Partial<Record<AppLang, { title: st
         'Free VPN for Mac from the App Store. Protects every app, not just the browser: WireGuard, kill switch, weekly data allowance, no credit card needed.',
     },
   },
-  'what-is-a-vpn': {
-    de: {
-      title: 'Was ist VPN beim iPhone? Einfach erklärt | FollowNet',
-      description:
-        'VPN auf dem iPhone verschlüsselt die Verbindung aller Apps, etwa im öffentlichen WLAN. Was es schützt, was nicht und ob Sie eines brauchen.',
-    },
-    pt: {
-      title: 'O que é VPN e como funciona no iPhone? | FollowNet',
-      description:
-        'VPN criptografa a conexão do seu iPhone, inclusive no Wi‑Fi público. Veja como funciona, o que protege, o que não protege e como usar em 5 passos.',
-    },
-    es: {
-      title: '¿Qué es una VPN y cómo funciona en el iPhone?',
-    },
-    fr: {
-      title: 'Qu’est-ce qu’un VPN ? Explication simple pour iPhone',
-    },
-  },
   'best-vpn-iphone': {
     es: {
       title: 'Mejor VPN para iPhone (iOS): cómo elegir | FollowNet',

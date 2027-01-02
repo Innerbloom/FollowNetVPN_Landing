@@ -204,3 +204,27 @@
 **Заметки:** гайды с текстом в seo-landing.deep.*.ts (например, /vpn-not-connecting-iphone) всё ещё упоминают VLESS Reality, которого по blog-facts.md в приложении нет.
 
 **После (проверить 2027-01-29):** —
+
+## 2027-01-02 · /what-is-a-vpn (переписана, тема 5 очереди)
+
+**Запросы:** en: what is a vpn, what does a vpn do · de: was ist vpn iphone, was bedeutet vpn beim iphone, vpn was ist das iphone · pt: o que é vpn, o que é vpn no celular, o que é vpn no iphone · fr: c'est quoi un vpn, qu'est ce que vpn sur iphone, à quoi sert un vpn · es: qué es una vpn, qué significa vpn en iphone · uk: що таке vpn
+
+**До (28 дней, 2026-12-06…2027-01-02, все целевые страны вместе):**
+
+| Страница | Клики | Показы | Позиция |
+|---|---|---|---|
+| /what-is-a-vpn | 0 | 0 | — |
+| /de/what-is-a-vpn | 0 | 286 | 18.1 |
+| /pt/what-is-a-vpn | 0 | 240 | 24.5 |
+| /fr/what-is-a-vpn | 0 | 265 | 34.3 |
+| /es/what-is-a-vpn | 0 | 0 | — |
+| /uk/what-is-a-vpn | 0 | 5 | 28.4 |
+| Итого | 0 | 796 | ~25.5 |
+
+Все 6 URL в индексе. Испанские запросы «qué es / qué significa vpn en iphone» Google ведёт на /es/how-vpn-works и /es/do-i-need-a-vpn. Через 28 дней проверить, перешли ли они на эту страницу.
+
+**Конкуренты (только по поисковой выдаче, сами сайты из сессии не открываются):** NordVPN, Surfshark и CyberGhost (отдельные статьи про VPN на iPhone и на телефоне), Cloudflare, Okta, Palo Alto, Xataka, Tecnoblog, Buscapé, Mac4Ever, heise, Macwelt. В выдаче не видно ответа человеку, который увидел слово «VPN» в настройках телефона: откуда оно там, что значит значок, включать ли и что делать с незнакомым VPN. У нас большая часть запросов именно такая («was bedeutet vpn beim iphone», «o que significa vpn no iphone»).
+
+**Что сделал:** переписал страницу на 6 языках: прямой ответ в первом абзаце (он же description), 6 разделов (что делает VPN; что значит VPN в настройках телефона; включать или нет; чего VPN не делает; приложение, рабочий VPN и расширение; сколько стоит и что значит «бесплатно»), 6 шагов, таблица «кто что видит без VPN и с VPN», 7 FAQ. Запись в seo-landing.serp.ts удалена, title берётся из H1. Убрал VLESS Reality и слова про фильтрующие сети (ru не трогал). Новые ссылки на страницу в «Читать дальше»: /vpn-vs-proxy, /what-is-kill-switch-vpn, /vpn-for-banking-apps; раньше уже ссылались /how-vpn-works, /do-i-need-a-vpn, /vpn-for-beginners и хаб. canonical, hreflang, sitemap, FAQPage, BreadcrumbList на месте. Дизайн не трогал; скриншоты 390 и 1440 px, тёмной темы нет.
+
+**После (проверить 2027-01-30):** —

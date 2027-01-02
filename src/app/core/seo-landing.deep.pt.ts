@@ -4,79 +4,83 @@ const CTA = 'Baixar na App Store';
 
 export const DEEP: DeepGuides = {
   'what-is-a-vpn': {
-    h1: 'O que é uma VPN? Explicação simples para quem usa iPhone',
+    h1: 'O que é VPN no celular e para que serve?',
     lead:
-      'Uma VPN (rede privada virtual) criptografa a conexão entre o seu aparelho e um servidor VPN, então o Wi‑Fi em que você está e o seu provedor de internet veem bem menos do que você faz. Aqui você entende como funciona, o que protege, o que não protege e como o FollowNet faz isso no iPhone.',
+      'VPN é uma conexão criptografada entre o celular e um servidor. O dono do Wi‑Fi e a operadora não veem quais sites você abre, e o site vê outro IP.',
     sections: [
       {
-        title: 'A resposta curta',
+        title: 'O que a VPN faz, sem complicar',
         body:
-          'Normalmente cada app do iPhone fala com a internet diretamente pela rede em que você está: o hotspot do café, o roteador do hotel, a sua operadora. Quem administra essa rede vê a quais servidores você se conecta e, se o tráfego não for criptografado, o que você envia. A VPN coloca todo esse tráfego em um túnel criptografado até um servidor que você escolhe. A rede local só vê dados criptografados indo para um servidor; os sites veem o IP do servidor VPN, não o seu.',
+          'Sem VPN, o celular fala direto com os sites pela rede em que você está: o Wi‑Fi de casa, o da cafeteria, os dados da operadora. O HTTPS esconde o conteúdo da maioria das páginas, mas a rede ainda vê a quais sites você se conecta. Com a VPN, tudo vai primeiro criptografado até um servidor e só depois segue para o site. A rede enxerga uma única conexão criptografada. O site vê o endereço IP do servidor no lugar do seu.',
+        image: 'connect',
+        imageCaption: 'Um toque em Conectar liga a VPN.',
       },
       {
-        title: 'O que a VPN realmente protege',
+        title: 'O que significa VPN nos ajustes do iPhone e do Android',
         body:
-          'A VPN protege o trecho entre o seu aparelho e o servidor VPN. Isso importa principalmente em redes que você não controla: Wi‑Fi público de cafés, aeroportos e hotéis, redes de visitantes em escritórios e chips de viagem. O dono da rede não vê quais sites e apps você usa, fica difícil bisbilhotar em hotspots compartilhados e é mais complicado para a rede desacelerar ou bloquear serviços inspecionando o seu tráfego.',
+          'O iPhone e o Android têm uma área de VPN nos ajustes, mas nenhuma VPN pronta ali dentro. Ela só aparece quando você instala um app ou quando a empresa ou a escola adiciona um perfil. O ícone VPN no iPhone, ou uma pequena chave no Android, quer dizer que há uma VPN conectada agora. Apareceu uma VPN que você não conhece? Veja qual app ou perfil a criou: no iPhone, em Ajustes → Geral → VPN e Gerenciamento de Dispositivo; no Android, quase sempre em Configurações → Rede e internet → VPN. Se não foi ninguém de confiança, remova.',
+      },
+      {
+        title: 'VPN ligada ou desligada?',
+        body:
+          'Ligue quando a rede não é sua: cafeteria, hotel, aeroporto, Wi‑Fi de visitantes. Em casa, é questão de gosto: o provedor deixa de ver quais sites você abre, mas não é indispensável. Desligue se algum app ou site não funcionar com ela ou se você precisar de toda a velocidade. Deixar sempre ligada não faz mal, só gasta um pouco de bateria e de velocidade.',
+        image: 'autoconnect',
+        imageCaption: 'A Conexão automática define quando a VPN liga.',
       },
       {
         title: 'O que a VPN não faz',
         body:
-          'VPN não é antivírus e não deixa você anônimo. Se você entrou no Google, no Instagram ou no banco, esses serviços continuam sabendo que é você. Ela não impede links de phishing, páginas de login falsas nem malware que você mesmo instala. Cookies, contas e dados de pagamento ainda podem identificar você. Desconfie de VPNs que prometem «anonimato total» ou «invisibilidade de nível militar» — isso é marketing, não recurso.',
+          'Ela não deixa você anônimo. Google, Instagram e o seu banco continuam sabendo quem você é depois do login, e os cookies funcionam como sempre. Ela não impede phishing, golpes nem vírus. E a confiança só muda de lugar: em vez do provedor de internet, é a empresa da VPN que pode ver a quais sites você se conecta. Por isso, escolha uma que diga quem é e tenha uma política de privacidade que dê para ler.',
       },
       {
-        title: 'Como a VPN funciona no iPhone',
+        title: 'App de VPN, VPN da empresa e extensão: qual a diferença',
         body:
-          'O iOS tem um sistema próprio para apps de VPN chamado Network Extension. Quando você instala uma VPN da App Store e toca em Conectar, o iOS pede uma vez permissão para adicionar uma configuração de VPN. Depois disso, o app cria o túnel e o iOS manda por ele o tráfego do aparelho: Safari, mensageiros, e-mail, qualquer app. Enquanto estiver ativa, aparece o ícone VPN na barra de status. O FollowNet é construído sobre esse sistema, e não sobre um perfil de configuração baixado.',
-        image: 'connect',
-        imageCaption: 'FollowNet conectado: o cronômetro roda e o protocolo ativo aparece abaixo do status.',
+          'O app de VPN vale para o aparelho inteiro e serve para ter privacidade na rede dos outros. A VPN da empresa ou da faculdade liga você à rede interna, e quem manda nas regras é o administrador. A extensão vale só para o navegador: a do FollowNet para Chrome, por exemplo, protege o Chrome e mais nada no computador. Para todos os apps do Mac, existe o app para Mac.',
       },
       {
-        title: 'Protocolos: o «idioma» do túnel',
+        title: 'Quanto custa uma VPN e o que é “grátis”',
         body:
-          'O protocolo de VPN define como o túnel criptografado é montado. O WireGuard é moderno e rápido; o IKEv2 reconecta suavemente ao trocar de Wi‑Fi para 4G; AmneziaWG, Hysteria2 e VLESS Reality ajudam em redes que desaceleram ou bloqueiam o tráfego VPN comum. Você não precisa aprender isso no primeiro dia: o Smart Connect do FollowNet escolhe um protocolo para a sua rede e troca por outro se falhar.',
-        image: 'protocol',
-        imageCaption: 'Ajustes → Protocolo VPN: deixe em Smart ou escolha você mesmo.',
-      },
-      {
-        title: 'Você precisa de uma?',
-        body:
-          'Se você usa com frequência Wi‑Fi público ou de visitantes, viaja, trabalha em cafés ou está em uma rede com filtros, a VPN é uma ferramenta sensata para o dia a dia. Em casa, na sua própria rede, o ganho é principalmente privacidade em relação ao provedor. O jeito mais fácil de decidir é testar nas redes que você realmente usa: o FollowNet Free inclui tráfego semanal sem cartão de crédito.',
+          'Servidor custa dinheiro, então toda VPN grátis tem uma contrapartida. As boas limitam o tráfego ou os servidores; as ruins ganham com os seus dados. O FollowNet Free oferece servidores básicos e um limite semanal de tráfego que zera toda segunda-feira. Dá para mensagens, e-mail e navegação no Wi‑Fi público, mas não para horas de vídeo. O Premium libera todos os servidores, tira o limite semanal e funciona em até 5 aparelhos.',
       },
     ],
     steps: {
-      title: 'Teste uma VPN no iPhone em cinco passos',
+      title: 'Como testar uma VPN no celular',
       items: [
-        'Instale o FollowNet pela App Store.',
-        'Entre com o código enviado para o seu e-mail — sem criar senha.',
-        'Toque em Conectar e permita a configuração de VPN quando o iOS pedir (só na primeira vez).',
-        'Deixe o protocolo em Smart e confira o ícone VPN na barra de status.',
-        'Abra alguns sites e apps e depois rode o Speed Test para ver a sua velocidade real.',
+        'Baixe o FollowNet na App Store ou no Google Play.',
+        'Abra o app e continue como convidado ou entre com Apple, Google ou um código enviado por e-mail.',
+        'Toque em Conectar. O Local ideal já escolheu o servidor de menor ping.',
+        'Permita a VPN quando o celular pedir. Isso só acontece na primeira vez.',
+        'Procure o ícone VPN no iPhone ou a chave no Android e abra alguns sites.',
+        'Para desligar, toque em Desconectar. A internet volta a funcionar como antes.',
       ],
     },
     table: {
-      title: 'Sem VPN e com VPN',
-      head: ['', 'Sem VPN', 'Com VPN'],
+      title: 'Quem vê o quê, sem VPN e com VPN',
+      head: ['Quem', 'Sem VPN', 'Com VPN'],
       rows: [
-        ['O que o dono do Wi‑Fi vê', 'Quais servidores e sites você acessa', 'Tráfego criptografado para um servidor VPN'],
-        ['O que os sites veem', 'Seu IP real', 'O IP do servidor VPN'],
-        ['Proteção no Wi‑Fi público', 'Depende do HTTPS de cada site', 'Todo o trecho até o servidor VPN criptografado'],
-        ['Logins, cookies, contas', 'Identificam você', 'Continuam identificando você'],
-        ['Phishing e malware', 'Não bloqueados', 'A VPN sozinha não bloqueia'],
+        ['Dono do Wi‑Fi', 'A quais sites você se conecta', 'Uma conexão criptografada com um servidor'],
+        ['Provedor ou operadora', 'A quais sites você se conecta', 'Que você usa VPN e quantos dados gasta'],
+        ['O site', 'O seu endereço IP', 'O endereço IP do servidor da VPN'],
+        ['Serviços em que você fez login', 'Quem você é', 'Continuam sabendo quem você é'],
+        ['Empresa da VPN', 'Nada', 'A quais sites você se conecta'],
       ],
     },
     bullets: [
-      'A VPN criptografa o caminho do aparelho até o servidor VPN',
-      'Mais útil em Wi‑Fi público, em viagens e em redes com filtros',
-      'Não é antivírus nem anonimato — as contas ainda identificam você',
-      'No iPhone, VPNs da App Store usam o Network Extension da Apple',
-      'O FollowNet Free permite testar com tráfego semanal, sem cartão',
+      'Criptografa o caminho do aparelho até o servidor da VPN',
+      'O site vê o IP do servidor, não o seu',
+      'É mais útil no Wi‑Fi dos outros',
+      'Não é antivírus nem garante anonimato',
+      'Plano grátis com limite semanal que zera na segunda',
     ],
     cta: CTA,
     faq: [
-      { q: 'Usar VPN é legal?', a: 'Na maioria dos países, sim, mas as regras variam. Você é responsável por cumprir as leis locais e os termos dos serviços que usa.' },
-      { q: 'A VPN deixa o iPhone mais lento?', a: 'A criptografia e o desvio até o servidor acrescentam um pouco de latência. Um servidor próximo e um protocolo moderno como o WireGuard costumam manter a diferença pequena; o Speed Test mostra os números reais.' },
-      { q: 'A VPN gasta muita bateria?', a: 'Um pouco. Manter um túnel aberto consome energia, principalmente com sinal fraco. Protocolos modernos são econômicos e no dia a dia quase não se nota.' },
-      { q: 'VPN grátis é segura?', a: 'Depende do serviço. Leia a política de privacidade e veja como o plano gratuito é financiado. O FollowNet Free é uma VPN de verdade com limite semanal e Política de Privacidade publicada.' },
+      { q: 'O que significa a sigla VPN?', a: 'Virtual Private Network, ou rede privada virtual. É “virtual” porque a conexão privada é feita por software em cima da internet comum, sem um cabo separado.' },
+      { q: 'O iPhone já vem com VPN?', a: 'Ele vem com os ajustes de VPN, mas sem o serviço. É preciso um app ou os dados de acesso da empresa ou da escola. A Retransmissão Privada do iCloud+ vale principalmente para o Safari e não é uma VPN.' },
+      { q: 'VPN é a mesma coisa que aba anônima?', a: 'Não. A aba anônima só deixa de guardar histórico e cookies no aparelho. A rede continua vendo a quais sites você se conecta. A VPN esconde isso da rede, mas não apaga o histórico.' },
+      { q: 'A VPN deixa a internet mais lenta?', a: 'Um pouco, porque os dados passam antes pelo servidor. Com um servidor próximo, a diferença costuma ser pequena. O Speed Test do FollowNet mostra os seus números reais.' },
+      { q: 'A VPN gasta dados móveis ou dá internet grátis?', a: 'Ela não dá internet grátis. Tudo o que você faz continua contando no seu plano, com um pequeno acréscimo por causa da criptografia.' },
+      { q: 'Usar VPN é legal no Brasil?', a: 'Sim, usar VPN não é crime no Brasil. Alguns países restringem o uso, então confira antes de viajar. O que é ilegal sem VPN continua ilegal com ela.' },
+      { q: 'Como tirar a VPN do celular?', a: 'Apague o app de VPN. Se ela foi criada à mão no iPhone, abra Ajustes → Geral → VPN e Gerenciamento de Dispositivo → VPN, toque no botão de informações ao lado dela e apague a configuração.' },
     ],
   },
 
